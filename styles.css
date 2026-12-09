@@ -230,6 +230,54 @@ html, body {
   color: #0A0C10;
 }
 
+.controls-top-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.sort-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-obsidian);
+  border: 1px solid var(--border-strong);
+  padding: 0 8px 0 10px;
+}
+
+.sort-wrap:focus-within {
+  border-color: var(--amber);
+}
+
+.sort-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.sort-select {
+  background: var(--bg-obsidian);
+  color: var(--amber);
+  border: none;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 7px 4px 7px 0;
+  outline: none;
+  cursor: pointer;
+}
+
+.sort-select option {
+  background: var(--bg-panel);
+  color: var(--text-primary);
+}
+
 .search-wrap {
   position: relative;
   flex: 1;

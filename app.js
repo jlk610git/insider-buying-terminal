@@ -34,6 +34,7 @@
     kpiBelowVwapSub: document.getElementById("kpi-below-vwap-sub"),
     searchInput: document.getElementById("search-input"),
     clearSearch: document.getElementById("clear-search"),
+    sortSelect: document.getElementById("sort-select"),
     resetFilters: document.getElementById("reset-filters"),
     resultsCount: document.getElementById("results-count"),
     tableBody: document.getElementById("table-body"),
@@ -119,18 +120,18 @@
     const w = getWin(c);
     const m = c.market || {};
     switch (key) {
-      case "score": return c.opportunity_score ?? -Infinity;
+      case "score": return c.opportunity_score ?? null;
       case "ticker": return c.ticker || "";
-      case "insiders": return w.insider_count ?? -Infinity;
-      case "totalValue": return w.total_value ?? -Infinity;
-      case "vwap": return w.insider_vwap ?? -Infinity;
-      case "price": return m.price ?? -Infinity;
-      case "spread": return w.entry_spread_pct ?? Infinity;
-      case "from52wHigh": return m.pct_below_52w_high ?? -Infinity;
-      case "marketCap": return m.market_cap ?? -Infinity;
-      case "buyPctAdv": return w.buy_pct_adv ?? -Infinity;
+      case "insiders": return w.insider_count ?? null;
+      case "totalValue": return w.total_value ?? null;
+      case "vwap": return w.insider_vwap ?? null;
+      case "price": return m.price ?? null;
+      case "spread": return w.entry_spread_pct ?? null;
+      case "from52wHigh": return m.pct_below_52w_high ?? null;
+      case "marketCap": return m.market_cap ?? null;
+      case "buyPctAdv": return w.buy_pct_adv ?? null;
       case "latestFiling": return w.latest_filing_date || "";
-      default: return c.opportunity_score ?? -Infinity;
+      default: return c.opportunity_score ?? null;
     }
   }
 
@@ -139,6 +140,11 @@
     return [...list].sort((a, b) => {
       const va = sortValue(a, state.sortKey);
       const vb = sortValue(b, state.sortKey);
+      const aMissing = va === null || va === undefined || va === "";
+      const bMissing = vb === null || vb === undefined || vb === "";
+      if (aMissing && bMissing) return (b.opportunity_score || 0) - (a.opportunity_score || 0);
+      if (aMissing) return 1;
+      if (bMissing) return -1;
       if (typeof va === "string" || typeof vb === "string") {
         return String(va).localeCompare(String(vb)) * dir;
       }
@@ -385,13 +391,18 @@
     els.resetFilters.classList.toggle("hidden", !anyFilter);
     els.resultsCount.textContent = `SHOWING ${sorted.length} ISSUER${sorted.length === 1 ? "" : "S"}`;
 
-    // Update header sort indicators
+    // Update header sort indicators & sort dropdown
     document.querySelectorAll(".terminal-table thead th.sortable").forEach((th) => {
       th.classList.remove("sort-asc", "sort-desc");
       if (th.dataset.sort === state.sortKey) {
         th.classList.add(state.sortDir === "asc" ? "sort-asc" : "sort-desc");
       }
     });
+    if (els.sortSelect) {
+      const targetVal = `${state.sortKey}:${state.sortDir}`;
+      const hasOpt = Array.from(els.sortSelect.options).some((o) => o.value === targetVal);
+      if (hasOpt) els.sortSelect.value = targetVal;
+    }
 
     if (!sorted.length) {
       els.tableBody.innerHTML = `<tr><td colspan="12" class="state-cell">NO ISSUERS MATCH CURRENT LOOKBACK WINDOW AND FILTER CRITERIA.</td></tr>`;
@@ -500,6 +511,17 @@
       document.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
       renderTable();
     });
+
+    if (els.sortSelect) {
+      els.sortSelect.addEventListener("change", (e) => {
+        const [key, dir] = e.target.value.split(":");
+        if (key && dir) {
+          state.sortKey = key;
+          state.sortDir = dir;
+          renderTable();
+        }
+      });
+    }
 
     document.querySelectorAll(".terminal-table thead th.sortable").forEach((th) => {
       th.addEventListener("click", () => {

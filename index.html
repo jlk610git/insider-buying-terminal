@@ -71,19 +71,35 @@
           <button class="tab-btn active" data-window="30d" role="tab" aria-selected="true">30 DAYS</button>
         </div>
 
-        <div class="search-wrap">
-          <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
-            <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
-          </svg>
-          <input
-            type="text"
-            id="search-input"
-            class="search-input"
-            placeholder="SEARCH TICKER, COMPANY, SECTOR, INDUSTRY, OR INSIDER..."
-            autocomplete="off"
-          />
-          <button id="clear-search" class="clear-btn hidden" title="Clear search">CLR</button>
+        <div class="controls-top-right">
+          <div class="sort-wrap">
+            <label for="sort-select" class="sort-label">SORT:</label>
+            <select id="sort-select" class="sort-select" aria-label="Sort issuers">
+              <option value="score:desc">OPPORTUNITY SCORE</option>
+              <option value="marketCap:desc">MARKET CAP (HIGH &rarr; LOW)</option>
+              <option value="marketCap:asc">MARKET CAP (LOW &rarr; HIGH)</option>
+              <option value="totalValue:desc">TOTAL BUY $ (HIGH &rarr; LOW)</option>
+              <option value="insiders:desc">INSIDER COUNT</option>
+              <option value="spread:asc">ENTRY SPREAD (DISCOUNT)</option>
+              <option value="from52wHigh:desc">52W HIGH DRAWDOWN</option>
+              <option value="latestFiling:desc">LATEST FILING</option>
+            </select>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+            </svg>
+            <input
+              type="text"
+              id="search-input"
+              class="search-input"
+              placeholder="SEARCH TICKER, COMPANY, SECTOR, INDUSTRY, OR INSIDER..."
+              autocomplete="off"
+            />
+            <button id="clear-search" class="clear-btn hidden" title="Clear search">CLR</button>
+          </div>
         </div>
       </div>
 
