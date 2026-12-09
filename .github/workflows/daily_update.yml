@@ -1,0 +1,61 @@
+name: Daily Insider Buying Update (5:00 PM ET)
+
+on:
+  schedule:
+    # Dual UTC cron triggers cover both EDT (UTC-4 -> 21:00 UTC) and EST (UTC-5 -> 22:00 UTC)
+    - cron: "0 21 * * 1-5"
+    - cron: "0 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check 5:00 PM Eastern Time (DST-aware)
+        id: et_check
+        run: |
+          ET_HOUR=$(TZ="America/New_York" date +%H)
+          echo "Current America/New_York hour: ${ET_HOUR}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${ET_HOUR}" = "17" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout repository
+        if: steps.et_check.outputs.should_run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        if: steps.et_check.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        if: steps.et_check.outputs.should_run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Run Insider Buying ETL Pipeline
+        if: steps.et_check.outputs.should_run == 'true'
+        env:
+          SEC_USER_AGENT: "InsiderBuyingTerminal jlk610@gmail.com"
+        run: python3 scripts/run_pipeline.py
+
+      - name: Commit and push updated data
+        if: steps.et_check.outputs.should_run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/company_profiles.json data/form4_xml_cache.json data/history/
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            DATE_ET=$(TZ="America/New_York" date +"%Y-%m-%d %H:%M ET")
+            git commit -m "Update insider buying data (${DATE_ET})"
+            git push
+          fi

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSIDER BUYING TERMINAL — SEC Form 4 Equity Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="terminal-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="brand-bar"></span>
+          <span class="brand-bar short"></span>
+        </div>
+        <div>
+          <div class="brand-title">INSIDER BUYING TERMINAL</div>
+          <div class="brand-subtitle">SEC EDGAR FORM 4 OPEN-MARKET PURCHASES (CODE P &middot; EX-10B5-1)</div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <div class="meta-pill">
+          <span class="status-dot"></span>
+          <span>SCHEDULE: 17:00 ET M-F</span>
+        </div>
+        <div class="meta-pill" id="meta-updated">UPDATED: --</div>
+        <div class="meta-pill" id="meta-coverage">ISSUERS: --</div>
+      </div>
+    </header>
+
+    <!-- Top 5-Card KPI Strip -->
+    <section class="kpi-strip" aria-label="Key Performance Indicators">
+      <div class="kpi-card">
+        <div class="kpi-label">AGGREGATE BUY VOLUME</div>
+        <div class="kpi-value amber" id="kpi-volume">--</div>
+        <div class="kpi-sub" id="kpi-volume-sub">ACTIVE LOOKBACK WINDOW</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">ACTIVE ISSUERS / FILINGS</div>
+        <div class="kpi-value" id="kpi-issuers">--</div>
+        <div class="kpi-sub" id="kpi-issuers-sub">OPEN-MARKET CODE P ONLY</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">CLUSTER BUYS (2+ INSIDERS)</div>
+        <div class="kpi-value emerald" id="kpi-clusters">--</div>
+        <div class="kpi-sub" id="kpi-clusters-sub">MULTI-INSIDER CONVICTION</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">C-SUITE CONVICTION</div>
+        <div class="kpi-value" id="kpi-csuite">--</div>
+        <div class="kpi-sub" id="kpi-csuite-sub">CEO / CFO / COO / PRES</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">BELOW INSIDER VWAP</div>
+        <div class="kpi-value emerald" id="kpi-below-vwap">--</div>
+        <div class="kpi-sub" id="kpi-below-vwap-sub">DISCOUNT TO INSIDER ENTRY</div>
+      </div>
+    </section>
+
+    <!-- Controls Bar -->
+    <section class="controls-panel">
+      <div class="controls-row-top">
+        <div class="window-tabs" role="tablist" aria-label="Lookback Window">
+          <button class="tab-btn" data-window="today" role="tab" aria-selected="false">TODAY / 24H</button>
+          <button class="tab-btn" data-window="7d" role="tab" aria-selected="false">7 DAYS</button>
+          <button class="tab-btn active" data-window="30d" role="tab" aria-selected="true">30 DAYS</button>
+        </div>
+
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M13.5 13.5L17.5 17.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+          </svg>
+          <input
+            type="text"
+            id="search-input"
+            class="search-input"
+            placeholder="SEARCH TICKER, COMPANY, SECTOR, INDUSTRY, OR INSIDER..."
+            autocomplete="off"
+          />
+          <button id="clear-search" class="clear-btn hidden" title="Clear search">CLR</button>
+        </div>
+      </div>
+
+      <div class="controls-row-bottom">
+        <div class="filter-pills" id="filter-pills">
+          <button class="pill-btn" data-filter="min25k">MIN $25K+ BUY</button>
+          <button class="pill-btn" data-filter="cluster">CLUSTER BUYS ONLY</button>
+          <button class="pill-btn" data-filter="csuite">C-SUITE ONLY</button>
+          <button class="pill-btn" data-filter="belowVwap">BELOW INSIDER PRICE</button>
+          <button class="pill-btn" data-filter="near52wLow">WITHIN 15% OF 52W LOW</button>
+        </div>
+        <div class="results-meta">
+          <span id="results-count" class="mono">SHOWING 0 ISSUERS</span>
+          <button id="reset-filters" class="reset-link hidden">RESET ALL</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Master Data Table -->
+    <main class="table-panel">
+      <div class="table-scroll">
+        <table class="terminal-table" id="master-table">
+          <thead>
+            <tr>
+              <th class="sortable num col-score" data-sort="score">SCORE</th>
+              <th class="sortable col-issuer" data-sort="ticker">ISSUER / SECTOR</th>
+              <th class="col-signals">SIGNALS</th>
+              <th class="sortable num" data-sort="insiders">INSIDERS</th>
+              <th class="sortable num" data-sort="totalValue">TOTAL BUY</th>
+              <th class="sortable num" data-sort="vwap">INSIDER VWAP</th>
+              <th class="sortable num" data-sort="price">LAST / 1D</th>
+              <th class="sortable num" data-sort="spread">ENTRY SPREAD</th>
+              <th class="sortable num" data-sort="from52wHigh">VS 52W HIGH</th>
+              <th class="sortable num" data-sort="marketCap">MKT CAP</th>
+              <th class="sortable num" data-sort="buyPctAdv">BUY % ADV</th>
+              <th class="sortable num" data-sort="latestFiling">FILED</th>
+            </tr>
+          </thead>
+          <tbody id="table-body">
+            <tr>
+              <td colspan="12" class="state-cell">LOADING SEC FORM 4 FEED...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="terminal-footer">
+      <div>DATA SOURCES: SEC EDGAR FORM 4 XML &middot; OPENINSIDER &middot; YAHOO FINANCE</div>
+      <div>CLICK ANY ROW TO EXPAND COMPANY TEAR-SHEET &amp; ITEMIZED FORM 4 LEDGER</div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
