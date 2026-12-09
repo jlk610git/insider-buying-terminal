@@ -345,14 +345,14 @@
   },
   "CGON": {
     "company_name": "CG Oncology, Inc.",
-    "country": "DE",
-    "description": "CG Oncology, Inc. operates in the Biological Products, (No Diagnostic Substances) industry (SEC SIC 2836).",
-    "exchange": "Nasdaq",
-    "industry": "Biological Products, (No Diagnostic Substances)",
-    "sector": "Biological Products, (No Diagnostic Substances)",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-09T00:52:13.254613+00:00",
-    "website": ""
+    "country": "United States",
+    "description": "CG Oncology, Inc., a late-stage clinical biopharmaceutical company, develops and commercializes cretostimogene grenadenorepvec for patients with bladder cancer in the United States. The company's product candidate is cretostimogene, an investigational oncolytic immunotherapy, which is in phase 2 clinical trials of cretostimogene in patients with high-risk NMIBC after BCG failure; a phase 3 clinical trials to evaluate the safety and efficacy of cretostimogene as monotherapy in the treatment of patients who have received adequate BCG therapy with high-risk BCG-unresponsive, CIS-containing NMIBC and BCG-unresponsive Ta, or T1 papillary tumors; phase 3 BOND-003 Cohort C trials as a single agent; phase 3 BOND-003 Cohort P as a single agent in patients with BCG-UR papillary-only NMIBC. It also develops cretostimogene monotherapy for intermediate-risk NMIBC following TURBT, which is in phase 3 PIVOT-006 clinical trials to assess the safety and efficacy of adjuvant cretostimogene; and cretostimogene monotherapy for high-risk NMIBC in phase 2 CORE-008 clinical trials to assess the safety and clinical outcomes of cretostimogene in treating patients with high-risk NMIBC, including BCG-exposed and BCG-na\u00efve NMIBC. The company was formerly known as Cold Genesys, Inc. and changed its name to CG Oncology, Inc. in June 2020. CG Oncology, Inc. was founded in 2010 and is headquartered in Dallas, Texas.",
+    "employees": 142,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-09T00:54:32.745431+00:00",
+    "website": "https://cgoncology.com"
   },
   "CIRC": {
     "company_name": "Circle8 Group, Inc.",

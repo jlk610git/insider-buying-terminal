@@ -224,6 +224,12 @@ def fetch_yfinance_fundamentals(ticker: str) -> tuple[dict[str, Any], dict[str, 
             "short_float_pct": short_float_pct,
             "inst_own_pct": inst_own_pct,
             "earnings_date": earnings_date,
+            "_info_price": _safe_num(info.get("currentPrice") or info.get("regularMarketPrice")),
+            "_info_prev_close": _safe_num(info.get("previousClose") or info.get("regularMarketPreviousClose")),
+            "_info_high_52w": _safe_num(info.get("fiftyTwoWeekHigh")),
+            "_info_low_52w": _safe_num(info.get("fiftyTwoWeekLow")),
+            "_info_avg_vol": _safe_num(info.get("averageVolume10days") or info.get("averageVolume")),
+            "_info_exchange": info.get("exchange") or "",
         }
 
         if info.get("longBusinessSummary") or info.get("sector") or info.get("industry"):
@@ -241,6 +247,90 @@ def fetch_yfinance_fundamentals(ticker: str) -> tuple[dict[str, Any], dict[str, 
     except Exception:
         pass
     return fundamentals, profile
+
+
+def fetch_batch_technicals(tickers: list[str]) -> dict[str, dict[str, Any]]:
+    """Batch-download 1Y daily OHLCV via yfinance to compute technical context reliably."""
+    out: dict[str, dict[str, Any]] = {}
+    if not tickers:
+        return out
+    try:
+        df = yf.download(
+            tickers=tickers,
+            period="1y",
+            interval="1d",
+            group_by="ticker",
+            auto_adjust=False,
+            progress=False,
+            threads=True,
+        )
+    except Exception as exc:
+        log.warning("Batch yf.download failed (%s)", exc)
+        return out
+
+    current_year = datetime.now(timezone.utc).year
+    single = len(tickers) == 1
+    for t in tickers:
+        try:
+            sub = df if single else df[t]
+            sub = sub.dropna(subset=["Close"])
+            if sub.empty:
+                continue
+            closes = sub["Close"].tolist()
+            highs = sub["High"].dropna().tolist()
+            lows = sub["Low"].dropna().tolist()
+            vols = sub["Volume"].tolist()
+            dates = sub.index.tolist()
+
+            last_price = float(closes[-1])
+            daily_change_pct = (
+                round(((last_price - float(closes[-2])) / float(closes[-2])) * 100.0, 2)
+                if len(closes) >= 2 and float(closes[-2]) > 0
+                else None
+            )
+            high_52w = float(max(highs)) if highs else last_price
+            low_52w = float(min(lows)) if lows else last_price
+
+            def calc_ret(bars: int) -> float | None:
+                if len(closes) <= bars:
+                    return None
+                base = float(closes[-1 - bars])
+                return round(((last_price - base) / base) * 100.0, 2) if base > 0 else None
+
+            ret_1m = calc_ret(21)
+            ret_3m = calc_ret(63)
+
+            ytd_base = None
+            for dt_idx, c in zip(dates, closes):
+                if getattr(dt_idx, "year", None) == current_year:
+                    ytd_base = float(c)
+                    break
+            ret_ytd = (
+                round(((last_price - ytd_base) / ytd_base) * 100.0, 2)
+                if ytd_base and ytd_base > 0
+                else None
+            )
+
+            dvols = [
+                float(c) * float(v)
+                for c, v in zip(closes[-20:], vols[-20:])
+                if v is not None and v == v and float(v) > 0
+            ]
+            adv_20d = round(sum(dvols) / len(dvols), 2) if dvols else None
+
+            out[t] = {
+                "price": round(last_price, 4),
+                "daily_change_pct": daily_change_pct,
+                "high_52w": round(high_52w, 4),
+                "low_52w": round(low_52w, 4),
+                "return_1m_pct": ret_1m,
+                "return_3m_pct": ret_3m,
+                "return_ytd_pct": ret_ytd,
+                "adv_20d": adv_20d,
+            }
+        except Exception:
+            continue
+    return out
 
 
 def fetch_sec_submission_profile(cik: str) -> dict[str, Any]:
@@ -285,24 +375,44 @@ def enrich_ticker(
     cik: str,
     issuer_name: str,
     existing_profile: dict[str, Any] | None,
+    batch_tech: dict[str, Any],
 ) -> tuple[str, dict[str, Any], dict[str, Any] | None]:
-    session = requests.Session()
-    session.headers.update({"User-Agent": BROWSER_USER_AGENT})
+    chart = dict(batch_tech) if batch_tech else {}
+    if not chart.get("price"):
+        session = requests.Session()
+        session.headers.update({"User-Agent": BROWSER_USER_AGENT})
+        chart = fetch_yahoo_chart(ticker, session)
 
-    chart = fetch_yahoo_chart(ticker, session)
     fundamentals, yf_profile = fetch_yfinance_fundamentals(ticker)
+
+    info_price = fundamentals.pop("_info_price", None)
+    info_prev = fundamentals.pop("_info_prev_close", None)
+    info_h52 = fundamentals.pop("_info_high_52w", None)
+    info_l52 = fundamentals.pop("_info_low_52w", None)
+    info_avg_vol = fundamentals.pop("_info_avg_vol", None)
+    info_exch = fundamentals.pop("_info_exchange", "")
+
+    price = chart.get("price") or (round(info_price, 4) if info_price else None)
+    daily_chg = chart.get("daily_change_pct")
+    if daily_chg is None and price and info_prev and info_prev > 0:
+        daily_chg = round(((price - info_prev) / info_prev) * 100.0, 2)
+    high_52w = chart.get("high_52w") or (round(info_h52, 4) if info_h52 else None)
+    low_52w = chart.get("low_52w") or (round(info_l52, 4) if info_l52 else None)
+    adv_20d = chart.get("adv_20d") or (
+        round(price * info_avg_vol, 2) if price and info_avg_vol else None
+    )
 
     merged: dict[str, Any] = {
         "ticker": ticker,
-        "price": chart.get("price"),
-        "daily_change_pct": chart.get("daily_change_pct"),
-        "high_52w": chart.get("high_52w"),
-        "low_52w": chart.get("low_52w"),
+        "price": price,
+        "daily_change_pct": daily_chg,
+        "high_52w": high_52w,
+        "low_52w": low_52w,
         "return_1m_pct": chart.get("return_1m_pct"),
         "return_3m_pct": chart.get("return_3m_pct"),
         "return_ytd_pct": chart.get("return_ytd_pct"),
-        "adv_20d": chart.get("adv_20d"),
-        "exchange": chart.get("exchange", ""),
+        "adv_20d": adv_20d,
+        "exchange": chart.get("exchange") or info_exch,
         **fundamentals,
     }
 
@@ -360,8 +470,11 @@ def main() -> None:
 
     profiles = load_profiles()
     tickers = sorted(ticker_meta.keys())
-    log.info("Enriching market & valuation data for %d unique tickers...", len(tickers))
+    log.info("Batch-fetching 1Y technicals via yfinance for %d unique tickers...", len(tickers))
+    batch_tech_map = fetch_batch_technicals(tickers)
+    log.info("Batch technicals populated for %d / %d tickers", len(batch_tech_map), len(tickers))
 
+    log.info("Enriching fundamentals & profiles for %d unique tickers...", len(tickers))
     market_data: dict[str, Any] = {}
     completed = 0
     with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
@@ -372,6 +485,7 @@ def main() -> None:
                 ticker_meta[t]["cik"],
                 ticker_meta[t]["issuer_name"],
                 profiles.get(t),
+                batch_tech_map.get(t, {}),
             ): t
             for t in tickers
         }
