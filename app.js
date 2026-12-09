@@ -128,8 +128,12 @@
       case "price": return m.price ?? null;
       case "spread": return w.entry_spread_pct ?? null;
       case "from52wHigh": return m.pct_below_52w_high ?? null;
+      case "rangePos":
+        if (m.low_52w != null && m.high_52w != null && m.high_52w > m.low_52w && m.price != null) {
+          return (m.price - m.low_52w) / (m.high_52w - m.low_52w);
+        }
+        return null;
       case "marketCap": return m.market_cap ?? null;
-      case "buyPctAdv": return w.buy_pct_adv ?? null;
       case "latestFiling": return w.latest_filing_date || "";
       default: return c.opportunity_score ?? null;
     }
@@ -196,6 +200,30 @@
       else tags.push(`<span class="sig-tag">INSIDER</span>`);
     }
     return `<div class="signal-tags">${tags.join("")}</div>`;
+  }
+
+  function renderMiniRange(m, w) {
+    if (m.low_52w == null || m.high_52w == null || m.high_52w <= m.low_52w) {
+      return `<span class="mono muted">—</span>`;
+    }
+    const span = m.high_52w - m.low_52w;
+    const pricePos =
+      m.price != null ? Math.max(0, Math.min(100, ((m.price - m.low_52w) / span) * 100)) : null;
+    const vwapPos =
+      w.insider_vwap != null ? Math.max(0, Math.min(100, ((w.insider_vwap - m.low_52w) / span) * 100)) : null;
+
+    const tip = `52W Low: ${fmtPrice(m.low_52w)} | Last: ${fmtPrice(m.price)} | Insider VWAP: ${fmtPrice(w.insider_vwap)} | 52W High: ${fmtPrice(m.high_52w)}`;
+    return `
+      <div class="mini-range" title="${escapeHtml(tip)}">
+        <div class="mini-range-track">
+          ${pricePos !== null ? `<div class="mini-range-marker price" style="left:${pricePos}%"></div>` : ""}
+          ${vwapPos !== null ? `<div class="mini-range-marker vwap" style="left:${vwapPos}%"></div>` : ""}
+        </div>
+        <div class="mini-range-labels">
+          <span>${fmtPrice(m.low_52w)}</span>
+          <span>${fmtPrice(m.high_52w)}</span>
+        </div>
+      </div>`;
   }
 
   function renderTearSheet(c) {
@@ -447,8 +475,8 @@
           </td>
           <td class="num mono ${spreadCls}"><strong>${fmtPct(w.entry_spread_pct)}</strong></td>
           <td class="num mono ${dd52Cls}">${m.pct_below_52w_high != null ? "-" + Number(m.pct_below_52w_high).toFixed(1) + "%" : "—"}</td>
+          <td>${renderMiniRange(m, w)}</td>
           <td class="num mono">${fmtCurrency(m.market_cap, true)}</td>
-          <td class="num mono">${w.buy_pct_adv != null ? Number(w.buy_pct_adv).toFixed(1) + "%" : "—"}</td>
           <td class="num mono muted">${escapeHtml(w.latest_filing_date || "—")}</td>
         </tr>
       `);

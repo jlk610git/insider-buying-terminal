@@ -579,6 +579,49 @@ html, body {
   margin-top: 1px;
 }
 
+/* Compact Inline 52W Range Bar (Main Screener) */
+.mini-range {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mini-range-track {
+  position: relative;
+  height: 6px;
+  background: var(--bg-obsidian);
+  border: 1px solid var(--border-strong);
+}
+
+.mini-range-marker {
+  position: absolute;
+  top: -3px;
+  height: 10px;
+  transform: translateX(-50%);
+}
+
+.mini-range-marker.price {
+  width: 2px;
+  background: var(--text-primary);
+  z-index: 2;
+}
+
+.mini-range-marker.vwap {
+  width: 3px;
+  background: var(--amber);
+  z-index: 3;
+}
+
+.mini-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--text-muted);
+  line-height: 1;
+}
+
 /* Expandable Tear-Sheet */
 .tearsheet-row td {
   padding: 0;
