@@ -462,6 +462,7 @@
               <div class="sector-sub">${escapeHtml(c.sector)}${c.industry && c.industry !== "—" ? " &middot; " + escapeHtml(c.industry) : ""}</div>
             </div>
           </td>
+          <td class="num mono muted">${escapeHtml(w.latest_filing_date || "—")}</td>
           <td>${renderSignals(w)}</td>
           <td class="num mono">
             <strong>${w.insider_count}</strong>
@@ -477,7 +478,6 @@
           <td class="num mono ${dd52Cls}">${m.pct_below_52w_high != null ? "-" + Number(m.pct_below_52w_high).toFixed(1) + "%" : "—"}</td>
           <td>${renderMiniRange(m, w)}</td>
           <td class="num mono">${fmtCurrency(m.market_cap, true)}</td>
-          <td class="num mono muted">${escapeHtml(w.latest_filing_date || "—")}</td>
         </tr>
       `);
 
