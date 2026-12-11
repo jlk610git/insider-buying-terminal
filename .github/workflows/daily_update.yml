@@ -2,9 +2,10 @@ name: Daily Insider Buying Update (5:00 PM ET)
 
 on:
   schedule:
-    # Dual UTC cron triggers cover both EDT (UTC-4 -> 21:00 UTC) and EST (UTC-5 -> 22:00 UTC)
-    - cron: "0 21 * * 1-5"
-    - cron: "0 22 * * 1-5"
+    # Off-peak minute (:17) avoids GitHub Actions top-of-hour cron congestion.
+    # 21:17 UTC = 5:17 PM EDT (summer); 22:17 UTC = 5:17 PM EST (winter).
+    - cron: "17 21 * * 1-5"
+    - cron: "17 22 * * 1-5"
   workflow_dispatch:
 
 permissions:
@@ -14,14 +15,20 @@ jobs:
   update-data:
     runs-on: ubuntu-latest
     steps:
-      - name: Check 5:00 PM Eastern Time (DST-aware)
+      - name: Check DST match (EDT vs EST)
         id: et_check
         run: |
-          ET_HOUR=$(TZ="America/New_York" date +%H)
-          echo "Current America/New_York hour: ${ET_HOUR}"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${ET_HOUR}" = "17" ]; then
+          TZ_ABBR=$(TZ="America/New_York" date +%Z)
+          SCHED="${{ github.event.schedule }}"
+          echo "Event: ${{ github.event_name }} | Schedule: '${SCHED}' | NY TZ: ${TZ_ABBR}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          elif [ "${SCHED}" = "17 21 * * 1-5" ] && [ "${TZ_ABBR}" = "EDT" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          elif [ "${SCHED}" = "17 22 * * 1-5" ] && [ "${TZ_ABBR}" = "EST" ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
           else
+            echo "Skipping non-matching DST schedule (${SCHED} during ${TZ_ABBR})."
             echo "should_run=false" >> "$GITHUB_OUTPUT"
           fi
 
