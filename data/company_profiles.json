@@ -76,6 +76,28 @@
     "updated_at": "2026-12-11T02:05:28.487880+00:00",
     "website": "https://www.audioeye.com"
   },
+  "AGMB": {
+    "company_name": "AgomAb Therapeutics NV",
+    "country": "Belgium",
+    "description": "AgomAb Therapeutics NV, a clinical-stage biopharmaceutical company, develops novel disease-modifying therapies for immunology and inflammatory diseases in the United States. The company's product pipeline includes Ontunisertib (AGMB-129), an oral gastrointestinal-restricted small molecule inhibitor of ALK5 or TGF\u00dfR1 for the treatment of Fibrostenosing Crohn's disease, which is in Phase 2a clinical trials; and AGMB-447, an inhaled small molecule inhibitor of ALK5 or TGF\u00dfR1 for the treatment of idiopathic pulmonary fibrosis that is in Phase 1 clinical trials. It also develops AGMB-101, a HGF-mimetic monoclonal antibody that acts through agonism or stimulation of the MET receptor and has demonstrated antifibrotic and regenerative activity in preclinical models. The company was incorporated in 2017 and is headquartered in Antwerp, Belgium.",
+    "employees": 62,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:11.503491+00:00",
+    "website": "https://www.agomab.com"
+  },
+  "AHNRF": {
+    "company_name": "Athena Gold Corporation",
+    "country": "Canada",
+    "description": "Athena Gold Corporation, an exploration stage company, engages in the acquisition and exploration of mineral resources in Canada and the United States. It explores for gold, silver, zinc, and copper deposits. The company's flagship property includes the Excelsior Springs project that consists of 224 unpatented mining claims and two patented mining claims covering an area of approximately 1,574 hectares located in Walker Lane, Nevada; it also owns 100% rights in the Forester project covering 14,930 hectares in Ontario's Musselwhite Gold Camp. The company was formerly known as Athena Silver Corporation and changed its name to Athena Gold Corporation in January 2021. Athena Gold Corporation was incorporated in 2003 and is headquartered in White Rock, Canada.",
+    "employees": null,
+    "industry": "Other Precious Metals & Mining",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:11.621395+00:00",
+    "website": "https://athenagoldcorp.com"
+  },
   "AMCI": {
     "company_name": "AMC Robotics Corporation",
     "country": "United States",
@@ -120,6 +142,17 @@
     "updated_at": "2026-12-11T02:05:28.656524+00:00",
     "website": "https://www.arkopetroleum.com"
   },
+  "APCX": {
+    "company_name": "AppTech Payments Corp.",
+    "country": "United States",
+    "description": "AppTech Payments Corp., a fintech company, provides payment processing and digital banking technologies in the United States. It offers merchant transaction services, processing payments for credit and debit cards through point-of-sale equipment, e-commerce gateways, periodic automatic clearing house payments, and gift and loyalty programs. The company also offers integrated solutions for frictionless digital and mobile payment acceptance, as well as multi-use case, multichannel, API-driven, and account-based issuer processing for card, digital tokens, and payment transfer transaction services. In addition, it provides an omnichannel payments pillar that includes hosted e-commerce checkout, a flexible payment gateway, text payment technology, alternative payment methods (APMs), and mobile and contactless payments. Further, it offers FinZeo, a fintech platform. The company was formerly known as AppTech Corp. AppTech Payments Corp. was incorporated in 1998 and is headquartered in Carlsbad, California.",
+    "employees": 6,
+    "industry": "Software - Infrastructure",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:11.637671+00:00",
+    "website": "https://www.apptechcorp.com"
+  },
   "APLD": {
     "company_name": "Applied Digital Corporation",
     "country": "United States",
@@ -153,6 +186,17 @@
     "updated_at": "2026-12-09T00:51:11.430161+00:00",
     "website": "https://arkrestaurants.com"
   },
+  "AROW": {
+    "company_name": "Arrow Financial Corporation",
+    "country": "United States",
+    "description": "Arrow Financial Corporation, a bank holding company, provides various commercial and consumer banking, and financial products and services in the United States. The company's deposit products include demand deposits, interest-bearing checking accounts, savings deposits, time deposits, and other time deposits. Its lending activities comprise commercial loans, such as term loans, time notes, and lines of credit; and commercial real estate loans to finance real estate purchases, refinancing, expansions, and enhancement to commercial properties, as well as commercial construction and land development loans to finance projects. The company's lending activities also include consumer installment loans to finance personal expenditures, personal lines of credit, overdraft protection, and automobile loans; and residential real estate loans, fixed home equity loans, and home equity lines of credit for consumers to finance home improvements, debt consolidation, education, and other uses, as well as maintains an indirect lending program. In addition, it provides retirement planning, trust, and estate administration services for individuals, as well as pension, profit-sharing, and employee benefit plan administration services for corporations. Further, the company offers insurance agency services comprising group health care policies and life insurance, and property and casualty insurance products. The company was founded in 1851 and is headquartered in Glens Falls, New York.",
+    "employees": 725,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:11.741994+00:00",
+    "website": "https://www.arrowfinancial.com"
+  },
   "ARQQ": {
     "company_name": "Arqit Quantum Inc.",
     "country": "United Kingdom",
@@ -185,6 +229,28 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:51:00.900200+00:00",
     "website": "https://www.altisource.com"
+  },
+  "ASTI": {
+    "company_name": "Ascent Solar Technologies, Inc",
+    "country": "United States",
+    "description": "Ascent Solar Technologies, Inc., a solar technology company, engages in the manufacture and sale of photovoltaic solar modules in the United States. The company's technology provides renewable power solutions to high-value production and specialty solar markets, including space power beaming, aerospace, satellites, near earth orbiting vehicles, fixed wing unmanned, aerial vehicles, aquatic, terrestrial, and other weight-sensitive markets. It markets and sells its products through direct customers, distributors, retailers, OEMs, system integrators and value-added resellers. Ascent Solar Technologies, Inc. was incorporated in 2005 and is based in Thornton, Colorado.",
+    "employees": 14,
+    "industry": "Solar",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:11.803910+00:00",
+    "website": "https://ascentsolar.com"
+  },
+  "ASYS": {
+    "company_name": "Amtech Systems, Inc.",
+    "country": "United States",
+    "description": "Amtech Systems, Inc., together with its subsidiaries, manufactures and sells capital equipment and related consumables for use in fabricating and packaging semiconductor devices in the United States, Canada, Mexico, China, Malaysia, Taiwan, Singapore, the Czech Republic, Austria, Hungary, the United Kingdom, Germany, and internationally. It operates through Thermal Processing Solutions and Semiconductor Fabrication Solutions segments. The company offers thermal processing equipment for use in solder reflow operations for advanced semiconductor packaging and electronics assembly; belt furnaces for producing power semiconductor packaging substrates and electronic components; and horizontal diffusion furnaces for use in wafer processing. It also provides double-sided wafer cleaning systems, entegrity head testers, substrate carriers, substrate polishing templates, substrate process chemicals, wafer processing lubricants, and coolants under the Entrepix, PR Hoffman, and Intersurface Dynamics brands. In addition, the company offers, and entegrity head tester, and CMP parts and service. The company sells its products to semiconductor substrate, device, and electronic assembly manufacturers, as well as ceramics and optics industries through sales personnel and a network of independent sales representatives and distributors. Amtech Systems, Inc. was incorporated in 1981 and is headquartered in Tempe, Arizona.",
+    "employees": 267,
+    "industry": "Semiconductor Equipment & Materials",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:11.810526+00:00",
+    "website": "https://www.amtechsystems.com"
   },
   "ATCH": {
     "company_name": "AtlasClear Holdings, Inc.",
@@ -251,6 +317,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:28.855212+00:00",
     "website": "https://www.aunainvestors.com"
+  },
+  "AVD": {
+    "company_name": "American Vanguard Corporation",
+    "country": "United States",
+    "description": "American Vanguard Corporation, through its subsidiaries, develops, manufactures, and markets synthetic, biological, and biorational products for agricultural, commercial, and consumer uses in the United States and internationally. The company synthesizes and formulates chemicals and ferments and extracts microbial products for crops, turf, ornamental plants, and human and animal health protection, such as insecticides, fungicides, herbicides, soil health, plant nutrition, molluscicides, growth regulators, soil fumigants, and biorationals in liquid, powder, and granular forms. It distributes its products through national distribution companies, buying groups, or co-operatives, as well as through sales offices, wholly owned distributors, sales force executives, and sales agents. American Vanguard Corporation was incorporated in 1969 and is headquartered in Newport Beach, California.",
+    "employees": 739,
+    "industry": "Agricultural Inputs",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:12.040967+00:00",
+    "website": "https://www.american-vanguard.com"
   },
   "AVTR": {
     "company_name": "Avantor, Inc.",
@@ -450,6 +527,17 @@
     "updated_at": "2026-12-09T00:51:04.461509+00:00",
     "website": ""
   },
+  "BMNM": {
+    "company_name": "Bimini Capital Management, Inc.",
+    "country": "United States",
+    "description": "Bimini Capital Management, Inc., through its subsidiaries, operates as a specialty finance company in the United States. The company operates through two segments: Asset Management and Investment Portfolio. The Asset Management segment includes investment advisory services by Bimini Advisors to Orchid Island Capital, Inc. and Royal Palm Capital, LLC. Its Investment Portfolio segment engages in investment activities conducted by Royal Palm Capital, LLC. It also invests in residential mortgage-backed securities. The company was formerly known as Opteum Inc. and changed its name to Bimini Capital Management, Inc. in September 2007. Bimini Capital Management, Inc. was incorporated in 2003 and is based in Vero Beach, Florida.",
+    "employees": 10,
+    "industry": "Asset Management",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:12.333708+00:00",
+    "website": "https://biminicapital.com"
+  },
   "BMNR": {
     "company_name": "Bitmine Immersion Technologies, Inc.",
     "country": "United States",
@@ -494,6 +582,17 @@
     "updated_at": "2026-12-09T00:51:05.314455+00:00",
     "website": "https://branchoutfood.com"
   },
+  "BORR": {
+    "company_name": "Borr Drilling Limited",
+    "country": "Bermuda",
+    "description": "Borr Drilling Limited operates as an offshore shallow-water drilling contractor to the oil and gas industry in the Americas, Southeast Asia, West Africa, the Middle East, North Africa, and Europe. It owns, contracts, and operates jack-up rigs for operations in shallow-water areas, such as the provision of related equipment and work crews to conduct oil and gas drilling and workover operations for exploration and production. It serves oil and gas exploration and production companies, such as integrated oil companies, state-owned national oil companies, and independent oil and gas companies. The company was formerly known as Magni Drilling Limited and changed its name to Borr Drilling Limited in December 2016. Borr Drilling Limited was incorporated in 2016 and is based in Hamilton, Bermuda.",
+    "employees": 2030,
+    "industry": "Oil & Gas Drilling",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:12.467004+00:00",
+    "website": "https://borrdrilling.com"
+  },
   "BPRN": {
     "company_name": "Princeton Bancorp, Inc.",
     "country": "United States",
@@ -526,6 +625,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:51:05.592998+00:00",
     "website": "https://www.busey.com"
+  },
+  "BVS": {
+    "company_name": "Bioventus Inc.",
+    "country": "United States",
+    "description": "Bioventus Inc., a medical device company, focuses on relieving pain and addressing musculoskeletal therapies in the United States and internationally. The company's product portfolio includes pain treatments, which comprise various intra-articular and hyaluronic acid injections; peripheral nerve stimulation products, such as Durolane, GELSYN-3, and SUPARTZ for the treatment of knee osteoarthritis; and Stimrouter to treat chronic peripheral pain, and TalisMann provides stimulation to the targeted peripheral nerve, as well as XCELL PRP System, a benchtop device that processes whole blood to produce high-yield PRP with a 10-minute single-spin cycle. It also offers precision bone resection for patients with degenerative spine conditions and spinal deformities, as well as enables precision ultrasonic neuro and general surgery to address brain tumors and pathologies of the liver and other organs; and bone graft substitutes, including various products that facilitate optimal bone fusion. In addition, the company provides neXus, an ultrasonic surgical system; BoneScalpel, a surgical solution enabling precise cuts in hard tissue; BoneScalpel Access, for bone removal with visualization; SonaStar system, a precise ablation and removal of soft tissue; SonaStar Elite handpiece and accessories; SonicOne, an ultrasonic cleansing and debridement system; Osteoamp, an allograft-derived bone graft for orthopedic, neurosurgical, and reconstructive bone grafting procedures; Signafuse bone graft; Purebone, a natural osteoconductive scaffold; and Reficio demineralized bone matrix. The company's restorative therapies include minimally invasive fracture treatments and rehabilitation products. Its products also include Exogen, an ultrasound bone stimulation system. The company sells its products to healthcare institutions, physicians, patients, distributors and dealers. Bioventus Inc. was founded in 2011 and is headquartered in Durham, North Carolina.",
+    "employees": 960,
+    "industry": "Medical Devices",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:12.490213+00:00",
+    "website": "https://www.bioventus.com"
   },
   "BWFG": {
     "company_name": "Bankwell Financial Group, Inc.",
@@ -724,6 +834,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:29.977473+00:00",
     "website": "https://www.clearwaterpaper.com"
+  },
+  "CMCL": {
+    "company_name": "Caledonia Mining Corp Plc",
+    "country": "",
+    "description": "Caledonia Mining Corp Plc operates in the Gold and Silver Ores industry (SEC SIC 1040).",
+    "exchange": "NYSE",
+    "industry": "Gold and Silver Ores",
+    "sector": "Gold and Silver Ores",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-12T11:53:13.271841+00:00",
+    "website": ""
   },
   "CMI": {
     "company_name": "Cummins Inc.",
@@ -1451,6 +1572,28 @@
     "updated_at": "2026-12-09T00:52:47.717681+00:00",
     "website": "https://www.gaia.com"
   },
+  "GAIIX": {
+    "company_name": "Gladstone Alternative Income Fund",
+    "country": "DE",
+    "description": "Gladstone Alternative Income Fund is a publicly traded SEC reporting issuer (CIK 0002026098).",
+    "exchange": "",
+    "industry": "",
+    "sector": "",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-12T11:53:16.200499+00:00",
+    "website": ""
+  },
+  "GAME": {
+    "company_name": "GameSquare Holdings, Inc.",
+    "country": "DE",
+    "description": "GameSquare Holdings, Inc. operates in the Services-Amusement & Recreation Services industry (SEC SIC 7900).",
+    "exchange": "Nasdaq",
+    "industry": "Services-Amusement & Recreation Services",
+    "sector": "Services-Amusement & Recreation Services",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-12T11:53:16.329684+00:00",
+    "website": ""
+  },
   "GLP": {
     "company_name": "Global Partners LP",
     "country": "United States",
@@ -1560,6 +1703,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:37.552542+00:00",
     "website": "https://www.graniteridge.com"
+  },
+  "GROV": {
+    "company_name": "Grove Collaborative Holdings, Inc.",
+    "country": "DE",
+    "description": "Grove Collaborative Holdings, Inc. operates in the Retail-Catalog & Mail-Order Houses industry (SEC SIC 5961).",
+    "exchange": "NYSE",
+    "industry": "Retail-Catalog & Mail-Order Houses",
+    "sector": "Retail-Catalog & Mail-Order Houses",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-12T11:53:16.817810+00:00",
+    "website": ""
   },
   "GSIT": {
     "company_name": "GSI Technology, Inc.",
@@ -1770,6 +1924,17 @@
     "updated_at": "2026-12-11T02:05:31.877310+00:00",
     "website": "https://kidoz.net"
   },
+  "KLXE": {
+    "company_name": "KLX Energy Services Holdings, Inc.",
+    "country": "United States",
+    "description": "KLX Energy Services Holdings, Inc. provides drilling, completions, production, and well intervention services and products to the onshore oil and gas producing regions of the United States. The company operates through three segments: Southwest, Rocky Mountains, and Northeast/Mid-Con. It provides directional drilling services; downhole navigational and rental tools businesses and support services, including well planning, site supervision, accommodation rentals, and other drilling rentals and various technologies, including gamma ray, azimuthal gamma ray, real-time continuous inclination and azimuth, rotary steerable, pressure-while-drilling, mode shifting, stick-slip and destructive dynamics, dynamic sequencing and real-time shock, and vibration modules. The company also offers coiled tubing and nitrogen services; wireline services, including pump down perforating, logging, and pipe recovery; pressure control products and services; wellhead and hydraulic fracturing rental products and services; flowback and testing services; thru-tubing technologies and services; fishing services; rig assist snubbing services; cementing products and services; acidizing and pressure pumping services; and downhole completion tools, such as toe sleeves, wet shoe cementing bypass subs, composite plugs, dissolvable plugs, liner hangers, stage cementing tools, inflatables, float and casing equipment, and retrievable completion tools. In addition, it provides production services comprising maintenance-related intervention services; production blow out preventers; mechanical wireline services; hydro-testing services; premium tubulars; and other specialized production tools. Further, the company provides intervention services consist of technicians and equipment that are focused on providing customers engineered solutions to downhole complications. KLX Energy Services Holdings, Inc. was incorporated in 2018 and is headquartered in Houston, Texas.",
+    "employees": 1548,
+    "industry": "Oil & Gas Equipment & Services",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:17.142062+00:00",
+    "website": "https://www.klx.com"
+  },
   "KRT": {
     "company_name": "Karat Packaging Inc.",
     "country": "United States",
@@ -1824,6 +1989,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:42.886478+00:00",
     "website": "https://www.standardbio.com"
+  },
+  "LARK": {
+    "company_name": "Landmark Bancorp, Inc.",
+    "country": "United States",
+    "description": "Landmark Bancorp, Inc. operates as the financial holding company for Landmark National Bank that provides various financial and banking services to its local communities. It offers non-interest bearing demand, money market, checking, and savings accounts, as well as time deposits, certificates of deposit, and treasury management services. The company also provides one-to-four family residential real estate, construction and land, commercial real estate, commercial, municipal, and agriculture loans; and consumer and other loans, such as automobile, boat, and home improvement and home equity loans, as well as insurance services. In addition, the company invests in certain investment and mortgage-related securities. It operates in the eastern, central, southeast, and southwest Kansas. Landmark Bancorp, Inc. was founded in 1885 and is headquartered in Manhattan, Kansas.",
+    "employees": 273,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:17.264146+00:00",
+    "website": "https://www.banklandmark.com"
   },
   "LCGMD": {
     "company_name": "Lion Copper Corp",
@@ -1901,6 +2077,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:32.181325+00:00",
     "website": "https://www.lakecitybank.com"
+  },
+  "LND": {
+    "company_name": "BrasilAgro - Companhia Brasileira de Propriedades Agr\u00edcolas",
+    "country": "Brazil",
+    "description": "BrasilAgro - Companhia Brasileira de Propriedades Agr\u00edcolas engages in the acquisition, development, exploration, and sale of agricultural properties in Brazil, Paraguay, and Bolivia. It operates through six segments: Real Estate, Grains, Sugarcane, Cattle Raising, Cotton, and Other. The company is involved in the cultivation of soybean, corn, cotton, bean, sorghum, sugarcane, cattle raising, and cotton lint and seed, as well as pasture; and production and sale of beef calves after weaning. It also engages in production, sale, import, and export of agriculture products and inputs, cattle raising and forestry activities; purchases, sells, and rents real estate in rural and/or urban properties; and sale of the raw products. In addition, the company provides real estate brokerage services; manages third-party assets; and operates farms through own and leased lands. BrasilAgro - Companhia Brasileira de Propriedades Agr\u00edcolas was incorporated in 2005 and is headquartered in S\u00e3o Paulo, Brazil.",
+    "employees": null,
+    "industry": "Farm Products",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:17.406044+00:00",
+    "website": "https://ri.brasil-agro.com"
   },
   "LNZA": {
     "company_name": "LanzaTech Global, Inc.",
@@ -2012,6 +2199,17 @@
     "updated_at": "2026-12-11T02:05:32.463243+00:00",
     "website": "https://www.mercadolibre.com"
   },
+  "METC": {
+    "company_name": "Ramaco Resources, Inc.",
+    "country": "United States",
+    "description": "Ramaco Resources, Inc. engages in the development, operation, and sale of metallurgical coal. The company's development portfolio includes the Elk Creek project that covers an area of approximately 20,200 acres located in southern West Virginia; the Berwind property covering an area of approximately 62,500 acres situated on the border of West Virginia and Virginia; the Knox Creek property, which covers an area of approximately 88,850 acres is located in Virginia; the Maben property covering an area of approximately 28,000 acres located in southern West Virginia; and the Brook Mine property that covers an area of approximately 15,800 acres located in northeastern Wyoming. It serves blast furnace steel mills and coke plants in North America, as well as metallurgical coal consumers internationally. Ramaco Resources, Inc. was founded in 2015 and is based in Lexington, Kentucky.",
+    "employees": 900,
+    "industry": "Coking Coal",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:17.647345+00:00",
+    "website": "https://ramacoresources.com"
+  },
   "MGY": {
     "company_name": "Magnolia Oil & Gas Corporation",
     "country": "United States",
@@ -2033,6 +2231,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:44.390039+00:00",
     "website": "https://www.mastechdigital.com"
+  },
+  "MIRA": {
+    "company_name": "MIRA Pharmaceuticals, Inc.",
+    "country": "United States",
+    "description": "MIRA Pharmaceuticals, Inc. operates as a pre-clinical-stage pharmaceutical development company with two neuroscience programs targeting a range of neurologic and neuropsychiatric disorders. The company holds exclusive U.S., Canadian, and Mexican rights for Ketamir-2, a next-generation oral NMDA receptor modulator, that has completed a Phase 1 clinical trial. It also offers oral pharmaceutical marijuana, MIRA-55, is under investigation for treating adult patients suffering from anxiety and cognitive decline, often associated with early-stage dementia; and SKNY-1, that is in preclinical stage for obesity and nicotine dependence. The company was formerly known as MIRA1a Therapeutics, Inc. MIRA Pharmaceuticals, Inc. was incorporated in 2020 and is based in Miami, Florida.",
+    "employees": null,
+    "industry": "Drug Manufacturers - General",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:17.715416+00:00",
+    "website": "https://mirapharmaceuticals.com"
   },
   "MLP": {
     "company_name": "Maui Land & Pineapple Company, Inc.",
@@ -2176,6 +2385,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:32.638140+00:00",
     "website": "https://www.noblecorp.com"
+  },
+  "NKLR": {
+    "company_name": "Terra Innovatum Global N.V.",
+    "country": "Italy",
+    "description": "Terra Innovatum Global N.V., a nuclear energy technology company, develops micro-modular nuclear reactors to deliver power solutions. The company offers SOLO, a micro-modular nuclear reactor which generates 1 megawatt electric of baseload power through a gas-cooled system utilizing commercially available low enriched uranium. It serves various industries including cement production, food processing, paper mills, chemical plants, pharmaceutical facilities, and mining operations. Terra Innovatum Global N.V. was founded in 2018 and is headquartered in Lucca, Italy.",
+    "employees": 5,
+    "industry": "Utilities - Regulated Electric",
+    "sector": "Utilities",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:17.953923+00:00",
+    "website": "https://www.terrainnovatum.com"
   },
   "NLY": {
     "company_name": "Annaly Capital Management, Inc.",
@@ -2397,6 +2617,17 @@
     "updated_at": "2026-12-11T02:05:33.042859+00:00",
     "website": "https://www.8co.holdings"
   },
+  "OSTX": {
+    "company_name": "OS Therapies Incorporated",
+    "country": "United States",
+    "description": "OS Therapies Incorporated, a clinical stage biopharmaceutical company, focuses on the identification, development, and commercialization of treatments for osteosarcoma and other solid tumors in the United States. The company's pipeline includes OST-HER2, an off-the-shelf immunotherapy for osteosarcoma patients; and OST-tunable drug conjugate (OST-tADC), an antibody-drug conjugate (ADC) silicone dioxide linker technology, with a plug-and-play platform that features tunable pH sensitive silicone linkers. The company was incorporated in 2018 and is based in Grasonville, Maryland.",
+    "employees": 4,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:18.340296+00:00",
+    "website": "https://ostherapies.com"
+  },
   "OWLS": {
     "company_name": "Obook Holdings Inc.",
     "country": "Taiwan",
@@ -2473,6 +2704,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:46.942576+00:00",
     "website": "https://www.pedevco.com"
+  },
+  "PESI": {
+    "company_name": "Perma-Fix Environmental Services, Inc.",
+    "country": "United States",
+    "description": "Perma-Fix Environmental Services, Inc., through its subsidiaries, operates as an environmental and technology know-how company in the United States. The company operates in two segments, Treatment and Services. The Treatment segment offers nuclear, low-level radioactive, mixed waste, hazardous and non-hazardous waste treatment, and processing and disposal services through treatment and storage facilities. This segment is also involved in the research and development activities to identify, develop, and implement waste processing techniques for problematic waste streams. The Services segment provides technical services, including professional radiological measurement and site survey of government and commercial installations; health physics services; integrated occupational safety and health services; consulting, engineering, project and waste management, environmental, decontamination and decommissioning (D&D) field, and technical and management personnel and services; and waste management services. This segment also offers nuclear services, including D&D of government and commercial facilities, including engineering, technology applications, specialty services, logistics, transportation, processing, and disposal; and license termination support, such as project management, planning, characterization, waste stream identification and delineation, remediation/demolition, compliance demonstration, final status survey, reporting, transportation, disposal, and emergency response. In addition, it maintains, services, maintains, calibrates, and sources health physics, IH and customized nuclear, environmental, and occupational safety and health instruments. The company serves research institutions, commercial companies, public utilities, and governmental agencies through direct sales to customers or through intermediaries. Perma-Fix Environmental Services, Inc. was incorporated in 1990 and is headquartered in Atlanta, Georgia.",
+    "employees": 293,
+    "industry": "Waste Management",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:18.503866+00:00",
+    "website": "https://www.perma-fix.com"
   },
   "PETS": {
     "company_name": "PetMed Express, Inc.",
@@ -2595,6 +2837,17 @@
     "updated_at": "2026-12-11T02:05:33.455082+00:00",
     "website": "https://www.power.us"
   },
+  "QCRH": {
+    "company_name": "QCR Holdings, Inc.",
+    "country": "United States",
+    "description": "QCR Holdings, Inc., a multi-bank holding company, provides commercial and consumer banking, and trust and asset management services. The company's deposit products include noninterest-bearing demand, interest-bearing demand, time, and brokered deposits. It also provides various commercial and retail lending/leasing, and investment services to corporations, partnerships, individuals, and government agencies. In addition, the company offers loans to small and mid-sized businesses; business loans, including lines of credit for working capital and operational purposes; term loans for the acquisition of facilities, equipment, and other purposes; commercial and residential real estate loans; and installment and other consumer loans, such as motor vehicle, home improvement, home equity, signature loans, and small personal credit lines, as well as issuance of trust preferred securities. QCR Holdings, Inc. was incorporated in 1993 and is headquartered in Moline, Illinois.",
+    "employees": 1016,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:18.829693+00:00",
+    "website": "https://www.qcrh.com"
+  },
   "QTRX": {
     "company_name": "Quanterix Corporation",
     "country": "United States",
@@ -2694,6 +2947,17 @@
     "updated_at": "2026-12-09T00:52:48.051681+00:00",
     "website": "https://www.reintx.com"
   },
+  "RRBI": {
+    "company_name": "Red River Bancshares, Inc.",
+    "country": "United States",
+    "description": "Red River Bancshares, Inc. operates as a bank holding company for Red River Bank that provides banking products and services to commercial and retail customers in the United States. The company offers various deposit products, including checking, saving, money market accounts, and time deposits. It provides commercial real estate loans; one-to-four family mortgage loans and home equity lines of credit; construction and development loans; commercial and industrial loans; small business administration paycheck protection program loans; tax-exempt loans; consumer loans to individuals for personal, family, and household purposes, including secured and unsecured installment and term loans; home mortgage loans; and lines of credit and standby letters of credit. In addition, the company offers treasury management, private banking, and brokerage; investment advisory, financial planning, and a suite of retirement plans; debit and credit cards, direct deposits, cashier's checks, and wire transfer services; online banking services, including access to account balances, online transfers, online bill payment, and electronic delivery of customer statements; and banking services in person, through ATMs, drive-through facilities, night deposits, telephone, mail, mobile banking, and remote deposits. Red River Bancshares, Inc. was incorporated in 1998 and is headquartered in Alexandria, Louisiana.",
+    "employees": 390,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:18.998494+00:00",
+    "website": "https://www.redriverbank.net"
+  },
   "SAMG": {
     "company_name": "Silvercrest Asset Management Group Inc.",
     "country": "United States",
@@ -2704,6 +2968,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:48.099900+00:00",
     "website": "https://www.silvercrestgroup.com"
+  },
+  "SBMW": {
+    "company_name": "Security Midwest Bancorp, Inc.",
+    "country": "United States",
+    "description": "Security Midwest Bancorp, Inc. operates as the bank holding company for Security Bank, s.b. that provides various financial products and services in Illinois. It offers a range of deposit accounts, including demand deposit accounts, savings accounts, money market accounts and certificate of deposit accounts. The company also provides lending products, such as one-to four-family residential real estate loans, multifamily real estate, commercial real estate loans, and commercial and industrial loans, as well as multi-family residential real estate loans, construction and development loans, farmland loans, commercial and industrial, and consumer loans. In addition, it invests in debt securities, such as mortgage-backed securities and collateralized mortgage obligations, municipal bonds, and the U.S. government and agency securities; and sells insurance on an agency basis and related products, as well as offers brokerage services. Further, it offers personal checking and saving accounts; youth accounts; credit and debit card; safe deposit boxes; security cents services; digital and mobile banking; online bill pay; and small business loans, as well as merchant services. Security Midwest Bancorp, Inc. was incorporated in 2024 and is based in Springfield, Illinois.",
+    "employees": 50,
+    "industry": "",
+    "sector": "",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:19.023013+00:00",
+    "website": "https://www.securitybk.com"
   },
   "SCND": {
     "company_name": "Scientific Industries, Inc.",
@@ -2738,6 +3013,17 @@
     "updated_at": "2026-12-11T02:05:33.781729+00:00",
     "website": "https://www.serinatx.com"
   },
+  "SF": {
+    "company_name": "Stifel Financial Corp.",
+    "country": "United States",
+    "description": "Stifel Financial Corp. operates as the bank holding company for Stifel, Nicolaus & Company, Incorporated that provides retail and institutional wealth management, and investment banking services to individual, corporations, municipalities, and institutions in the United States, the United Kingdom, Canada, and internationally. It operates in three segments: Global Wealth Management, Institutional Group, and Other. The company provides private client services, including securities transaction and financial planning services; securities brokerage services, such as the sale of equities, mutual funds, fixed income products, and insurance; institutional equity and fixed income sales, trading and research, and municipal finance services; investment banking services, such as mergers and acquisitions, public offerings, and private placements; and retail and commercial banking services comprising personal and commercial lending programs, as well as deposit accounts. It participates in and manages underwritings for corporate and public finance; and offers financial advisory and securities brokerage services. The company was founded in 1890 and is headquartered in Saint Louis, Missouri.",
+    "employees": 8900,
+    "industry": "Capital Markets",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:19.109022+00:00",
+    "website": "https://www.stifel.com"
+  },
   "SFUNY": {
     "company_name": "Fang Holdings Limited",
     "country": "China",
@@ -2759,6 +3045,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:33.803735+00:00",
     "website": "https://www.shorebancshares.com"
+  },
+  "SKAS": {
+    "company_name": "Saker Aviation Services, Inc.",
+    "country": "United States",
+    "description": "Saker Aviation Services, Inc. engages in the provision of financial advisory services. The company was formerly known as FirstFlight, Inc. and changed its name to Saker Aviation Services, Inc. in September 2009. Saker Aviation Services, Inc. was founded in 2003 and is based in New York, New York.",
+    "employees": 2,
+    "industry": "Airports & Air Services",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:19.142531+00:00",
+    "website": "https://www.sakeraviation.com"
   },
   "SKYD": {
     "company_name": "Skydance Corporation",
@@ -2870,6 +3167,17 @@
     "updated_at": "2026-12-11T02:05:34.062719+00:00",
     "website": "https://www.stereotaxis.com"
   },
+  "SUPA": {
+    "company_name": "Superplanet, Inc.",
+    "country": "United States",
+    "description": "Superplanet, Inc. operates as a bitcoin treasury company. It is also involved in advertising and media activation businesses. The company was formerly known as Super League Enterprise, Inc. and changed its name to Superplanet, Inc. in December 2026. Superplanet, Inc. was incorporated in 2014 and is based in Santa Monica, California.",
+    "employees": 31,
+    "industry": "Financial Data & Stock Exchanges",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:19.392887+00:00",
+    "website": "https://www.superplanet.com"
+  },
   "TEN": {
     "company_name": "Tsakos Energy Navigation Limited",
     "country": "Greece",
@@ -2891,6 +3199,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:34.091230+00:00",
     "website": "https://www.terex.com"
+  },
+  "TG": {
+    "company_name": "Tredegar Corporation",
+    "country": "United States",
+    "description": "Tredegar Corporation, through its subsidiaries, manufactures and sells aluminum extrusions, and polyethylene and polypropylene plastic films in the United States and internationally. It operates through Aluminum Extrusions and High performance films segments. The Aluminum Extrusions segment produces soft and medium strength alloyed, custom fabricated, and finished aluminum extrusions for the building and construction, automotive and transportation, consumer durable goods, machinery and equipment, electrical and renewable energy, and distribution markets; and manufactures mill, machined, anodized and painted and thermally improved aluminum extrusions to fabricators and distributors. This segment also manufactures and sells products, such as flooring trims under the Futura Transitions brand name; and structural aluminum framing systems under the TSLOTS brand name. The High performance films segment produces surface protection films used for protecting components of flat panel and flexible displays that are used in televisions, monitors, notebooks, smart phones, tablets, e-readers, electronic shelf labels, and automobiles under the UltraMask, ForceField, ForceField PEARL, Pearl A, and Obsidian brands. This segment provides adcanved packaging films for bathroom tissue and paper towels and films for other markets. The company was incorporated in 1988 and is headquartered in Richmond, Virginia.",
+    "employees": 1700,
+    "industry": "Metal Fabrication",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:19.453510+00:00",
+    "website": "https://www.tredegar.com"
   },
   "TGEN": {
     "company_name": "Tecogen Inc.",
@@ -3046,6 +3365,17 @@
     "updated_at": "2026-12-11T02:05:34.445157+00:00",
     "website": "https://www.ucbi.com"
   },
+  "UEC": {
+    "company_name": "Uranium Energy Corp.",
+    "country": "United States",
+    "description": "Uranium Energy Corp., together with its subsidiaries, engages in the exploration, pre-extraction, extraction, and processing of uranium and titanium concentrates properties in the United States, Canada, and the Republic of Paraguay. Its principal projects are located in Wyoming and Texas in the United States, as well as in Saskatchewan, Canada. The company was formerly known as Carlin Gold Inc. and changed its name to Uranium Energy Corp. in January 2005. The company was incorporated in 2003 and is headquartered in Corpus Christi, Texas.",
+    "employees": 257,
+    "industry": "Uranium",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:19.719586+00:00",
+    "website": "https://www.uraniumenergy.com"
+  },
   "UMAC": {
     "company_name": "Unusual Machines, Inc.",
     "country": "United States",
@@ -3167,6 +3497,17 @@
     "updated_at": "2026-12-11T02:05:34.622747+00:00",
     "website": "https://www.virtus.com"
   },
+  "VSTS": {
+    "company_name": "Vestis Corporation",
+    "country": "United States",
+    "description": "Vestis Corporation provides uniform rentals and workplace supplies in the United States and Canada. Its products include uniform options, such as shirts, pants, outerwear, gowns, scrubs, visibility garments, particulate-free garments, and flame-resistant garments, as well as shoes and accessories; and workplace supplies, including managed restroom supply services, first-aid supplies and safety products, floor mats, towels, and linens. The company serves manufacturing, hospitality, retail, food processing, food service, pharmaceuticals, healthcare, automotive, and cleanroom industries. Vestis Corporation was founded in 1936 and is headquartered in Roswell, Georgia.",
+    "employees": 17600,
+    "industry": "Rental & Leasing Services",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:19.930641+00:00",
+    "website": "https://www.vestis.com"
+  },
   "VTIX": {
     "company_name": "Virtuix Holdings Inc.",
     "country": "United States",
@@ -3188,6 +3529,28 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:34.723883+00:00",
     "website": "https://vtvtherapeutics.com"
+  },
+  "VYLR": {
+    "company_name": "Vylor Inc.",
+    "country": "United States",
+    "description": "Vylor Inc. operates as a seed and genetics company. It delivers a pipeline in the industry's elite germplasm and transformative sciences, such as biotechnology and gene editing. The company was founded in 1802 and is based in Johnston, Iowa.",
+    "employees": 21500,
+    "industry": "Shell Companies",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:20.031145+00:00",
+    "website": "https://www.vylor.com"
+  },
+  "WDC": {
+    "company_name": "Western Digital Corporation",
+    "country": "United States",
+    "description": "Western Digital Corporation engages in the development, manufacture, and sale of data storage devices and solutions based on hard disk drive (HDD) technology in the United States, Asia, Europe, the Middle East, and Africa. The company offers internal HDDs, data center drives, data center platforms, external drives, portable drives, NAS for home and office, and accessories. It sells its data storage devices and solutions through its computer sales personnel, dealers, distributors, retailers, and subsidiaries. The company has a collaboration with Open Quantum Design for the development of quantum error correction technology and related systems to advance reliable quantum computing. Western Digital Corporation was founded in 1970 and is headquartered in San Jose, California.",
+    "employees": 40000,
+    "industry": "Computer Hardware",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-12T11:53:20.033555+00:00",
+    "website": "https://www.westerndigital.com"
   },
   "WHD": {
     "company_name": "Cactus, Inc.",
