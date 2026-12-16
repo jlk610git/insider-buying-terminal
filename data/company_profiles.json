@@ -164,6 +164,17 @@
     "updated_at": "2026-12-15T16:03:05.534366+00:00",
     "website": "https://www.ashs.com"
   },
+  "AOMC": {
+    "company_name": "American Ocean Minerals Corpora",
+    "country": "United States",
+    "description": "American Ocean Minerals Corporation engages in establishing global supply chain for critical minerals and rare earth elements sourced from polymetallic nodules, containing minerals central to battery technology and the energy transition. The company offers various services for exploration of deep-sea critical minerals, including nickel, cobalt, copper, and manganese, such as deep ocean exploration, harvesting, and strategic partnerships. It also offers a platform that unites AOM-controlled and contracted areas with research and harvesting ships, logistics management, and U.S.-based processing. The company was incorporated in 2025 and is based in Tampa, Florida.",
+    "employees": null,
+    "industry": "Other Industrial Metals & Mining",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:26.724926+00:00",
+    "website": "https://www.aomusa.com"
+  },
   "AOMR": {
     "company_name": "Angel Oak Mortgage REIT, Inc.",
     "country": "United States",
@@ -725,6 +736,17 @@
     "updated_at": "2026-12-09T00:51:05.592998+00:00",
     "website": "https://www.busey.com"
   },
+  "BV": {
+    "company_name": "BrightView Holdings, Inc.",
+    "country": "United States",
+    "description": "BrightView Holdings, Inc., through its subsidiaries, provides commercial landscaping services in the United States. It operates in two segments, Maintenance Services and Development Services. The Maintenance Services segment delivers a suite of recurring commercial landscaping services, including mowing, gardening, mulching and snow removal, water management, irrigation maintenance, tree care, and golf course maintenance. Its customers' properties include corporate and commercial properties, homeowners associations, public parks, hotels and resorts, airport authorities, municipalities, hospitals and other healthcare facilities, educational institutions, restaurants and retail, and golf courses. The Development Services segment offers landscape architecture and development services for new facilities and redesign projects. This segment also provides project design and management services, landscape architecture and installation, irrigation installation, tree moving and installation, pool and water features, sports field, specialty turf maintenance, and other services. It operates as field consultant to Major League Baseball. The company was formerly known as BrightView Acquisition Holdings, Inc. BrightView Holdings, Inc. was founded in 1939 and is headquartered in Blue Bell, Pennsylvania.",
+    "employees": 16700,
+    "industry": "Specialty Business Services",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:27.409196+00:00",
+    "website": "https://www.brightview.com"
+  },
   "BVS": {
     "company_name": "Bioventus Inc.",
     "country": "United States",
@@ -790,6 +812,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:29.543418+00:00",
     "website": "https://www.caleres.com"
+  },
+  "CAPL": {
+    "company_name": "CrossAmerica Partners LP",
+    "country": "United States",
+    "description": "CrossAmerica Partners LP engages in the wholesale distribution of motor fuels, operation of convenience stores, and ownership and leasing of real estate used in the retail distribution of motor fuels in the United States. The company operates in two segments, Wholesale and Retail. The Wholesale segment engages in the wholesale distribution of motor fuels to lessee dealers and independent dealers. The Retail segment is involved in the sale of convenience merchandise; and retail sale of motor fuels at company operated retail sites and retail sites operated by commission agents. CrossAmerica GP LLC operates as the general partner of the company. The company was formerly known as Lehigh Gas Partners LP and changed its name to CrossAmerica Partners LP in October 2014. The company was founded in 1992 and is based in Allentown, Pennsylvania.",
+    "employees": null,
+    "industry": "Oil & Gas Refining & Marketing",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:27.515651+00:00",
+    "website": "https://www.crossamericapartners.com"
   },
   "CBAN": {
     "company_name": "Colony Bankcorp, Inc.",
@@ -857,6 +890,17 @@
     "updated_at": "2026-12-11T02:05:29.953907+00:00",
     "website": ""
   },
+  "CE": {
+    "company_name": "Celanese Corporation",
+    "country": "United States",
+    "description": "Celanese Corporation produces and sells engineered polymers worldwide. It operates through Engineered Materials and Acetyl Chain segments. The company offers ethylene acrylic elastomers, ethylene vinyl acetate pharmaceutical grade copolymers, liquid crystal polymers, long-fiber reinforced thermoplastics, nylon and polypropylene compounds and formulations, polyoxymethylene, ultra-high molecular weight polyethylene, and thermoplastic elastomers, polyesters, and vulcanizates for use in appliance, automotive, construction, consumer apparel, consumer electronics, electrical, energy storage, filtration equipment, industrial, medical, and telecommunication applications. It also provides acetic acid and anhydride, acetate flakes and tows, butyl acetates, emulsion polymers, ethyl acetates, ethylene vinyl acetate resins and compounds, formaldehydes, redispersible powders, and vinyl acetate monomers for use in adhesives, automotive parts, coatings, consumer goods, external thermal insulation composite systems, films, filtration, flexible packaging, food and beverage, food packaging, inks, lamination, lubricants, paints, paper finishing, pharmaceuticals, plasticizers, plasters and renders, solvents, textiles, and tiling applications. The company offers its products under the Amcel, AOPlus, Ateva, Avicor, Celanese, Celanex, Celanyl, Celcon, Celstran, Celvolit, Clarifoil, Crastin, Dur-O-Set, Dytron, ECOMID, EcoVAE, Elotex, Factor, Flexbond, Forprene, FRIANYL, Fortron, Geolast, GHR, GUR, Hostaform, Hytrel, Laprene, Melinex, MetaLX, Mowilith, MT, Mylar, NILAMID, Nylfor, OmniLon, Pibifor, Pibiter, Polifor, Resyn, Rynite, Santoprene, SlideX, Sofprene, Sofpur, Talcoprene, Tarnoform, Tecnoprene, TufCOR, Tynex, Vamac, VAntage, Vectra, Vinac, Vinamul, VitalDose, Zenite, and Zytel brands. It sells its products directly to customers and through distributors; and original equipment manufacturers and suppliers. Celanese Corporation was founded in 1912 and is headquartered in Irving, Texas.",
+    "employees": 11000,
+    "industry": "Chemicals",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:27.605258+00:00",
+    "website": "https://www.celanese.com"
+  },
   "CECO": {
     "company_name": "CECO Environmental Corp.",
     "country": "United States",
@@ -900,6 +944,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:54:32.745431+00:00",
     "website": "https://cgoncology.com"
+  },
+  "CHMG": {
+    "company_name": "Chemung Financial Corporation",
+    "country": "United States",
+    "description": "Chemung Financial Corporation operates as a bank holding company for Chemung Canal Trust Company that provides a range of banking, financing, fiduciary, and other financial services. The company provides demand, savings, and time deposits; non-interest and interest-bearing checking accounts; and insured money market deposits. It also offers commercial and agricultural loans comprising loans to small to mid-sized businesses; commercial and residential mortgage loans; and consumer loans, including home equity lines of credit and home equity term loans, as well as automobile loans. In addition, the company provides interest rate swaps, letters of credit, employee benefit plans, insurance products, mutual fund, brokerage, and tax preparation services. Further, it offers guardian, custodian, trustee, investment, pension, estate planning, and employee benefit administrative services, as well as acts as an agent for pension, profit-sharing, and other employee benefit trusts. The company was founded in 1833 and is based in Elmira, New York.",
+    "employees": 348,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:27.712284+00:00",
+    "website": "https://www.chemungcanal.com"
   },
   "CHRN": {
     "company_name": "ChronoScale Holdings Corporation",
@@ -1010,6 +1065,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:51:36.859568+00:00",
     "website": "https://www.connectonebank.com"
+  },
+  "CNTN": {
+    "company_name": "Canton Strategic Holdings, Inc.",
+    "country": "United States",
+    "description": "Canton Strategic Holdings, Inc. focuses on advancing institutional blockchain adoption and digitizing financial markets in the United States. The company operates as a validator and super validator on the Canton Network, which provides validation and liveness services to the network. It also provides locking-as-a-service (LaaS) to Canton Network super validators and featured applications, which locks its own Canton Coin (CC) on a customer's behalf while retaining legal and beneficial ownership. In addition, the company invests in the Canton ecosystem. The company was formerly known as Tharimmune, Inc. and changed its name to Canton Strategic Holdings, Inc. in February 2026. Canton Strategic Holdings, Inc. was incorporated in 2017 and is based in New York, New York.",
+    "employees": 12,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:27.828698+00:00",
+    "website": "https://www.cantonstrategic.com"
   },
   "COFS": {
     "company_name": "ChoiceOne Financial Services, Inc.",
@@ -1132,6 +1198,17 @@
     "updated_at": "2026-12-09T00:51:48.873905+00:00",
     "website": "https://www.claritev.com"
   },
+  "CTM": {
+    "company_name": "Castellum, Inc.",
+    "country": "United States",
+    "description": "Castellum, Inc., together with its subsidiaries, operates as a technology company in the United States and internationally. It offers intelligence analysis, software development and engineering, program management, strategic and mission planning, information assurance, cybersecurity and policy support, data analytics, and model-based systems engineering services. The company's products and services are used in information technology, electronic warfare, information warfare, and cybersecurity areas. It serves defense, intelligence, civilian agencies, and local and federal governments, as well as financial services, healthcare, and other users of large data applications. The company is based in Vienna, Virginia.",
+    "employees": 244,
+    "industry": "Information Technology Services",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.017429+00:00",
+    "website": "https://www.castellumus.com"
+  },
   "CTRN": {
     "company_name": "Citi Trends, Inc.",
     "country": "United States",
@@ -1165,6 +1242,17 @@
     "updated_at": "2026-12-09T00:51:49.172551+00:00",
     "website": "https://www.customersbank.com"
   },
+  "CULP": {
+    "company_name": "Culp, Inc.",
+    "country": "United States",
+    "description": "Culp, Inc. manufactures, sources, and sells fabrics and mattress covers, sewn covers, and cut and sewn kits for use in mattresses, foundations, and mattress sets in the United States, North America, the Far East, Asia, and internationally. The company operates in two segments, Bedding and Upholstery. The Bedding segment offers woven jacquards, knitted and converted fabrics, and sewn mattress covers for use in the production of bedding products, including mattresses, box springs, foundations, top of bed components, and bedding accessory products. The Upholstery segment provides woven jacquards and dobbies, velvets, suedes, faux leathers, and cut and sewn kits for use in the production of residential and commercial upholstered furniture, such as sofas, recliners, chairs, loveseats, sectionals, sofa-beds, and seating for offices and healthcare facilities; and hospitality industry comprising seating for restaurants, hotels, and theaters, as well as offers window treatment products and installation services for customers in the hospitality and commercial industries. The company was incorporated in 1972 and is headquartered in High Point, North Carolina.",
+    "employees": 887,
+    "industry": "Textile Manufacturing",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.050817+00:00",
+    "website": "https://www.culp.com"
+  },
   "CVBF": {
     "company_name": "CVB Financial Corp.",
     "country": "United States",
@@ -1175,6 +1263,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:01.515623+00:00",
     "website": "https://www.cbbank.com"
+  },
+  "CVGI": {
+    "company_name": "Commercial Vehicle Group, Inc.",
+    "country": "United States",
+    "description": "Commercial Vehicle Group, Inc., together with its subsidiaries, provides systems, assemblies, and components to the vehicle market and electric vehicle markets in North America, Europe, and the Asia-Pacific. The company operates in three segments: Global Seating, Global Electrical Systems, and Trim Systems and Components. The Global Seating segment designs, manufactures, and sells vehicle seats for the vehicle markets, including heavy duty (HD)trucks, medium duty (MD) trucks, last mile delivery trucks and vans, and construction and agriculture equipment; seats and components; and office seats. The Global Electrical Systems segment designs, manufactures, and sells cable and harness assemblies for high and low voltage applications, control boxes, dashboard assemblies, and design and engineering applications; and markets products for the construction, agricultural, industrial, automotive, truck, mining, rail, marine, power generation, and military/defense industries. The Trim Systems and Components segment designs, manufactures, and sells plastic components primarily for commercial vehicle market, MD/HD truck market and power sports, specialty vehicle applications, and diversified markets; vehicle accessories including wipers, mirrors, and sensors; thermoformed products, injection molded products, and reaction injection molded products; assemble components and fabric products; and molded products, instrument panels, cab interiors, and accessories. The company sells its products under the AdvancTEK, Moto Mirror, Sprague Devices, CVG, KAB Seating, National Seating, Bostrom Seating, Stratos, and RoadWatch brand names. Commercial Vehicle Group, Inc. was incorporated in 2000 and is headquartered in New Albany, Ohio.",
+    "employees": 6100,
+    "industry": "Auto Parts",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.065009+00:00",
+    "website": "https://cvgrp.com"
   },
   "CVM": {
     "company_name": "CEL-SCI Corporation",
@@ -1264,6 +1363,17 @@
     "updated_at": "2026-12-11T02:05:30.437236+00:00",
     "website": "https://www.firstcitizensbank.com"
   },
+  "DAIO": {
+    "company_name": "Data I/O Corporation",
+    "country": "United States",
+    "description": "Data I/O Corporation, together with its subsidiaries, engages in the design, manufacture, and sale of programming and security deployment systems and services for electronic device manufacturers in the United States, Germany, China, Mexico, and Korea. The company offers PSV systems off-line automated programming systems; PSV7000 high-mix automated programming system; and PSV5000 compact automated programming system, as well as LumenX and FlashPAK III programming non-automated systems. It offers its products for automotive electronics, medical devices, industrial controls, military/aerospace, semiconductor, consumer products, internet of things, wireless devices, edge AI, EMS and contract manufacturers, and programming centers industries. The company markets and sells its products to original equipment manufacturers in automotive and consumer electronics, internet of things, and industrial, as well as electronic manufacturing service contract manufacturers through direct sales, indirect sales representatives, and distributors. Data I/O Corporation was incorporated in 1969 and is headquartered in Redmond, Washington.",
+    "employees": 90,
+    "industry": "Electronic Components",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.227570+00:00",
+    "website": "https://www.dataio.com"
+  },
   "DAKT": {
     "company_name": "Daktronics, Inc.",
     "country": "United States",
@@ -1330,6 +1440,17 @@
     "updated_at": "2026-12-09T00:51:52.065343+00:00",
     "website": "https://www.donegalgroup.com"
   },
+  "DLPN": {
+    "company_name": "Dolphin Entertainment, Inc.",
+    "country": "United States",
+    "description": "Dolphin Entertainment, Inc., together with its subsidiaries, operates as an entertainment marketing and production company in the United States. It operates through two segments, Entertainment Publicity and Marketing, and Content Production. The Entertainment Publicity and Marketing segment offers diversified services, including public relations, entertainment and hospitality content marketing, strategic communications and marketing consulting, social media and influencer marketing, and celebrity booking services under the 42West, Shore Fire, The Door, The Digital Dept., Special Projects, Always Alpha, and Elle brands. Its Content Production segment develops, produces, and distributes feature films, television, and digital content under the Dolphin Films brand. The company also offers strategic marketing and publicity services to individuals and corporates in the motion picture, television, music, gaming, culinary, hospitality, lifestyle, and charitable industries; and marketing direction, public relations counsel, and media strategy services for video game publishers, eSports leagues, individual actors, filmmakers, recording artists, authors, and other entities in the gaming industry. The company was formerly known as Dolphin Digital Media, Inc. and changed its name to Dolphin Entertainment, Inc. in July 2017. Dolphin Entertainment, Inc. was founded in 1996 and is headquartered in Coral Gables, Florida.",
+    "employees": 271,
+    "industry": "Advertising Agencies",
+    "sector": "Communication Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.320406+00:00",
+    "website": "https://dolphinentertainment.com"
+  },
   "DLX": {
     "company_name": "Deluxe Corporation",
     "country": "United States",
@@ -1362,6 +1483,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:16.268686+00:00",
     "website": "https://www.dariohealth.com"
+  },
+  "DXR": {
+    "company_name": "Daxor Corporation",
+    "country": "United States",
+    "description": "Daxor Corporation engages in medical instrumentation and biotechnology operations. It develops the BVA-100 Blood Volume Analyzer, an instrument that measures human blood volume, in conjunction with Volumex, a single-use radiopharmaceutical diagnostic injection and collection kit. The company was formerly known as Idant Corporation and changed its name to Daxor Corporation in May 1973. Daxor Corporation was incorporated in 1971 and is headquartered in Oak Ridge, Tennessee. Daxor Corporation operates as a subsidiary of Estate Of Joseph Feldschuh.",
+    "employees": null,
+    "industry": "Medical Instruments & Supplies",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.349916+00:00",
+    "website": "https://www.daxor.com"
   },
   "ECVT": {
     "company_name": "Ecovyst Inc.",
@@ -1638,6 +1770,17 @@
     "updated_at": "2026-12-11T02:05:31.080522+00:00",
     "website": "https://www.fkc.bank"
   },
+  "FLG": {
+    "company_name": "Flagstar Bank, National Association",
+    "country": "United States",
+    "description": "Flagstar Bank, National Association provides banking products and services in the United States. The company's deposit products include interest-bearing checking and money market, savings, and non-interest-bearing accounts, as well as certificates of deposit. It offers loan products comprising multi-family loans; commercial real estate loans; acquisition, development, and construction loans; commercial and industrial loans; one-to-four family loans; specialty finance loans and leases; warehouse loans; and home equity lines of credit, as well as other consumer loans, including overdraft loans. The company offers non-deposit investment and insurance products; and online and mobile banking services. It primarily serves individuals, small and mid-size businesses, and professional associations. The company was formerly known as Flagstar Financial, Inc. Flagstar Bank, National Association was founded in 1859 and is headquartered in Hicksville, New York.",
+    "employees": 5631,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.685894+00:00",
+    "website": "https://www.flagstar.com"
+  },
   "FLNA": {
     "company_name": "Filana Therapeutics, Inc.",
     "country": "United States",
@@ -1748,6 +1891,17 @@
     "updated_at": "2026-12-09T00:52:23.488806+00:00",
     "website": "https://www.ftek.com"
   },
+  "FTH": {
+    "company_name": "Faeth Therapeutics, Inc.",
+    "country": "United States",
+    "description": "Faeth Therapeutics, Inc., a clinical-stage biotechnology company, engages in the discovery and development of therapeutics for cancer patients. The company offers PIKTOR, an investigational multi-node inhibitor of the PI3K/AKT/mTOR pathway in development for endometrial and breast cancer. It offers Solnerstotug, an active monoclonal antibody that is in clinical Phase 1/2 targeting the immune checkpoint VISTA for the treatment of solid tumors. The company's pipeline includes SNS-102 and SNS-103, an active monoclonal antibody, which are in early development stages for the treatment of solid tumors, as well as SNS-201 is a bispecific antibody targeting CD28. The company has a clinical trial collaboration and supply agreement with F. Hoffmann-La Roche Ltd (Roche) to evaluate PIKTOR in combination with the investigational medicine giredestrant in patients with hormone receptor-positive, HER2-negative (HR+/HER2-) advanced breast cancer. The company was formerly known as Sensei Biotherapeutics, Inc. and changed its name to Faeth Therapeutics, Inc. in June 2026. The company was incorporated in 1999 and is headquartered in Rockville, Maryland.",
+    "employees": 29,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.859420+00:00",
+    "website": "https://www.faeththerapeutics.com"
+  },
   "FULC": {
     "company_name": "Fulcrum Therapeutics, Inc.",
     "country": "United States",
@@ -1814,6 +1968,17 @@
     "updated_at": "2026-12-15T16:03:09.583309+00:00",
     "website": "https://www.gamesquare.com"
   },
+  "GEV": {
+    "company_name": "GE Vernova Inc.",
+    "country": "United States",
+    "description": "GE Vernova Inc., an energy company, engages in the provision of various products and services that generate, transfer, orchestrate, convert, and store electricity in the United States, Europe, Asia, the Middle East, and Africa. The company operates through three segments: Power, Wind, and Electrification. The Power segment designs, manufactures, and services gas, nuclear, hydro, and steam technologies. It serves industrial, government, and other customers. The Wind segment offers wind generation technologies, including onshore and offshore wind turbines and blades. The Electrification segment provides grid solutions; power conversion; electrification software; and solar and storage solutions technologies required for the transmission, distribution, conversion, storage, and orchestration of electricity from point of generation to point of consumption. The company was incorporated in 2023 and is headquartered in Cambridge, Massachusetts.",
+    "employees": 78000,
+    "industry": "Specialty Industrial Machinery",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.958011+00:00",
+    "website": "https://www.gevernova.com"
+  },
   "GEVO": {
     "company_name": "Gevo, Inc.",
     "country": "United States",
@@ -1824,6 +1989,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:09.567293+00:00",
     "website": "https://gevo.com"
+  },
+  "GLBS": {
+    "company_name": "Globus Maritime Limited",
+    "country": "Greece",
+    "description": "Globus Maritime Limited operates as a dry bulk shipping company that provides marine transportation services internationally. It owns, operates, and manages a fleet of dry bulk vessels that transport iron ore, coal, grain, steel products, cement, alumina, and other dry bulk cargoes. As of September 14, 2026, the company operated ten dry bulk vessels with a total carrying capacity of 744,622 deadweight tonnage. It charters its vessels to operators, trading houses, shipping companies and producers, and government-owned entities. The company was incorporated in 2006 and is based in Athens, Greece.",
+    "employees": 25,
+    "industry": "Marine Shipping",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:28.989411+00:00",
+    "website": "https://www.globusmaritime.gr"
   },
   "GLP": {
     "company_name": "Global Partners LP",
@@ -1979,6 +2155,17 @@
     "updated_at": "2026-12-09T00:52:47.005078+00:00",
     "website": "https://www.gyrodyne.com"
   },
+  "HBCP": {
+    "company_name": "Home Bancorp, Inc.",
+    "country": "United States",
+    "description": "Home Bancorp, Inc. operates as the bank holding company for Home Bank, National Association that provides various banking products and services for individuals and businesses in Louisiana, Mississippi, and Texas, the United States. The company offers deposit products, including interest-bearing and noninterest-bearing checking, money market, savings, NOW, and certificates of deposit accounts; custodial accounts; health savings and individual retirement accounts; and statement savings. It also provides various loan products comprising one-to four-family first mortgage loans, home equity loans and lines, commercial real estate loans, construction and land loans, multi-family residential loans, commercial and industrial loans, and consumer loans; personal loans, including auto, savings and CD secured, unsecured, and credit builder loans; and business loans, such as business term and SBA loans. In addition, the company invests in loans and securities. Further, it offers debit and credit cards; account services; treasury management, such as online banking and bill pay, mobile banking, remote deposit capture, positive pay, and ACH positive pay services; merchant card services; and payroll cards. Home Bancorp, Inc. was founded in 1908 and is headquartered in Lafayette, Louisiana.",
+    "employees": 486,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.198018+00:00",
+    "website": "https://www.home24bank.com"
+  },
   "HIND": {
     "company_name": "Vyome Holdings, Inc.",
     "country": "United States",
@@ -2023,6 +2210,17 @@
     "updated_at": "2026-12-11T02:05:31.717931+00:00",
     "website": "https://homestolife.com"
   },
+  "HYNE": {
+    "company_name": "Hoyne Bancorp, Inc.",
+    "country": "United States",
+    "description": "Hoyne Bancorp, Inc. operates as the bank holding company for Hoyne Savings Bank that provides various financial products and services in the United States. The company offers money market, checking, savings, and certificates of deposit accounts; and individual retirement accounts. It also provides commercial real estate loans, business lines of credit, business loans, and construction loans. Hoyne Bancorp, Inc. was founded in 1887 and is headquartered in Oak Park, Illinois.",
+    "employees": 61,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.254582+00:00",
+    "website": "https://www.hoyne.com"
+  },
   "IBCP": {
     "company_name": "Independent Bank Corporation",
     "country": "United States",
@@ -2033,6 +2231,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:43.547855+00:00",
     "website": "https://www.independentbank.com"
+  },
+  "IBOC": {
+    "company_name": "International Bancshares Corporation",
+    "country": "United States",
+    "description": "International Bancshares Corporation, a multibank financial holding company, engages in the provision of commercial and retail banking services in Texas and the State of Oklahoma. The company accepts checking and saving deposits; and offers commercial, real estate, personal, home improvement, automobile, and other installment and term loans. It also provides international banking services, including letters of credit, commercial and industrial loans, and foreign exchange services. In addition, it offers other banking related services, such as credit cards, safety deposit boxes, collections, escrow, drive up and walk up facilities, and other customary banking services; and internet and mobile banking services, as well as securities products through third party providers. The company offers its banking services through ATM network and retail locations in shopping malls and other places. International Bancshares Corporation was founded in 1966 and is headquartered in Laredo, Texas.",
+    "employees": 2126,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.277612+00:00",
+    "website": "https://www.ibc.com"
   },
   "IDAI": {
     "company_name": "T Stamp Inc.",
@@ -2066,6 +2275,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:31.726461+00:00",
     "website": "https://www.ies-co.com"
+  },
+  "ILPT": {
+    "company_name": "Industrial Logistics Properties Trust",
+    "country": "United States",
+    "description": "Industrial Logistics Properties Trust is a real estate investment trust focused on owning and leasing high quality industrial and logistics properties. As of September 30, 2026, ILPT's portfolio consisted of 409 properties containing approximately 59.6 million rentable square feet located in 39 states. Approximately 79% of ILPT's annualized rental revenues as of September 30, 2026, are derived from investment grade tenants, tenants that are subsidiaries of investment grade rated entities or Hawaii land leases. ILPT is managed by The RMR Group, a leading U.S. alternative asset management company with over 37 billion Dollars in assets under management as of September 30, 2026, and 40 years of institutional experience in buying, selling, financing and operating commercial real estate. Industrial Logistics Properties Trust is headquartered in Newton, MA. Industrial Logistics Properties Trust was incorporated in 2017 in Maryland.",
+    "employees": null,
+    "industry": "REIT - Industrial",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.338207+00:00",
+    "website": "https://www.ilptreit.com"
   },
   "IMKTA": {
     "company_name": "Ingles Markets, Incorporated",
@@ -2254,6 +2474,17 @@
     "updated_at": "2026-12-09T00:52:42.886478+00:00",
     "website": "https://www.standardbio.com"
   },
+  "LADR": {
+    "company_name": "Ladder Capital Corp",
+    "country": "United States",
+    "description": "Ladder Capital Corp operates as an internally-managed real estate investment trust in the United States. It operates through three segments: Loans, Securities, and Real Estate. The Loans segment originates and acquires balance sheet loans that provide interim financing to borrowers seeking short-term capital for the acquisition or transition of commercial real estate; originates conduit loans, which are first mortgage loans on commercial real estate properties for sale in commercial mortgage-backed securities securitizations; and invests in note purchase financings, subordinated debt, mezzanine debt, and other structured finance products related to commercial real estate. Its Securities segment invests in CMBS, U.S. Agency securities, corporate bonds, equity securities, and U.S. Treasury securities that are not classified as cash and cash equivalents. The Real Estate segment engages in net leased properties, other diversified real estate, and investments in unconsolidated ventures. The company qualifies as a real estate investment trust for federal income tax purposes. It generally would not be subject to federal corporate income taxes if it distributes at least 90% of its taxable income to its stockholders. Ladder Capital Corp was founded in 2008 and is headquartered in New York, New York.",
+    "employees": 60,
+    "industry": "REIT - Mortgage",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.585078+00:00",
+    "website": "https://www.laddercapital.com"
+  },
   "LARK": {
     "company_name": "Landmark Bancorp, Inc.",
     "country": "United States",
@@ -2363,6 +2594,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:32.181325+00:00",
     "website": "https://www.lakecitybank.com"
+  },
+  "LMND": {
+    "company_name": "Lemonade, Inc.",
+    "country": "United States",
+    "description": "Lemonade, Inc. provides various insurance products in the United States, Europe, and the United Kingdom. The company provides renters and homeowners, building, car, pet, and life insurance products, as well as landlord insurance products. It also offers insurance for stolen or damaged property, personal liability that protects its customers if they are responsible for an accident or damage to another person or their property, and pet insurance. In addition, it operates as an agent for other insurance companies. The company was formerly known as Lemonade Group, Inc. Lemonade, Inc. was incorporated in 2015 and is headquartered in New York, New York.",
+    "employees": 1282,
+    "industry": "Insurance - Property & Casualty",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.711518+00:00",
+    "website": "https://www.lemonade.com"
   },
   "LND": {
     "company_name": "BrasilAgro - Companhia Brasileira de Propriedades Agr\u00edcolas",
@@ -2496,6 +2738,39 @@
     "updated_at": "2026-12-15T16:03:11.208530+00:00",
     "website": "https://www.maac.com"
   },
+  "MAMA": {
+    "company_name": "Mama's Creations, Inc.",
+    "country": "United States",
+    "description": "Mama's Creations, Inc., together with its subsidiaries, manufactures and markets fresh deli-prepared foods in the United States. The company offers chicken, beef and turkey meatballs, meat loaf, sausage-related products, and pasta and rice entrees; olives, olive mixes, and savory products; and hot bars, salad bars, prepared foods, sandwich, and cold deli and foods-to-go sections. It sells its products directly to supermarkets, club chains, mass-market retailers; and food retailer and distributors, as well as through website and social media channels. The company was formerly known as MamaMancini's Holdings, Inc. and changed its name to Mama's Creations, Inc. in August 2023. Mama's Creations, Inc. was incorporated in 2009 and is headquartered in East Rutherford, New Jersey.",
+    "employees": 581,
+    "industry": "Packaged Foods",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.920533+00:00",
+    "website": "https://www.mamascreations.com"
+  },
+  "MBBC": {
+    "company_name": "Marathon Bancorp, Inc.",
+    "country": "United States",
+    "description": "Marathon Bancorp, Inc. operates as a bank holding company for Marathon Bank that provides banking products and services in the United States. It offers deposit account products, including non-interest-bearing checking, interest-bearing checking, money market, savings, individual retirement, and certificate of deposit accounts. The company also provides lending products, such as one-to-four family residential real estate, commercial real estate, construction, commercial and industrial, multifamily real estate, and consumer loans, as well as home and personal loans. In addition, it offers vehicle and equipment financing, small business administration, commercial checking, credit and debit cards, and treasury management, as well as online and mobile banking services. Further, the company provides ATM facilities. Marathon Bancorp, Inc. was founded in 2020 and is based in Wausau, Wisconsin.",
+    "employees": 31,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.919653+00:00",
+    "website": "https://marathonbancorp.com"
+  },
+  "MBWM": {
+    "company_name": "Mercantile Bank Corporation",
+    "country": "United States",
+    "description": "Mercantile Bank Corporation operates as the bank holding company for Mercantile Bank that provides commercial and retail banking services to small- to medium-sized businesses and individuals in the United States. The company accepts various deposit products, such as checking, savings, and term certificate accounts; time deposits; and certificates of deposit. It also provides commercial and industrial loans; vacant land, land development, and residential construction loans; owner and non-owner occupied real estate loans; multi-family and residential rental property loans; single-family residential real estate loans; home equity line of credit programs; consumer loans, such as new and used automobile and boat loans, and credit cards, as well as overdraft protection services; and residential mortgage and instalment loans. In addition, the company offers courier services and safe deposit boxes; and insurance products, such as private passenger automobile, homeowners, personal inland marine, boat owners, recreational vehicle, dwelling fire, umbrella policies, small business, and life insurance products. Mercantile Bank Corporation was incorporated in 1997 and is headquartered in Grand Rapids, Michigan.",
+    "employees": 812,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:29.937528+00:00",
+    "website": "https://mercbank.com"
+  },
   "MCB": {
     "company_name": "Metropolitan Bank Holding Corp.",
     "country": "United States",
@@ -2550,6 +2825,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-12T11:53:17.647345+00:00",
     "website": "https://ramacoresources.com"
+  },
+  "MGEE": {
+    "company_name": "MGE Energy, Inc.",
+    "country": "United States",
+    "description": "MGE Energy, Inc., through its subsidiaries, operates as a public utility holding company in the United States. It operates through Regulated Electric Utility Operations; Regulated Gas Utility Operations; Nonregulated Energy Operations; Transmission Investments; and All Other segments. The company generates, purchases, and distributes electricity; purchases and distributes natural gas; owns and leases electric generating capacity; and plans, constructs, operates, maintains, and expands transmission facilities to provide transmission power services. It also generates electricity from coal-fired, gas-fired, and renewable energy sources and provides solar and wind generation, and battery storage services. As of December 31, 2025, the company owned and operated 811 miles of overhead electric distribution lines; 1,386 miles of underground electric distribution cables; 47 substations with an installed capacity of 1.2 million kVA; and gas facilities, including 3,117 miles of distribution mains, as well as supplied electric service to approximately 170,000 customers. MGE Energy, Inc. has a strategic partnership with Realta Fusion Inc. and Madison Gas and Electric Company. MGE Energy, Inc. was incorporated in 2001 and is headquartered in Madison, Wisconsin.",
+    "employees": 726,
+    "industry": "Utilities - Regulated Electric",
+    "sector": "Utilities",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:30.036798+00:00",
+    "website": "https://www.mgeenergy.com"
   },
   "MGY": {
     "company_name": "Magnolia Oil & Gas Corporation",
@@ -2694,6 +2980,17 @@
     "updated_at": "2026-12-09T00:52:45.034430+00:00",
     "website": "https://www.magnachip.com"
   },
+  "NASDAQSVC": {
+    "company_name": "Service Properties Trust",
+    "country": "MD",
+    "description": "Service Properties Trust operates in the Real Estate Investment Trusts industry (SEC SIC 6798).",
+    "exchange": "Nasdaq",
+    "industry": "Real Estate Investment Trusts",
+    "sector": "Real Estate Investment Trusts",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-16T09:51:30.529794+00:00",
+    "website": ""
+  },
   "NAT": {
     "company_name": "Nordic American Tankers Limited",
     "country": "Bermuda",
@@ -2749,6 +3046,17 @@
     "updated_at": "2026-12-12T11:53:17.953923+00:00",
     "website": "https://www.terrainnovatum.com"
   },
+  "NKSH": {
+    "company_name": "National Bankshares, Inc.",
+    "country": "United States",
+    "description": "National Bankshares, Inc. operates as the bank holding company for the National Bank of Blacksburg that provides retail and commercial banking products and services to individuals, businesses, non-profits, and local governments. The company accepts interest-bearing and non-interest-bearing demand deposit accounts, money market deposit accounts, savings accounts, certificates of deposit, health savings accounts, and individual retirement accounts. Its loan products include commercial non-real estate loans, including commercial and agricultural loans; commercial and consumer real estate loans; residential real estate loans; home equity loans; various consumer loans, such as credit cards, automobile, and other consumer loans; and public sector and IDA loans, as well as loans for the construction of commercial and residential properties. The company also provides business and consumer debit and credit cards; letters of credit, night depository, safe deposit boxes, utility payment services, and automatic funds transfer; wealth management, trust, and estate services; non-deposit investment and insurance products; and telephone, mobile, and Internet banking services, as well as operates automated teller machines. The company was founded in 1891 and is headquartered in Blacksburg, Virginia.",
+    "employees": 245,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:30.312717+00:00",
+    "website": "https://www.nationalbankshares.com"
+  },
   "NLY": {
     "company_name": "Annaly Capital Management, Inc.",
     "country": "United States",
@@ -2782,6 +3090,17 @@
     "updated_at": "2026-12-09T00:52:45.563178+00:00",
     "website": ""
   },
+  "NPB": {
+    "company_name": "Northpointe Bancshares, Inc.",
+    "country": "United States",
+    "description": "Northpointe Bancshares, Inc. operates as the bank holding company for Northpointe Bank provides various banking products and services in the United States. It operates through two segments: Mortgage Purchase Program and Retail Banking. The company offers digital deposit banking, such as noninterest-bearing accounts, savings, money-market demand accounts, and certificates of deposits; personal and business banking; and health saving accounts; home loans; mortgage purchase program; residential mortgage lending; and custodial deposit services. Northpointe Bancshares, Inc. was incorporated in 1998 and is headquartered in Grand Rapids, Michigan.",
+    "employees": 483,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:30.379031+00:00",
+    "website": "https://www.northpointe.com"
+  },
   "NRGV": {
     "company_name": "Energy Vault Holdings, Inc.",
     "country": "United States",
@@ -2814,6 +3133,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:32.821314+00:00",
     "website": "https://www.nrxpharma.com"
+  },
+  "NSPR": {
+    "company_name": "InspireMD, Inc.",
+    "country": "United States",
+    "description": "InspireMD, Inc., a medical device company, focuses on the development and commercialization of products for the treatment of carotid artery disease and other vascular conditions in the United States, Germany, Italy, Russia, Poland, and internationally. It offers MicroNet, a biocompatible polymer mesh material for medical implants, as well as for treating plaque prolapse and embolization; CGuard carotid embolic prevention system (EPS) for use in carotid artery applications; CGuard Prime Carotid Stent System; and SwitchGuard neuroprotection system to provide flow reversal of cerebral protection in carotid interventions, as well as treating acute stroke with tandem lesions. The company was founded in 2005 and is headquartered in Miami, Florida.",
+    "employees": 127,
+    "industry": "Medical Devices",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:30.437097+00:00",
+    "website": "https://www.inspiremd.com"
   },
   "NTB": {
     "company_name": "The Bank of N.T. Butterfield & Son Limited",
@@ -3222,6 +3552,28 @@
     "updated_at": "2026-12-09T00:52:47.593864+00:00",
     "website": "https://www.painreform.com"
   },
+  "PROK": {
+    "company_name": "ProKidney Corp.",
+    "country": "United States",
+    "description": "ProKidney Corp., a clinical-stage biotechnology company, engages in the development of cell therapies for the treatment of chronic kidney diseases in the United States. The company develops rilparencel, a cell therapy with autologous selected renal cells, which is in Phase III clinical trial for the treatment of advanced chronic kidney disease and type 2 diabetes. It is also involved in the development of cryopreserved versions of rilparencel, including REGEN-006 and REGEN-008 which are both in Phase III clinical trials; REGEN-002, REGEN-003, and REGEN-007 which are in Phase II clinical trials; and REGEN-004 which is Phase I clinical trial. The company was founded in 2015 and is headquartered in Winston-Salem, North Carolina.",
+    "employees": 231,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.063969+00:00",
+    "website": "https://prokidney.com"
+  },
+  "PRPO": {
+    "company_name": "Precipio, Inc.",
+    "country": "United States",
+    "description": "Precipio, Inc., a healthcare biotechnology company, provides cancer diagnostic products, reagents, and services in the United States. It provides diagnostic blood cancer testing services. The company offers HemeScreen, a suite of robust genetic diagnostic panels; and IV-Cell, a proprietary cell culture media that enables simultaneous culturing of four hematopoietic cell lineages. It offers biomarker testing and clinical project services to bio-pharma customers. Precipio, Inc. is based in New Haven, Connecticut.",
+    "employees": 61,
+    "industry": "Diagnostics & Research",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.072510+00:00",
+    "website": "https://www.precipiodx.com"
+  },
   "PRTA": {
     "company_name": "Prothena Corporation plc",
     "country": "Ireland",
@@ -3276,6 +3628,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:33.614154+00:00",
     "website": "https://www.quanterix.com"
+  },
+  "QUIK": {
+    "company_name": "QuickLogic Corporation",
+    "country": "United States",
+    "description": "QuickLogic Corporation operates as a fabless semiconductor company. The company offers embedded Field Programmable Gate Array (eFPGA) intellectual property and specialized FPGA devices used in various applications; and end-to-end artificial intelligence/machine learning solution with accurate sensor algorithms using AI technology. It also provides eFPGA IP licensing, discrete FPGA devices, and related development tools and software. In addition, the company engages in the eFPGA IP Licensing business and associated professional services, consisting of development and integration of eFPGA technology into custom semiconductor solutions. Further, the company offers silicon products, such as EOS, ArcticLink III, PolarPro 3, PolarPro II, PolarPro, and Eclipse II products; Software as a Service (SaaS) subscriptions; and PASIC 3 and QuickRAM, as well as programming hardware and design software services. It markets and sells its products to defense industrial base contractors, the U.S. government entities, system OEMs, and fabless semiconductor companies through a network of sales managers and distributors in North America, Europe, and the Asia Pacific. QuickLogic Corporation was founded in 1988 and is headquartered in San Jose, California.",
+    "employees": 51,
+    "industry": "Semiconductors",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.164818+00:00",
+    "website": "https://www.quicklogic.com"
   },
   "RAKR": {
     "company_name": "Rainmaker Worldwide Inc.",
@@ -3332,6 +3695,17 @@
     "updated_at": "2026-12-09T00:52:47.797033+00:00",
     "website": "https://www.rgcresources.com"
   },
+  "RHEP": {
+    "company_name": "Regional Health Properties, Inc.",
+    "country": "United States",
+    "description": "Regional Health Properties, Inc., together with its subsidiaries, operates as a healthcare company that owns, operates, and invests in healthcare real estate and operating businesses. The company owns and operates skilled nursing and senior housing communities that provide a range of healthcare and residential services, including sub-acute and post-acute skilled nursing care, intermediate nursing care, rehabilitative therapy, memory care, Alzheimer's and dementia care, and senior living services. It also engages in the owning and leasing/subleasing of healthcare facilities, including skilled nursing facilities and assisted living facilities to third-party tenants. The company was formerly known as AdCare Health Systems, Inc. and changed its name to Regional Health Properties, Inc. in October 2017. Regional Health Properties, Inc. was incorporated in 1991 and is headquartered in Atlanta, Georgia.",
+    "employees": 731,
+    "industry": "Medical Care Facilities",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.227196+00:00",
+    "website": "https://regionalhealthproperties.com"
+  },
   "RIG": {
     "company_name": "Transocean Ltd.",
     "country": "Switzerland",
@@ -3353,6 +3727,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:53:09.283135+00:00",
     "website": "https://www.suncrete.com"
+  },
+  "RNGR": {
+    "company_name": "Ranger Energy Services, Inc.",
+    "country": "United States",
+    "description": "Ranger Energy Services, Inc. provides onshore high specification well service rigs, wireline services, and complementary services to exploration and production companies in the United States. It operates through three segments: High Specification Rigs, Wireline Services, and Processing Solutions and Ancillary Services. The High Specification Rigs segment offers well service rigs and complementary equipment and services to facilitate operations throughout the lifecycle of a well; and well maintenance services. This segment has a fleet of 431 well service rigs. The Wireline Services segment provides wireline production and intervention services to provide information to identify and resolve well production problems through cased hole logging, perforating, mechanical, and pipe recovery services; wireline completion services that are used primarily for pump down perforating operations to create perforations or entry holes through the production casing; and pumping services. This segment has a fleet of 65 wireline units and 29 high-pressure pump trucks. The Processing Solutions and Ancillary Services segment rents well service-related equipment consisting of fluid pumps, power swivels, well control packages, hydraulic catwalks, frac tanks, pipe racks, and pipe handling tools; and coiled tubing, decommissioning, and snubbing services, as well as provides proprietary and modular equipment for the processing of natural gas streams. This segment also engages in the rental, installation, commissioning, operation, and maintenance of mechanical refrigeration units, nitrogen gas liquid stabilizer units, nitrogen gas liquid storage units, and related equipment. The company was founded in 2014 and is headquartered in Houston, Texas.",
+    "employees": 2300,
+    "industry": "Oil & Gas Equipment & Services",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.323201+00:00",
+    "website": "https://www.rangerenergy.com"
   },
   "RNTX": {
     "company_name": "Rein Therapeutics Inc.",
@@ -3442,6 +3827,17 @@
     "updated_at": "2026-12-11T02:05:33.781729+00:00",
     "website": "https://www.serinatx.com"
   },
+  "SEVN": {
+    "company_name": "Seven Hills Realty Trust",
+    "country": "United States",
+    "description": "Seven Hills Realty Trust, a real estate investment trust, focuses on originating and investing in first mortgage loans secured by middle market and transitional commercial real estate in the United States. The company has elected to be taxed as a real estate investment trust. As a result, the company would not be subject to corporate income tax on that portion of its net income that is distributed to shareholders. The company was formerly known as RMR Mortgage Trust. Seven Hills Realty Trust was founded in 2008 and is headquartered in Newton, Massachusetts.",
+    "employees": null,
+    "industry": "REIT - Mortgage",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.435860+00:00",
+    "website": "https://sevnreit.com"
+  },
   "SF": {
     "company_name": "Stifel Financial Corp.",
     "country": "United States",
@@ -3497,6 +3893,17 @@
     "updated_at": "2026-12-11T02:05:33.804560+00:00",
     "website": "https://www.skydance.com"
   },
+  "SKYE": {
+    "company_name": "Skye Bioscience, Inc.",
+    "country": "United States",
+    "description": "Skye Bioscience, Inc., a clinical-stage biotechnology company, develops molecules that modulate G-protein-coupled receptors to treat obesity, overweight, and related metabolic diseases. The company's lead clinical asset is nimacimab, a peripherally-restricted negative allosteric modulating antibody targeting cannabinoid receptor 1 (CB1) administered as a subcutaneous injectable, which targets CB1 receptors in peripheral tissues including adipose, liver, and muscle tissues with limited central nervous system accumulation. Nimacimab addresses metabolic processes related to energy expenditure, fat mobilization, leptin sensitivity, appetite regulation, and satiety signaling. Skye Bioscience, Inc. was formerly known as Emerald Bioscience Inc. and changed its name to Skye Bioscience, Inc. in December 2020. Skye Bioscience, Inc. was incorporated in 2011 and is based in San Diego, California.",
+    "employees": 12,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.537309+00:00",
+    "website": "https://skyebioscience.com"
+  },
   "SKYQ": {
     "company_name": "Sky Quarry Inc.",
     "country": "United States",
@@ -3507,6 +3914,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:48.334412+00:00",
     "website": "https://skyquarry.com"
+  },
+  "SMID": {
+    "company_name": "Smith-Midland Corporation",
+    "country": "United States",
+    "description": "Smith-Midland Corporation invents, develops, manufactures, markets, leases, licenses, sells, and installs various precast concrete products and systems. The company offers SlenderWall lightweight construction panel, a lightweight exterior cladding used for the exterior walls of buildings; Sierra Wall that provides sound and sight barrier for use alongside highways around residential, industrial, and commercial properties; J-J Hooks highway safety barriers, which are used on roadways to separate lanes of traffic in construction work zone or traffic control purposes; and Easi-Set precast building and Easi-Span expandable precast buildings for use in housing communications operations, traffic control systems, and mechanical and electrical stations. It also provides Easi-Set utility vaults used to house equipment, such as cable, telephone, or traffic signal equipment, and for underground storage, as well as manufactures custom-built utility vaults for special needs; SoftSound soundwall panels that absorbs highway noise; Beach Prisms erosion control modules for seawalls and jetties; and H2Out secondary drainage and street level leak detection product for panelized exterior cladding. The company licenses its proprietary products in the United States, Canada, New Zealand, Australia, Belgium, Mexico, and Trinidad. It markets its products through in-house sales force and independent sales representatives; contractors performing public and private construction contracts, such as construction of commercial buildings, public and private roads and highways, airports, and municipal utilities; and federal, state, and local transportation authorities. The company serves construction, highway, utilities, and farming industries. Smith-Midland Corporation was founded in 1960 and is based in Midland, Virginia.",
+    "employees": 179,
+    "industry": "Building Materials",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.577160+00:00",
+    "website": "https://smithmidland.com"
   },
   "SMWB": {
     "company_name": "Similarweb Ltd.",
@@ -3672,6 +4090,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:34.091230+00:00",
     "website": "https://www.terex.com"
+  },
+  "TFIN": {
+    "company_name": "Triumph Financial, Inc.",
+    "country": "United States",
+    "description": "Triumph Financial, Inc., a financial holding company, provides banking, factoring, payments, and intelligence services in the United States. It offers deposit products, including checking, savings, money market, and certificates of deposit; and loan products, such as commercial real estate, commercial construction, land, and land development, residential real estate, agriculture, and consumer loans, as well as commercial and industrial loans, equipment loans, asset-based loans, business loans for working capital and operational purposes, and liquid credit loans. The company also provides electronic banking services, debit cards, insurance brokerage services, mortgage warehouse facilities, and transportation factoring services; payment, audit, and other banking services for the over the road trucking industry; and LoadPay product, a digital bank account developed for Carriers, as well as provides service and performance scoring and benchmarking to the over-the-road trucking industry. The company was formerly known as Triumph Bancorp, Inc. and changed its name to Triumph Financial, Inc. in December 2022. Triumph Financial, Inc. was incorporated in 2003 and is headquartered in Dallas, Texas.",
+    "employees": 1440,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:31.781701+00:00",
+    "website": "https://triumph.io"
   },
   "TG": {
     "company_name": "Tredegar Corporation",
@@ -3970,6 +4399,17 @@
     "updated_at": "2026-12-09T00:52:49.241317+00:00",
     "website": "https://venu.live"
   },
+  "VOGX": {
+    "company_name": "Vogenx, Inc.",
+    "country": "United States",
+    "description": "Vogenx, Inc. operates as a clinical-stage drug development company that develops therapeutics for metabolic including post-bariatric hypoglycemia, or PBH, and gastroparesis. Its products include drugs, such as Mizagliflozin and VGX-2857. It also offers VGX-001, a human monoclonal antibody for the treatment of type 1 diabetes (T1D). It caters to healthcare providers, physicians and third-party payors in the United States. The company was incorporated in 2021 and is based in Raleigh, North Carolina.",
+    "employees": 7,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:32.174534+00:00",
+    "website": "https://vogenx.com"
+  },
   "VRTS": {
     "company_name": "Virtus Investment Partners, Inc.",
     "country": "United States",
@@ -4024,6 +4464,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-12T11:53:20.031145+00:00",
     "website": "https://www.vylor.com"
+  },
+  "WAL": {
+    "company_name": "Western Alliance Bancorporation",
+    "country": "United States",
+    "description": "Western Alliance Bancorporation operates as the bank holding company for Western Alliance Bank that provides various banking products and related services primarily in Arizona, California, and Nevada. It operates through Commercial and Consumer Related segments. The company offers deposit products, including demand deposit, checking, savings, and money market accounts, as well as fixed-rate and fixed maturity certificates of deposit accounts; treasury management products and services to small and middle-market businesses, specialized banking services to sophisticated commercial institutions and investors; and residential mortgage products and services. It also provides commercial and industrial loan products, such as working capital lines of credit, loans to technology companies, inventory and accounts receivable lines, mortgage warehouse lines, equipment loans and leases, and other commercial loans; commercial real estate loans, which are secured by multifamily residential properties, professional offices, industrial facilities, retail centers, hotels, and other commercial properties; construction and land development loans for single family and multifamily residential projects, industrial/warehouse properties, office buildings, retail centers, medical office facilities, and residential lot developments; and consumer loans. In addition, the company offers other financial services, such as internet banking, wire transfers, electronic bill payment and presentment, funds transfer and other digital payment offerings, lock box services, courier, and cash management services. Further, the company holds certain investment securities, municipal and non-profit loans, and leases; invests primarily in low-income housing tax credits and small business investment corporations; and certain real estate loans and related securities. Western Alliance Bancorporation was founded in 1994 and is headquartered in Phoenix, Arizona.",
+    "employees": 3769,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:32.239467+00:00",
+    "website": "https://www.westernalliancebancorporation.com"
   },
   "WDC": {
     "company_name": "Western Digital Corporation",
@@ -4112,6 +4563,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:50.530501+00:00",
     "website": "https://www.xbpglobal.com"
+  },
+  "XHLD": {
+    "company_name": "TEN Holdings, Inc.",
+    "country": "United States",
+    "description": "TEN Holdings, Inc. provides event planning, production, and broadcasting services in the United States. The company organizes virtual, hybrid, self-service, and physical events, including conferences, marketing events, product launches, trainings, and investors and shareholder meetings. Its events are enabled by its Xyvid Pro and TEN Pro platforms, which are internet-based broadcast platforms with interactive engagement tools designed to provide web broadcast audiences with a dynamic, interactive, and engaging virtual event experience. The company also provides live streaming and video recording for physical events; video editing and production; and a custom on-demand video library for finished video content to be viewed and downloaded. It serves a range of industries, such as technology firms, healthcare organizations, educational institutions, and marketing and advertising agencies, as well as nonprofits and associations. The company was formerly known as The Events Network, Inc. and changed its name to TEN Holdings, Inc. in June 2024. The company was founded in 2011 and is headquartered in New York, New York.",
+    "employees": 25,
+    "industry": "Broadcasting",
+    "sector": "Communication Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-16T09:51:32.376544+00:00",
+    "website": "https://www.tenholdingsinc.com"
   },
   "XRN": {
     "company_name": "Chiron Real Estate Inc.",
