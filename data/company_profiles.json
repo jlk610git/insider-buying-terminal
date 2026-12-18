@@ -32,6 +32,17 @@
     "updated_at": "2026-12-11T02:05:28.493938+00:00",
     "website": "https://www.accessnewswire.com"
   },
+  "ACNB": {
+    "company_name": "ACNB Corporation",
+    "country": "United States",
+    "description": "ACNB Corporation, a financial holding company, offers banking, insurance, and financial services to individual, business, and government customers in the United States. The company offers checking, savings, and money market deposit accounts, as well as time deposits and debit cards. It also provides commercial lending products, such as commercial mortgages, real estate development and construction loans, accounts receivable and inventory financing, and agricultural and governmental loans; consumer lending products, including home equity loans and lines of credit, automobile and recreational vehicle loans, manufactured housing loans, and personal lines of credit; and mortgage lending programs that include personal residential mortgages, residential construction loans, and investment mortgage loans. In addition, the company offers other services that are related to testamentary trusts, life insurance trusts, charitable, guardianships, powers of attorney, custodial accounts, investment management and advisory accounts, wealth management, and retail brokerage and services. Further, the company offers property and casualty, health, life, and disability insurance products to commercial and personal clients; online, telephone, and mobile banking; as well as automated teller machine services. ACNB Corporation was founded in 1857 and is headquartered in Gettysburg, Pennsylvania.",
+    "employees": 501,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:26.830264+00:00",
+    "website": "https://www.acnb.com"
+  },
   "ACON": {
     "company_name": "Aclarion, Inc.",
     "country": "United States",
@@ -152,6 +163,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:05.530360+00:00",
     "website": "https://www.airindustriesgroup.com"
+  },
+  "AKA": {
+    "company_name": "a.k.a. Brands Holding Corp.",
+    "country": "United States",
+    "description": "a.k.a. Brands Holding Corp. operates a portfolio of online fashion brands in the United States, Australia, New Zealand, and internationally. The company offers dresses, tops, shoes, and accessories for customers between the ages of 15 and 25; dresses for special occasions for customers between 25 and 34; streetwear apparel, footwear, headwear, and accessories for male consumers between the ages of 18 and 35; and streetwear wardrobe staples through its online stores under the Princess Polly, Petal & Pup, Culture Kings, and mnml brands. It also operates physical retail stores. The company was founded in 2018 and is headquartered in San Francisco, California. a.k.a. Brands Holding Corp. is a subsidiary of New Excelerate, L.P.",
+    "employees": 1650,
+    "industry": "Apparel Retail",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:27.090744+00:00",
+    "website": "https://www.aka-brands.com"
   },
   "AKBA": {
     "company_name": "Akebia Therapeutics, Inc.",
@@ -1253,6 +1275,28 @@
     "updated_at": "2026-12-09T00:51:37.385749+00:00",
     "website": "https://www.freightos.com"
   },
+  "CRGY": {
+    "company_name": "Crescent Energy Company",
+    "country": "United States",
+    "description": "Crescent Energy Company engages in the exploration and production of crude oil, natural gas, and natural gas liquids in the United States. The company's activities focused in Eagle Ford, Permian, and Uinta Basins. It owns minerals and royalty interests across the U.S. oil and natural gas basins. Crescent Energy Company was founded in 2011 and is headquartered in Houston, Texas.",
+    "employees": 1066,
+    "industry": "Oil & Gas E&P",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:30.036043+00:00",
+    "website": "https://crescentenergyco.com"
+  },
+  "CRK": {
+    "company_name": "Comstock Resources, Inc.",
+    "country": "United States",
+    "description": "Comstock Resources, Inc., an independent energy company, engages in the acquisition, exploration, development, and production of natural gas and oil properties in the United States. Its assets covering an area of approximately 1,069,991 acres are located in the Haynesville and Bossier shales located in North Louisiana and East Texas. Comstock Resources, Inc. has a strategic alliance with SOCAR. The company was incorporated in 1919 and is headquartered in Frisco, Texas.",
+    "employees": 252,
+    "industry": "Oil & Gas E&P",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:30.140463+00:00",
+    "website": "https://www.comstockresources.com"
+  },
   "CRML": {
     "company_name": "Critical Metals Corp.",
     "country": "United States",
@@ -1649,6 +1693,17 @@
     "updated_at": "2026-12-17T02:26:50.679229+00:00",
     "website": "https://www.eurodry.gr"
   },
+  "ELUT": {
+    "company_name": "Elutia Inc.",
+    "country": "United States",
+    "description": "Elutia Inc., a commercial-stage company, focuses on developing drug-eluting biomatrix products for use in surgical reconstruction and related applications. The company operates in two segments, Women's Health and Cardiovascular. Its lead development programs include NXT-41 and NXT-41x, which are designed as biologic scaffolds combined with local antibiotic delivery. The company provides SimpliDerm, a human acellular dermal matrix used in soft tissue reconstruction. It also offers ProxiCor for cardiac tissue repair for use as an intracardiac patch for repairs, such as atrial and ventricular septal defects and suture-line buttressing, and pledgets, as well as for pericardial closure to reconstruct the pericardium after heart surgery. In addition, the company provides Tyke, a thinner pliable matrix for the repair of pericardial structures for neonates and infants; as an epicardial for damaged or repaired cardiac structures; and as a patch material for cardiac defects, as well as VasCure, a patch material to repair or reconstruct the peripheral vasculature. The company sells its products directly to hospitals and other healthcare facilities through independent sales agents. The company was formerly known as Aziyo Biologics, Inc. and changed its name to Elutia Inc. in September 2023. Elutia Inc. was incorporated in 2015 and is headquartered in Gaithersburg, Maryland.",
+    "employees": 25,
+    "industry": "Medical Devices",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:31.238414+00:00",
+    "website": "https://elutia.com"
+  },
   "ELWT": {
     "company_name": "Elauwit Connection, Inc.",
     "country": "United States",
@@ -1659,6 +1714,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:51:56.999128+00:00",
     "website": "https://elauwit.com"
+  },
+  "EML": {
+    "company_name": "The Eastern Company",
+    "country": "United States",
+    "description": "The Eastern Company designs, manufactures, and sells engineered solutions to industrial markets in the United States and North America. The company offers turnkey returnable packaging solutions, which are used in the assembly processes of vehicles, aircraft, and durable goods, as well as in production processes of plastic packaging products, packaged consumer goods, and pharmaceuticals; injection blow mold tooling products; design, develops, and manufactures 2-step stretch blow molds, and related components for the stretch blow molding industry; and supplies blow molds and change parts to the food, beverage, healthcare, and chemical industries. It also provides rotary latches, compression latches, draw latches, hinges, camlocks, key switches, padlocks, and handles; and development and program management services for custom electromechanical and mechanical systems for original equipment manufacturers (OEM) and customer applications. In addition, the company designs and manufactures proprietary vision technology for OEMs and aftermarket applications, as well as offers aftermarket components to the heavy- and medium-duty truck, motorhome, and bus markets. The Eastern Company was founded in 1858 and is based in Shelton, Connecticut.",
+    "employees": 1231,
+    "industry": "Tools & Accessories",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:31.292693+00:00",
+    "website": "https://www.easterncompany.com"
   },
   "EMYB": {
     "company_name": "Embassy Bancorp, Inc.",
@@ -1692,6 +1758,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:08.630461+00:00",
     "website": "https://empirepetroleumcorp.com"
+  },
+  "EPM": {
+    "company_name": "Evolution Petroleum Corporation",
+    "country": "United States",
+    "description": "Evolution Petroleum Corporation, an energy company, engages in the ownership, exploitation, development, production, and investment of onshore oil and gas properties in the United States. The company was founded in 2003 and is based in Houston, Texas.",
+    "employees": 11,
+    "industry": "Oil & Gas E&P",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:31.315618+00:00",
+    "website": "https://www.evolutionpetroleum.com"
   },
   "EPSN": {
     "company_name": "Epsilon Energy Ltd.",
@@ -2441,6 +2518,17 @@
     "updated_at": "2026-12-09T00:52:40.788876+00:00",
     "website": "https://www.idahostrategic.com"
   },
+  "IE": {
+    "company_name": "Ivanhoe Electric Inc.",
+    "country": "United States",
+    "description": "Ivanhoe Electric Inc. engages in exploration and development of minerals in the United States, Canada, and China. It primarily explores copper, gold, silver, nickel, cobalt, and platinum group elements deposits. The company's flagship projects are the Santa Cruz Project, a copper exploration project that comprises 6,000 acres on private land and associated water rights located in Arizona. Ivanhoe Electric Inc. was incorporated in 2020 and is headquartered in Tempe, Arizona.",
+    "employees": 286,
+    "industry": "Copper",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:33.239677+00:00",
+    "website": "https://ivanhoeelectric.com"
+  },
   "IESC": {
     "company_name": "IES Holdings, Inc.",
     "country": "United States",
@@ -2562,6 +2650,17 @@
     "updated_at": "2026-12-09T00:52:41.412860+00:00",
     "website": "https://www.jewettcameron.com"
   },
+  "JMIA": {
+    "company_name": "Jumia Technologies AG",
+    "country": "Germany",
+    "description": "Jumia Technologies AG operates an e-commerce platform in West Africa, North Africa, East and South Africa, Europe, the United Arab Emirates, and internationally. The company's platform consists of marketplace that connects sellers with customers; logistics service, which enables the shipment and delivery of packages from sellers to consumers; and payment service with its network of licensed payment service providers and other partners, which facilitates transactions to participants active on the company's platform in selected markets under the Jumia name. Its marketplace offers various products in a range of categories, including phones, electronics, home and living, fashion, beauty, and fast-moving consumer goods. In addition, the company provides logistics and payment gateway services. It serves through consumers, retailers, distributors, and other corporate buyers. The company was formerly known as Africa Internet Holding GmbH and changed its name to Jumia Technologies AG in January 2019. Jumia Technologies AG was incorporated in 2012 and is headquartered in Berlin, Germany.",
+    "employees": 2016,
+    "industry": "Internet Retail",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:33.628205+00:00",
+    "website": "https://group.jumia.com"
+  },
   "JMSB": {
     "company_name": "John Marshall Bancorp, Inc.",
     "country": "United States",
@@ -2638,6 +2737,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:42.257415+00:00",
     "website": "https://www.karatpackaging.com"
+  },
+  "KTTA": {
+    "company_name": "Pasithea Therapeutics Corp.",
+    "country": "United States",
+    "description": "Pasithea Therapeutics Corp., a clinical-stage biotechnology company, focuses on the discovery, research, and development of treatments for central nervous system (CNS) disorders, RASopathies, and cancers. Its lead product candidate is PAS-004, a next-generation macrocyclic mitogen-activated protein kinase, or MEK inhibitor to treat a range of RASopathies, including neurofibromatosis type 1 (NF1); MAPK pathway-driven tumors, such as BRAFv600 and BRAF fusion tumor; and ETS2 driven diseases, including inflammatory bowel disease (IBD), primary sclerosing cholangitis, and ankylosing spondylitis. The company's lead development candidate is PAS-003, to treat amyotrophic lateral sclerosis. It also intends to develop PAS-001, to treat schizophrenia. Pasithea Therapeutics Corp. was incorporated in 2020 and is headquartered in Miami Beach, Florida.",
+    "employees": 5,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:33.843682+00:00",
+    "website": "https://www.pasithea.com"
   },
   "KULR": {
     "company_name": "KULR Technology Group, Inc.",
@@ -2848,6 +2958,17 @@
     "updated_at": "2026-12-09T00:52:43.480735+00:00",
     "website": "https://lanzatech.com"
   },
+  "LOBO": {
+    "company_name": "Lobo Technologies Ltd.",
+    "country": "China",
+    "description": "Lobo Technologies Ltd. engages in the design, development, manufacture, and sales of e-bicycles, e-mopeds, e-tricycles, e-carts, and electric off-highway four-wheeled shuttles in the People's Republic of China. The company offers two-wheeled electric vehicles, such as e-bicycles and e-mopeds; three-wheeled electric vehicles comprising e-tricycles; and electric off-highway four-wheeled shuttles, including golf carts and e-scooters for the elderly and disabled persons, as well as AI robotic products. The company was formerly known as Lobo EV Technologies Ltd. and changed its name to Lobo Technologies Ltd. in August 2025. Lobo EV Technologies Ltd. was incorporated in 2021 and is headquartered in Wuxi, China. Lobo Technologies Ltd. operates as a subsidiary of Wealthford Capital Ltd.",
+    "employees": 108,
+    "industry": "Auto Manufacturers",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:34.295259+00:00",
+    "website": "https://www.loboebike.com"
+  },
   "LODE": {
     "company_name": "Comstock Inc.",
     "country": "United States",
@@ -2947,6 +3068,17 @@
     "updated_at": "2026-12-11T02:05:32.224952+00:00",
     "website": "https://www.lexin.com"
   },
+  "LYCA": {
+    "company_name": "Lycia Therapeutics, Inc.",
+    "country": "United States",
+    "description": "Lycia Therapeutics, Inc., a biotechnology company, engages in the discovery and development of therapeutics designed to degrade disease-causing extracellular proteins for the treatment of autoimmune, inflammatory, and allergic diseases. The company develops the LYTAC platform, a modular technology designed to create therapeutics that selectively reduce the levels of pathogenic proteins. Its therapeutic candidate LCA-0061 degrades immunoglobulin E (IgE) for the treatment of allergic diseases, including food allergy. The company also develops LCA-0062, a follow-on program designed to degrade IgE for the treatment of allergic diseases. Additionally, it develops LCA-0321, a candidate designed to selectively degrade TSHR autoantibodies (thyrotropin receptor antibodies, or TRAbs), the pathogenic drivers of Graves' disease. Lycia Therapeutics, Inc. was incorporated in 2019 and is headquartered in South San Francisco, California.",
+    "employees": 29,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:34.635422+00:00",
+    "website": "https://lyciatx.com"
+  },
   "MAA": {
     "company_name": "Mid-America Apartment Communities, Inc.",
     "country": "United States",
@@ -2957,6 +3089,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:11.208530+00:00",
     "website": "https://www.maac.com"
+  },
+  "MAIA": {
+    "company_name": "MAIA Biotechnology, Inc.",
+    "country": "United States",
+    "description": "MAIA Biotechnology, Inc., together with its subsidiaries, a clinical-stage biopharmaceutical company, engages in the development of targeted immunotherapies for cancer. Its lead product Ateganosine, a telomere-targeting agent currently in clinical development to evaluate its activity in Non-Small Cell Lung Cancer (NSCLC). The company was incorporated in 2018 and is headquartered in Chicago, Illinois.",
+    "employees": 13,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:34.639805+00:00",
+    "website": "https://maiabiotech.com"
   },
   "MAMA": {
     "company_name": "Mama's Creations, Inc.",
@@ -3265,6 +3408,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:32.638140+00:00",
     "website": "https://www.noblecorp.com"
+  },
+  "NEPH": {
+    "company_name": "Nephros, Inc.",
+    "country": "United States",
+    "description": "Nephros, Inc., a commercial-stage company, develops and sells water filtration solutions for medical and commercial applications in the United States. It offers ultrafiltration products that are used in dialysis centers for the removal of biological contaminants from water and bicarbonate concentrate; and in hospitals for the prevention of infection from waterborne pathogens, such as legionella and pseudomonas, as well as in foodservice and hospitality, and other healthcare facilities. The company also manufactures and sells water filters that enhance the taste and odor of water; reduce biofilm and scale build-up; and remove cysts, particulates, and lead from water systems. It markets its products to food service and hospitality sectors including quick-service restaurants, convenience stores, and restaurants. The company was incorporated in 1997 and is headquartered in South Orange, New Jersey.",
+    "employees": 36,
+    "industry": "Pollution & Treatment Controls",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:35.468713+00:00",
+    "website": "https://www.nephros.com"
   },
   "NKLR": {
     "company_name": "Terra Innovatum Global N.V.",
@@ -3662,6 +3816,17 @@
     "updated_at": "2026-12-17T02:26:55.770286+00:00",
     "website": "https://www.oxfordinc.com"
   },
+  "PACK": {
+    "company_name": "Ranpak Holdings Corp.",
+    "country": "United States",
+    "description": "Ranpak Holdings Corp., together with its subsidiaries, provides product protection solutions and end-of-line automation solutions for e-commerce and industrial supply chains in North America, Europe, and Asia. The company offers protective packaging solutions, such as void-fill protective systems that convert paper to fill empty spaces in secondary packages and protect objects under the FillPak brand; cushioning protective systems, which convert paper into cushioning pads under the PadPak brand; wrapping protective systems that create pads or paper mesh to wrap and protect fragile items, as well as to line boxes and provide separation when shipping various objects under the WrapPak and Geami brands; and cold chain products, which are used to provide insulation for temperature controlled goods during transport. It also provides end-of-line packaging automation for product distribution and shipping, as well as products that help end users automate the void filling and box closure processes after product packing is complete. The company sells its products to end users primarily through a distributor network and directly to end-users. The company was founded in 1972 and is headquartered in Concord Township, Ohio.",
+    "employees": 800,
+    "industry": "Packaging & Containers",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:36.535781+00:00",
+    "website": "https://www.ranpak.com"
+  },
   "PAM": {
     "company_name": "Pampa Energ\u00eda S.A.",
     "country": "Argentina",
@@ -3892,6 +4057,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:33.455082+00:00",
     "website": "https://www.power.us"
+  },
+  "PYYX": {
+    "company_name": "Pyxus International, Inc.",
+    "country": "United States",
+    "description": "Pyxus International, Inc., an agricultural company, engages in the sale of processed leaf tobacco in China, the United States, the United Arab Emirates, Belgium, Poland, Russia, Egypt, Indonesia, Turkey, and internationally. It is also involved in processing and sale of tobacco to manufacturers of cigarettes and other consumer tobacco products; and produces flavor formulations, non-tobacco agricultural products, and related services. The company was formerly known as Old Holdco, Inc. Pyxus International, Inc. was founded in 1873 and is headquartered in Morrisville, North Carolina.",
+    "employees": 3300,
+    "industry": "Tobacco",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:37.183882+00:00",
+    "website": "https://www.pyxus.com"
   },
   "QCRH": {
     "company_name": "QCR Holdings, Inc.",
@@ -4190,6 +4366,17 @@
     "updated_at": "2026-12-17T02:26:57.164569+00:00",
     "website": "https://sifco.com"
   },
+  "SJT": {
+    "company_name": "San Juan Basin Royalty Trust",
+    "country": "United States",
+    "description": "San Juan Basin Royalty Trust operates as an express trust in Texas. It has a 75% net overriding royalty interest in Southland's oil and natural gas interests in properties located in the San Juan Basin in northwestern New Mexico. The company also owns subject interests consist of working interests, royalty interests, overriding royalty interests, and other contractual rights in 119,000 net-producing acres in San Juan, Rio Arriba, and Sandoval Counties of northwestern New Mexico. San Juan Basin Royalty Trust was incorporated in 1980 and is based in Dallas, Texas.",
+    "employees": null,
+    "industry": "Oil & Gas E&P",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:37.997943+00:00",
+    "website": "https://www.sjbrt.com"
+  },
   "SKAS": {
     "company_name": "Saker Aviation Services, Inc.",
     "country": "United States",
@@ -4233,6 +4420,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:48.334412+00:00",
     "website": "https://skyquarry.com"
+  },
+  "SMBK": {
+    "company_name": "SmartFinancial, Inc.",
+    "country": "United States",
+    "description": "SmartFinancial, Inc. operates as the bank holding company for SmartBank that provides various financial services to individuals and corporate customers in the United States. The company offers various deposits, including noninterest-bearing and interest-bearing checking, savings, money market, and individual retirement accounts, as well as certificates of deposit. It also provides commercial and residential real estate, consumer real estate, construction and land development, commercial and industrial, and consumer and other loans, as well as leases to small and mid-size companies for equipment financing leases. In addition, the company offers wealth management, insurance, mortgage origination, and internet and mobile banking services. It operates in Tennessee, Alabama, and Florida. SmartFinancial, Inc. is based in Knoxville, Tennessee.",
+    "employees": 581,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:38.042935+00:00",
+    "website": "https://www.smartbank.com"
   },
   "SMID": {
     "company_name": "Smith-Midland Corporation",
@@ -4321,6 +4519,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:48.398041+00:00",
     "website": "https://ssinnovations.com"
+  },
+  "SST": {
+    "company_name": "System1, Inc.",
+    "country": "United States",
+    "description": "System1, Inc. provides omnichannel customer acquisition platform services through its proprietary responsive acquisition marketing platform in the United States and internationally. It operates in two segments: Owned and Operated Advertising, and Partner Network. The company engages in the provision of acquiring traffic to its owned and operated websites, as well as revenue-sharing arrangements and related services. It also operates MapQuest, a web-based navigation service that delivers turn-by-turn direction services to users; Info.com, a metasearch engine that consumers can use to search for relevant information; HowStuffWorks, a commercial website focused on helping people solve problems in their daily lives by using various types of digital media to easily breakdown and explain complex concepts, topics, terminology, and mechanisms; Startpage, a private search engine that allows users to browse and search the Internet in complete privacy; and CouponFollow, a coupon destinations for online shoppers, as well as ActiveBeat and Infospace. In addition, the company offers antivirus software solutions, which provide customers a single packaged solution that offers protection and reporting to the end users. The company is based in Los Angeles, California.",
+    "employees": 250,
+    "industry": "Specialty Business Services",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:38.314440+00:00",
+    "website": "https://system1.com"
   },
   "STCB": {
     "company_name": "Starco Brands, Inc.",
@@ -4432,6 +4641,17 @@
     "updated_at": "2026-12-16T09:51:31.781701+00:00",
     "website": "https://triumph.io"
   },
+  "TFSL": {
+    "company_name": "TFS Financial Corporation",
+    "country": "United States",
+    "description": "TFS Financial Corporation, through its subsidiaries, provides retail consumer banking services in the United States. The company offers deposit products, including savings, money market, checking, individual retirement, and other qualified plan accounts, as well as certificates of deposit. It also provides residential real estate mortgage loans, residential construction loans, purchase mortgages, and home equity loans and lines of credit, as well as first mortgage refinance loans. In addition, the company offers escrow and settlement services. TFS Financial Corporation was founded in 1938 and is headquartered in Cleveland, Ohio. TFS Financial Corporation is a subsidiary of Third Federal Savings and Loan Association of Cleveland, MHC.",
+    "employees": 993,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:38.660725+00:00",
+    "website": "https://www.thirdfederal.com"
+  },
   "TG": {
     "company_name": "Tredegar Corporation",
     "country": "United States",
@@ -4509,6 +4729,17 @@
     "updated_at": "2026-12-11T02:05:34.215788+00:00",
     "website": "https://www.tofutti.com"
   },
+  "TPL": {
+    "company_name": "Texas Pacific Land Corporation",
+    "country": "United States",
+    "description": "Texas Pacific Land Corporation engages in the land and resource management, and water services and operations businesses. The Land and Resource Management segment manages surface acres of land, and oil and gas royalty interest in Permian Basin. This segment also engages in easements, such as transporting oil, gas and related hydrocarbons, power line and utility, and subsurface wellbore easements. In addition, this segment leases its land for processing, storage, and compression facilities and roads; and is involved in sale of materials, such as caliche, sand, and other material, as well as sells land. The Water Services and Operations segment provides full-service water offerings, including water sourcing, produced-water treatment, infrastructure development, and disposal solutions to operators in the Permian Basin. This segment also holds produced water royalties. The company owns a 1/128th nonparticipating perpetual oil and gas royalty interest (NPRI) under approximately 85,000 acres of land; a 1/16th NPRI under approximately 371,000 acres of land; and approximately 33,000 additional net royalty acres, total of approximately 224,000 NRA located in the Permian Basin. The company was founded in 1888 and is headquartered in Dallas, Texas.",
+    "employees": 114,
+    "industry": "Oil & Gas E&P",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:38.847977+00:00",
+    "website": "https://www.texaspacific.com"
+  },
   "TPST": {
     "company_name": "Tempest Therapeutics, Inc.",
     "country": "United States",
@@ -4563,6 +4794,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:34.362713+00:00",
     "website": "https://www.tsmc.com"
+  },
+  "TSSI": {
+    "company_name": "TSS, Inc.",
+    "country": "United States",
+    "description": "TSS, Inc. engages in the planning, design, deployment, maintenance, and refresh of end-user and enterprise systems in the United States. The company operates through three segments: Procurement, Facilities Management, and Systems Integration. The company offers IT equipment deployment services, including client products, enterprise products, clusters, and modular containers; and second-touch configuration services for OEM and end-user customers, such as adding software, hardware, or other features to end-user devices, bundling such devices with peripherals, pre-loading customer-determined application software, tagging, asset capture, and other fulfillment services. It also provides consulting, deployment, and maintenance and management services. In addition, the company is involved in procuring third-party hardware and software, as well as provides professional services. The company serves IT OEM equipment, technology, and service companies; private sector businesses; and government or commercial end users. The company was formerly known as Fortress International Group, Inc. and changed its name to TSS, Inc. in June 2013. TSS, Inc. was incorporated in 2004 and is based in Georgetown, Texas.",
+    "employees": 286,
+    "industry": "Information Technology Services",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:39.033061+00:00",
+    "website": "https://tssiusa.com"
   },
   "TXO": {
     "company_name": "TXO Partners, L.P.",
@@ -4663,6 +4905,17 @@
     "updated_at": "2026-12-11T02:05:34.471538+00:00",
     "website": "https://usacompression.com"
   },
+  "USAR": {
+    "company_name": "USA Rare Earth, Inc.",
+    "country": "United States",
+    "description": "USA Rare Earth, Inc. engages in mining, processing, and supplying rare earths and other critical minerals in the United States, Europe, and Asia. It primarily explores neodymium, dysprosium, terbium, yttrium, gallium, hafnium, praseodymium, samarium, oxides, and other critical minerals. The company holds interests in the Round Top Mountain located near Sierra Blanca, Texas. It products are used in aerospace, defense, semiconductors, data centers, physical AI, energy, mobility, healthcare, and numerous industrial sectors. It has a hydrometallurgical demonstration facility in Wheat Ridge, Colorado. USA Rare Earth, Inc. has a strategic partnership with Pasqal and Riven Systems to develop next-generation separation technology for the rare earth value chain. USA Rare Earth, Inc. was founded in 2019 and is based in Stillwater, Oklahoma.",
+    "employees": 132,
+    "industry": "Other Industrial Metals & Mining",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:39.311526+00:00",
+    "website": "https://www.usare.com"
+  },
   "USCB": {
     "company_name": "USCB Financial Holdings, Inc.",
     "country": "United States",
@@ -4729,6 +4982,17 @@
     "updated_at": "2026-12-09T00:53:01.083576+00:00",
     "website": "https://www.vivani.com"
   },
+  "VDTA": {
+    "company_name": "Vertical Data, Inc",
+    "country": "United States",
+    "description": "Vertical Data Inc. provides infrastructure and managed services for high-performance AI computing and data centers, integrating hardware, software, and support solutions. The company delivers infrastructure for AI computing, including hardware provisioning and IT infrastructure solutions, and offers managed AI infrastructure services that combine software solutions with localized support for system uptime, performance, and efficiency. It supports AI model deployment, real-time system monitoring, and proactive maintenance, and delivers turnkey solutions such as high-density AI-ready colocation facilities. The company guides customers in selecting hardware and software solutions for specific workloads and ensures access to computing power for AI inference and high-performance workloads in various markets; and graphics processing unit hardware and financing. Vertical Data Inc. serves clients in data centers, high-performance computing, original equipment manufacturing, industrial distribution, contract manufacturing, and technology sectors, as well as enterprises in finance, telecommunications, and energy industries. Vertical Data Inc. was founded in 2024 and is based in Las Vegas, Nevada.",
+    "employees": 1,
+    "industry": "Information Technology Services",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:39.523482+00:00",
+    "website": "https://www.verticaldata.io"
+  },
   "VENU": {
     "company_name": "Venu Holding Corporation",
     "country": "United States",
@@ -4739,6 +5003,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:49.241317+00:00",
     "website": "https://venu.live"
+  },
+  "VIDA": {
+    "company_name": "VIDA Global Inc.",
+    "country": "United States",
+    "description": "VIDA Global Inc. designs and develops AI agent operating system for enterprises. The company offers a platform to build, deploy, and manage omnichannel AI agents that handle communications via call, text, email, and chat, and manage business workflows. Its services include inbound phone reception, knowledge and FAQ handling, payment processing, CRM hygiene, call routing, and customer follow-up. The company was incorporated in 2022 and is based in Cedar Park, Texas with an additional office in Austin, Texas.",
+    "employees": null,
+    "industry": "Software - Application",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:39.539052+00:00",
+    "website": "https://vida.io"
   },
   "VNRX": {
     "company_name": "VolitionRx Limited",
@@ -4926,6 +5201,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-16T09:51:32.376544+00:00",
     "website": "https://www.tenholdingsinc.com"
+  },
+  "XPRO": {
+    "company_name": "Expro Ltd",
+    "country": "United States",
+    "description": "Expro Ltd provides energy services in North and Latin America, Europe and Sub-Saharan Africa, the Middle East and North Africa, and the Asia-Pacific. It provides well construction products and services, such as technology solutions in tubular running services, tubular products, cementing, drilling, and wellbore cleanup; and well management services comprising well flow management, subsea well access, and well intervention and integrity solutions. The company serves exploration and production companies in onshore and offshore environments. Expro Ltd was formerly known as Expro Group Holdings N.V. Expro Ltd was founded in 1938 and is based in Houston, Texas.",
+    "employees": 7000,
+    "industry": "Oil & Gas Equipment & Services",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-18T01:30:39.987944+00:00",
+    "website": "https://www.expro.com"
   },
   "XRN": {
     "company_name": "Chiron Real Estate Inc.",
