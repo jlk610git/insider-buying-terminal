@@ -142,6 +142,17 @@
     "updated_at": "2026-12-12T11:53:11.621395+00:00",
     "website": "https://athenagoldcorp.com"
   },
+  "AHRT": {
+    "company_name": "AH REALTY TRUST INC",
+    "country": "United States",
+    "description": "AH REALTY TRUST INC is a real estate investment trust (REIT) with over four decades of experience. The Company owns and operates high-quality retail and mixed-use office assets located primarily in the Mid-Atlantic and Southeastern United States. AH Realty Trust focuses on disciplined capital allocation and long-term value creation for shareholders. AH REALTY TRUST INC was incorporated in 1979 in Maryland and is based in Virginia Beach, Virginia.",
+    "employees": 98,
+    "industry": "REIT - Diversified",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:18:57.210633+00:00",
+    "website": "https://www.ahrealtytrust.com"
+  },
   "AIM": {
     "company_name": "AIM ImmunoTech Inc.",
     "country": "United States",
@@ -218,6 +229,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:05.534366+00:00",
     "website": "https://www.ashs.com"
+  },
+  "ANGX": {
+    "company_name": "Angel Studios, Inc.",
+    "country": "United States",
+    "description": "Angel Studios, Inc. operates as a media and technology company. The company produces and distributes films and series; and releases licensed films or shows. The company's platform allows users to watch movies, shows, and documentaries for all ages through its streaming platform. It also offers apparel, DVDs, Blu-rays, books; direct online store for Angel Studios themed products and wholesale products to retail partners; and content licensing services. In addition, the company provides Angel Guild memberships; theatrical ticket presales; theatrical distribution; theatrical pay it forward; and merchandise services. The company was formerly known as VidAngel, Inc. and changed its name to Angel Studios, Inc. in March 2021. Angel Studios, Inc. was founded in 2013 and is based in Provo, Utah.",
+    "employees": 290,
+    "industry": "Entertainment",
+    "sector": "Communication Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:18:57.368950+00:00",
+    "website": "https://www.angel.com"
   },
   "AOMC": {
     "company_name": "American Ocean Minerals Corpora",
@@ -460,6 +482,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:51:02.055306+00:00",
     "website": "https://auraminerals.com"
+  },
+  "AUID": {
+    "company_name": "authID Inc.",
+    "country": "United States",
+    "description": "authID Inc. provides biometric identity platform worldwide. The company offers cloud-based platform, including Biometric Identity Verification \u0096 Proof, which establishes the identity of a user based on a variety of ground truth sources, including government-issued identity documents, such as national IDs, driver's licenses, passports, and electronic machine-readable travel documents; Verified platform, which detects presentation attack and spoofing threats; authID's Proof for identity verification product eliminates the need for costly and less accurate face-to-face, in-person ID checks; Biometric Identity Authentication \u0096 Verified, which provides organization with a secure convenient solution to validate that individual is the verified account owner for various purposes, including passwordless login and performing specific transactions, and functions; PrivacyKey Privacy Preserving Biometrics solution provides biometric authentication without the requirement to store any biometric and derivative of biometric data; verified allows users to recover, via a facial biometric, account access that is lost or blocked due to expired credentials, lockouts, lost or stolen devices, and compromised accounts. The company was formerly known as Ipsidy Inc. and changed its name to authID Inc. authID Inc. was founded in 2009 and is headquartered in Denver, Colorado.",
+    "employees": 46,
+    "industry": "Software - Infrastructure",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:18:57.857047+00:00",
+    "website": "https://authid.ai"
   },
   "AUNA": {
     "company_name": "Auna SA",
@@ -1066,6 +1099,17 @@
     "updated_at": "2026-12-11T02:05:29.774921+00:00",
     "website": "https://chronoscale.com"
   },
+  "CIEN": {
+    "company_name": "Ciena Corporation",
+    "country": "United States",
+    "description": "Ciena Corporation, a network technology company, provides hardware, software, and services for various network operators in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and India. It operates through Networking Platforms, Platform Software and Services, Blue Planet Automation Software and Services, and Global Services segments. The Networking Platforms segment consists optical networking; and routing, and switching products and services. This segment products include the 6500 Packet-Optical Platform, Waveserver modular interconnect system, the 6500 Reconfigurable Line System, and coherent pluggable transceivers; and the 3000 family of service delivery platforms and the 5000 family of service aggregation, as well as the 8100 Coherent Routing platforms and virtualization software. The Platform Software and Services segment offers navigator network control suite; and software subscription services, consulting, network migration and integration, installation and upgrade support services, and technical support solutions. The Blue Planet Automation Software and Services segment inventory management, orchestration, route optimization and analysis, and unified assurance and analytics software; and sells subscription, installation, support, consulting, and design services related to the Blue Planet automation platform. The Global Services segment provides services for advisory and enablement, implementation, and maintenance, support, and learning activities. Ciena Corporation was incorporated in 1992 and is headquartered in Fulton, Maryland.",
+    "employees": 9189,
+    "industry": "Communication Equipment",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:18:59.108442+00:00",
+    "website": "https://www.ciena.com"
+  },
   "CIRC": {
     "company_name": "Circle8 Group, Inc.",
     "country": "United States",
@@ -1120,6 +1164,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:29.878189+00:00",
     "website": "https://clickholdings.com.hk"
+  },
+  "CLNE": {
+    "company_name": "Clean Energy Fuels Corp.",
+    "country": "United States",
+    "description": "Clean Energy Fuels Corp. offers natural gas as alternative fuels for vehicle fleets and related fueling solutions in the United States and Canada. It supplies renewable natural gas (RNG), compressed natural gas (CNG), and liquefied natural gas (LNG) for medium and heavy-duty vehicles; and provides operation and maintenance services for public and private vehicle fleet customer stations. The company also designs, builds, operates, and maintains vehicle fueling stations; and sells and services compressors and other equipment that are used in RNG production and fueling stations. In addition, it transports and sells CNG, RNG, and LNG through virtual natural gas pipelines and interconnects; sells U.S. federal, state, and local government credits, such as RNG as a vehicle fuel, including Renewable Identification Numbers and Low Carbon Fuel Standards credits; and obtains federal, state, and local credits, grants, and incentives. Further, the company focuses on developing, owning, and operating dairy and other livestock waste RNG projects. It serves heavy-duty trucking, airports, refuse, public transit, industrial, and institutional energy users, as well as government fleets. The company was incorporated in 2001 and is headquartered in Newport Beach, California.",
+    "employees": 503,
+    "industry": "Oil & Gas Refining & Marketing",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:18:59.223791+00:00",
+    "website": "https://www.cleanenergyfuels.com"
   },
   "CLW": {
     "company_name": "Clearwater Paper Corporation",
@@ -1560,6 +1615,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:30.435514+00:00",
     "website": "https://www.douglasemmett.com"
+  },
+  "DFH": {
+    "company_name": "Dream Finders Homes, Inc.",
+    "country": "United States",
+    "description": "Dream Finders Homes, Inc., through its subsidiary, Dream Finders Homes LLC, engages in the homebuilding business in the United States. It operates through four segments: Southeast, Mid-Atlantic, Midwest, and Financial Services. The company designs, builds, constructs, and sells single-family homes, such as entry-level, first and second time move-up, and active adult and custom homes. It markets its homes under various brands, including Dream Finders Homes, DF Luxury, Reverie Active Adult Lifestyle by Dream Finders Homes, Craft Homes and Coventry Homes. The company also provides insurance agency services, including closing, escrow, and title insurance, as well as mortgage banking solutions. It sells its homes through its sales representatives and independent real estate brokers. The company was founded in 2008 and is headquartered in Jacksonville, Florida.",
+    "employees": 1911,
+    "industry": "Residential Construction",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:00.156121+00:00",
+    "website": "https://dreamfindershomes.com"
   },
   "DGICA": {
     "company_name": "Donegal Group Inc.",
@@ -2045,6 +2111,17 @@
     "updated_at": "2026-12-09T00:52:19.620625+00:00",
     "website": "https://www.flyexclusive.com"
   },
+  "FMAO": {
+    "company_name": "Farmers & Merchants Bancorp, Inc.",
+    "country": "United States",
+    "description": "Farmers & Merchants Bancorp, Inc. operates as the bank holding company for The Farmers & Merchants State Bank that provides commercial banking services to individuals and small businesses in Northwest Ohio, Northeast Indiana, and Southeast Michigan. The company offers checking, savings, and time deposit accounts; certificates of deposit; and custodial services for individual retirement and health savings accounts. It also provides commercial, agricultural, and residential mortgage, as well as consumer lending products; loans for farmland, farm equipment, and livestock; operating loans for seeds, fertilizers, and feeds; home improvement loans; and loans for autos, trucks, recreational vehicles, and motorcycles. In addition, the company offers commercial real estate loans, such as lines of credit and machinery purchase loans. Further, it provides automated teller machine or interactive teller machine services; and online and mobile banking, bill-pay, on-line statement opportunities, and remote deposit capture or electronic deposit processing. Additionally, the company offers electronic transaction origination, such as wire and automated clearing house file transmittal services. Farmers & Merchants Bancorp, Inc. was founded in 1897 and is headquartered in Archbold, Ohio.",
+    "employees": 486,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:01.209531+00:00",
+    "website": "https://www.fm.bank"
+  },
   "FMBH": {
     "company_name": "First Mid Bancshares, Inc.",
     "country": "United States",
@@ -2055,6 +2132,39 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:40.510771+00:00",
     "website": "https://www.firstmid.com"
+  },
+  "FMBM": {
+    "company_name": "F & M Bank Corp.",
+    "country": "United States",
+    "description": "F & M Bank Corp. operates as the bank holding company for Farmers & Merchants Bank that provides financial products and services to consumers and businesses in Virginia. The company offers commercial and individual demand and time deposit accounts, savings accounts, money market accounts, internet and mobile banking services, and drive-in banking services. It also provides construction loans, including residential and land acquisition and development loans; commercial real estate loans; business loans; consumer loans, such as personal loans, automobile loans, deposit account loans, installment and demand loans, and home equity loans; residential mortgage loans; credit cards; dealer finance; farmland loans; multi-family loans; and commercial and industrial loans. In addition, the company offers drive-in banking services, ATMs, as well as a courier service for its commercial banking customers. Further, it originates conventional and government agency sponsored mortgages and provides title insurance and real estate settlement services. The company was founded in 1908 and is headquartered in Timberville, Virginia.",
+    "employees": 173,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:01.231839+00:00",
+    "website": "https://www.fmbankva.com"
+  },
+  "FMFG": {
+    "company_name": "Farmers and Merchants Bancshares, Inc.",
+    "country": "United States",
+    "description": "Farmers and Merchants Bancshares, Inc. operates as the bank holding company for Farmers and Merchants Bank that provides commercial and retail banking services to individuals and businesses in Maryland. It offers checking, savings, money market, certificates of deposits and individual retirement, and sweep accounts, as well as remote check deposits, and repurchase agreements. The company also provides credit for residential mortgages, including federal housing administration and veterans affairs loans; construction loans; home equity lines; personal installment loans; and other consumer financing, as well as financing commerce and industry by providing credit and deposit services for small to medium size businesses and the agricultural community. In addition, it offers commercial lending, which includes commercial mortgages, land acquisition and development loans, lines of credit, accounts receivable financing, and term loans for fixed asset purchases, as well as loans guaranteed by the Small Business Administration and the United States Department of Agriculture. Further, the company provides automated teller machine, internet, automated telephone services, online and mobile banking products, and other electronic banking services, as well as debit and credit cards. It operates through branches located in Hampstead, Greenmount, Reisterstown, Owings Mills, Eldersburg, and Westminster, Maryland. Farmers and Merchants Bancshares, Inc. was founded in 1919 and is headquartered in Hampstead, Maryland.",
+    "employees": 91,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:01.314494+00:00",
+    "website": "https://www.fmb1919.bank"
+  },
+  "FRAF": {
+    "company_name": "Franklin Financial Services Corporation",
+    "country": "United States",
+    "description": "Franklin Financial Services Corporation operates as the bank holding company for Farmers and Merchants Trust Company of Chambersburg that provides banking services to businesses, individuals, and governmental entities in Pennsylvania. It offers various deposit products, including demand deposits, savings, money management accounts, time deposits, and certificates of deposits. The company also provides commercial real estate, construction and land development, commercial and industrial, and residential mortgage loans, as well as installment and revolving loans; consumer loans comprising unsecured personal lines of credit and installment loans; and secured and unsecured commercial and industrial loans, including accounts receivable and inventory financing, and commercial equipment financing. In addition, it offers various trust services comprising estate planning and administration, corporate and personal trust fund management, pension, and profit sharing and other employee benefit funds management services, and custodial services, as well as non-trust related investment services; sells mutual funds, annuities, and insurance products; safe deposit; and pension and fiduciary services. Further, the company engages in non-bank investment activities, such as venture capital investments. The company was founded in 1906 and is headquartered in Chambersburg, Pennsylvania.",
+    "employees": null,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:01.364456+00:00",
+    "website": "https://www.franklinfin.com"
   },
   "FRHC": {
     "company_name": "Freedom Holdings Corp.",
@@ -2154,6 +2264,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:31.260838+00:00",
     "website": "https://www.fusb.com"
+  },
+  "FUSE": {
+    "company_name": "Fusemachines Inc.",
+    "country": "United States",
+    "description": "Fusemachines Inc. develops and delivers artificial intelligence (AI) as a service and machine learning software solutions in North America, Latin America, and Asia. The company offers AI studio, a platform that offers to build, deploy, and manage AI applications; AI Engines, a software solution to extract information from complex documents, generate accurate answers and summaries from large datasets, and detect suspicious activities and patterns in financial transactions at retail outlets; and AI Agents, that automates workflow, such as interview assistant, assisting recruiters by asking role-specific questions, and evaluating responses. Further, the company offers managed outbound services and AI as a service for data management, machine learning, and analytics. Additionally, it offers Fusemachines AI fellowship program, which provides selected scholars from underserved communities with mentorship and resources to develop advanced skills in artificial intelligence and machine learning. The company serves consumer brands, healthcare, media, technology, government, and others. The company is based in New York, New York.",
+    "employees": 270,
+    "industry": "Software - Application",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:01.526557+00:00",
+    "website": "https://fusemachines.com"
   },
   "GABC": {
     "company_name": "German American Bancorp, Inc.",
@@ -2408,6 +2529,17 @@
     "updated_at": "2026-12-16T09:51:29.198018+00:00",
     "website": "https://www.home24bank.com"
   },
+  "HFFG": {
+    "company_name": "HF Foods Group Inc.",
+    "country": "United States",
+    "description": "HF Foods Group Inc., together with its subsidiaries, operates as a marketer and distributor of specialty food products, seafood, fresh produce, frozen and dry food, and non-food products to Asian restaurants and other foodservice customers in the United States. It offers lobster, shrimp, crab, and scallops; fish products, such as tuna and Alaskan salmon; specialty noodles, rice specialty sauces/seasonings, and spring rolls; dry goods, including dried mushrooms and beans; and canned products comprising preserved vegetables, bamboo shoots, and water chestnuts. The company also provides meat and poultry products comprising beef, pork, chicken, and duck; seasonal fruits and vegetables, including celery, napa cabbage, and winter melon; take-out accessories, such as bamboo chopsticks, takeout containers, plastic cups, and sushi combo boxes; and general commodities consisting of oil, flour, salt, and sugar. HF Foods Group Inc. was founded in 1997 and is headquartered in Las Vegas, Nevada.",
+    "employees": 949,
+    "industry": "Food Distribution",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:02.082319+00:00",
+    "website": "https://hffoodsgroup.com"
+  },
   "HIND": {
     "company_name": "Vyome Holdings, Inc.",
     "country": "United States",
@@ -2594,6 +2726,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-17T02:26:52.862242+00:00",
     "website": "https://inter.co"
+  },
+  "INVZ": {
+    "company_name": "Innoviz Technologies Ltd.",
+    "country": "Israel",
+    "description": "Innoviz Technologies Ltd. engages in the provision of automotive-grade LiDAR and perception solutions worldwide. Its sensors and complementary software suite are designed to deliver exceptional range, resolution, and reliability, providing accurate 3D sensing even in harsh weather conditions. The company's offerings include InnovizTwo Short to Mid-Range, Long Range, and Ultra Long-Range a suite of automotive-grade LiDAR sensors; InnovizThree, an automotive-grade LiDAR sensor for behind-the-windshield integration; and InnovizSMART for physical AI applications, including security and defense, mobility, robotics, and traffic intelligence. Innoviz Technologies Ltd. was founded in 2016 and is headquartered in Rosh HaAyin, Israel.",
+    "employees": 372,
+    "industry": "Auto Parts",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:02.491464+00:00",
+    "website": "https://innoviz.tech"
   },
   "ISTR": {
     "company_name": "Investar Holding Corporation",
@@ -2804,6 +2947,17 @@
     "updated_at": "2026-12-09T00:52:42.886478+00:00",
     "website": "https://www.standardbio.com"
   },
+  "LAC": {
+    "company_name": "Lithium Americas Corp.",
+    "country": "Canada",
+    "description": "Lithium Americas Corp., a resource and materials company, focuses on developing, building, and operating of lithium deposits and chemical processing facilities in the United States and Canada. The company's flagship asset is the Thacker Pass project located in the McDermitt Caldera in Humboldt County, northern Nevada, as well as invests in exploration properties in the United States and Canada. Lithium Americas Corp. was incorporated in 2023 and is headquartered in Vancouver, Canada.",
+    "employees": 94,
+    "industry": "Other Industrial Metals & Mining",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:02.906132+00:00",
+    "website": "https://www.lithiumamericas.com"
+  },
   "LADR": {
     "company_name": "Ladder Capital Corp",
     "country": "United States",
@@ -2913,6 +3067,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:32.083083+00:00",
     "website": "https://www.lincolntech.edu"
+  },
+  "LIS": {
+    "company_name": "LIS Technologies Inc. Common Stock",
+    "country": "United States",
+    "description": "LIS Technologies Inc. focuses on the development of laser-based uranium enrichment technologies for the nuclear energy industry in the United States and internationally. The company offers CRISLA, a laser-based isotope enrichment process that utilizes lasers to selectively excite target isotopes within a controlled gas-flow environment for the enrichment, production, and sale of uranium. It caters to operators of commercial light-water reactors, as well as developers and operators of advanced nuclear reactor technologies, including small modular reactors (SMRs) and microreactors (MMRs). LIS Technologies Inc. was formerly known as SMR Nuclear Energy Inc. and changed its name to LIS Technologies Inc. in April 2023. The company was incorporated in 2021 and is based in Oak Ridge, Tennessee.",
+    "employees": 29,
+    "industry": "Specialty Industrial Machinery",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:03.126171+00:00",
+    "website": "https://laseristech.com"
   },
   "LKFN": {
     "company_name": "Lakeland Financial Corporation",
@@ -3155,6 +3320,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:44.099221+00:00",
     "website": "https://www.mercuryinsurance.com"
+  },
+  "MDAI": {
+    "company_name": "Spectral AI, Inc.",
+    "country": "United States",
+    "description": "Spectral AI, Inc., an artificial intelligence (AI) company, focuses on predictive medical diagnostics in the United States. The company offers DeepView System, which uses proprietary AI algorithms to distinguish between fully damaged, partially damaged, and healthy human tissue characteristics invisible to the naked eye at the initial time point of wound presentation and delivers a binary prediction on the wounds capacity to heal by a specified time point in the future to assist the physician in making a more accurate, timely, and informed decision regarding the treatment of the patient's wounds. Its system also develops AI-Burn software and MSI imaging technology, which consists of proprietary multi-spectral optics and sensors that capture injured tissue images. Spectral AI, Inc. is headquartered in Dallas, Texas.",
+    "employees": 65,
+    "industry": "Medical Devices",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:03.592183+00:00",
+    "website": "https://www.spectral-ai.com"
   },
   "MDRR": {
     "company_name": "Medalist Diversified, Inc.",
@@ -3904,6 +4080,17 @@
     "updated_at": "2026-12-09T00:52:47.189328+00:00",
     "website": "https://www.1800petmeds.com"
   },
+  "PETV": {
+    "company_name": "PetVivo Holdings, Inc.",
+    "country": "United States",
+    "description": "PetVivo Holdings, Inc., a biomedical device company, manufactures, commercializes, and licenses medical devices and therapeutics for animals in the United States. The company's lead product is Spryng, a veterinarian-administered, intraarticular injection for the management of lameness and other joint afflictions, such as osteoarthritis in dogs and horses. It also provides therapeutic devices for veterinary and human clinical applications. The company is based in Edina, Minnesota.",
+    "employees": 22,
+    "industry": "Medical Devices",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:05.298404+00:00",
+    "website": "https://www.petvivo.com"
+  },
   "PFIS": {
     "company_name": "Peoples Financial Services Corp.",
     "country": "United States",
@@ -4057,6 +4244,39 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:33.455082+00:00",
     "website": "https://www.power.us"
+  },
+  "PW": {
+    "company_name": "Power REIT",
+    "country": "United States",
+    "description": "Power REIT is a specialized real-estate investment trust focused on sustainable real estate. Power REIT is currently diversified into 4 industries: Controlled Environment Agriculture (Greenhouses), Solar Farmland, Transportation (Railroad) and single-family rental homes. Power REIT was established in 1967 and incorporated in Maryland.",
+    "employees": null,
+    "industry": "REIT - Specialty",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:05.631221+00:00",
+    "website": "https://www.pwreit.com"
+  },
+  "PYPD": {
+    "company_name": "PolyPid Ltd.",
+    "country": "Israel",
+    "description": "PolyPid Ltd., a biopharmaceutical company, developing targeted, locally administered, and prolonged-release therapeutics using its proprietary polymer-lipid encapsulation matrix (PLEX) technology to address unmet medical needs. Its lead product candidate is D-PLEX100, which is in a pivotal Phase 3 confirmatory trial for prevention of surgical site infections (SSIs) in patients undergoing abdominal colorectal surgery with large incisions. The company is also developing OncoPLEX, which is in preclinical stage for the treatment of intra-tumoral cancer. The company has a research and development collaboration with ImmunoGenesis, Inc. for the development of formulations to treat solid tumors. PolyPid Ltd. was incorporated in 2008 and is headquartered in Petah Tikva, Israel.",
+    "employees": 69,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:05.709712+00:00",
+    "website": "https://www.polypid.com"
+  },
+  "PYXS": {
+    "company_name": "Pyxis Oncology, Inc.",
+    "country": "United States",
+    "description": "Pyxis Oncology, Inc., a clinical stage company, engages in the development of therapeutics to treat solid tumors. Its lead antibody-drug conjugates (ADC) product candidate is PYX-201, an investigational novel ADC consisting of human immunoglobulin G1 (IgG1), which is in Phase 1 clinical trial to treat patients with relapsed or refractory solid tumors; PYX-102, an investigational immunotherapeutic targeting KLRG1, an inhibitory receptor on T cells and NK cells, with potential for use as monotherapy or in combination treatments; and lead immuno-oncology (IO) product candidate is PYX-106, an investigational fully human IgG1 Siglec-15-targeting antibody that is in Phase 1 clinical trial to treat patients with advanced solid tumors. The company is also developing PYX-107, a CD40 agonist with demonstrated anti-cancer activity in patients with several cancer indications, which is in Phase 2 clinical trial for the treatment of tumors, such as soft tissue sarcomas, esophageal and gastroesophageal junction, cancers, and pancreatic ductal adenocarcinoma. It has an in-license agreement with Pfizer Inc. to develop and commercialize ADC product candidates, including micvotabart pelidotin and PYX-203, and other ADC product candidates directed to the licensed targets; and Biosion USA, Inc. for development, manufacture, and commercialization of PYX-106, an IO product candidate. Pyxis Oncology, Inc. was incorporated in 2018 and is headquartered in Boston, Massachusetts.",
+    "employees": 56,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:05.702138+00:00",
+    "website": "https://www.pyxisoncology.com"
   },
   "PYYX": {
     "company_name": "Pyxus International, Inc.",
@@ -4465,6 +4685,17 @@
     "updated_at": "2026-12-11T02:05:33.898298+00:00",
     "website": "https://www.senecasavings.com"
   },
+  "SPTX": {
+    "company_name": "Seaport Therapeutics, Inc.",
+    "country": "United States",
+    "description": "Seaport Therapeutics, Inc., a clinical-stage therapeutics company, focuses on inventing and developing new medicines for patients with depression, anxiety, and other debilitating neuropsychiatric disorders. It is leveraging its proprietary Glyph platform to advance a pipeline of therapies to address the unmet needs in depression and anxiety. The company's lead product candidate, GlyphAllo (SPT-300 or Glyph Allopregnanolone), is a novel, Glyphed oral prodrug of allopregnanolone, an endogenous molecule that has been clinically validated in third-party trials for the treatment of postpartum depression. Its second product candidate, GlyphAgo (SPT-320 or Glyph Agomelatine), is a novel, Glyphed oral prodrug of agomelatine, a clinically validated anxiolytic and antidepressant that is approved for the treatment of generalized anxiety disorder in Australia and major depressive disorder in Australia and the European Union. The company was founded in 2024 and is based in Boston, Massachusetts.",
+    "employees": 59,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:06.452019+00:00",
+    "website": "https://www.seaporttx.com"
+  },
   "SRBK": {
     "company_name": "SR Bancorp, Inc.",
     "country": "United States",
@@ -4696,6 +4927,17 @@
     "updated_at": "2026-12-09T00:52:48.624123+00:00",
     "website": "https://www.teaminc.com"
   },
+  "TLSI": {
+    "company_name": "TriSalus Life Sciences, Inc.",
+    "country": "United States",
+    "description": "TriSalus Life Sciences, Inc. engages in the research, development, and commercialization of drug delivery technology platform and immuno-oncology therapeutics to improve outcomes for patients with difficult-to-treat liver and pancreatic cancers in the United States. It offers Pressure-Enabled Drug Delivery (PEDD) infusion systems, such as the TriNav infusion system, which is used in transarterial radioembolization and chemoembolization procedures for patients with liver cancer and metastases; and the Pancreatic Retrograde Venous Infusion device, which is in Phase 1 clinical trial for treating locally advanced pancreatic cancer. The company is also developing nelitolimod, an investigational immunotherapeutic in Phase 1 clinical trial for the treatment of uveal melanoma, intrahepatic cholangiocarcinoma, hepatocellular carcinoma, and pancreatic cancer. It serves interventional radiologists, IR technicians, medical oncologists, nursing support, and value analysis committee staff. The company was founded in 2009 and is headquartered in Westminster, Colorado.",
+    "employees": 102,
+    "industry": "Medical Devices",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:06.945571+00:00",
+    "website": "https://trisaluslifesci.com"
+  },
   "TMC": {
     "company_name": "TMC the metals company Inc.",
     "country": "Canada",
@@ -4706,6 +4948,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:48.673135+00:00",
     "website": "https://metals.co"
+  },
+  "TMCR": {
+    "company_name": "The Metals Royalty Company Inc.",
+    "country": "Canada",
+    "description": "The Metals Royalty Company Inc. engages in the acquisition and management of metals and mineral royalties, streams, and other related interests in North America. It primarily holds a 2.0% interest in the NORI property, a polymetallic nodule project located in southwest of San Diego, California. The company was formerly known as Low Carbon Royalties Inc. and changed its name to The Metals Royalty Company Inc. in September 2025. The company was incorporated in 2022 and is based in Calgary, Canada.",
+    "employees": 10,
+    "industry": "Other Industrial Metals & Mining",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:06.993406+00:00",
+    "website": "https://www.themetalsroyaltyco.com"
   },
   "TMS": {
     "company_name": "Teamshares Inc.",
@@ -5070,6 +5323,17 @@
     "updated_at": "2026-12-09T00:52:49.555048+00:00",
     "website": "https://virtuix.com"
   },
+  "VTSI": {
+    "company_name": "VirTra, Inc.",
+    "country": "United States",
+    "description": "VirTra, Inc. provides judgmental use of force training simulators, firearms training simulators, and driving simulators for the law enforcement, military, educational, and commercial markets worldwide. The company offers V-300 simulator, wrap-around screen with video capability for simulation training; V-180 simulator for smaller spaces or smaller budgets; V-100 Simulator and V-100 MIL single-screen based simulator systems; V-ST PRO, a realistic single screen firearms shooting and skills training simulator; and Virtual Interactive Coursework Training Academy (V-VICTA), which enables law enforcement agencies to teach, train, test, and sustain departmental training requirements. It also provides Red Dot Optic Training for accuracy and target acquisition; Subscription Training Equipment Partnership (STEP), a program to utilize simulator products, accessories, and interactive coursework; and V-Author, a software, which allows users to create, edit, and train with content specific to agency's objectives and environments. In addition, the company offers True-Fire, a drop-in recoil kit product; Threat-Fire, a return fire device; TASER, an OC spray and low-light training device; and V-XR, an extended reality headset-based training solution. It sells its simulators and related products through a direct sales force and distribution partners. The company was formerly known as VirTra Systems Inc. and changed its name to VirTra, Inc. in October 2016. VirTra, Inc. was founded in 1993 and is headquartered in Chandler, Arizona.",
+    "employees": 94,
+    "industry": "Software - Application",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-19T01:19:07.664927+00:00",
+    "website": "https://www.virtra.com"
+  },
   "VTVT": {
     "company_name": "vTv Therapeutics Inc.",
     "country": "United States",
@@ -5278,5 +5542,16 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:15.418224+00:00",
     "website": "https://zeoenergy.com"
+  },
+  "ZVIA": {
+    "company_name": "Zevia PBC",
+    "country": "DE",
+    "description": "Zevia PBC operates in the Bottled & Canned Soft Drinks & Carbonated Waters industry (SEC SIC 2086).",
+    "exchange": "NYSE",
+    "industry": "Bottled & Canned Soft Drinks & Carbonated Waters",
+    "sector": "Bottled & Canned Soft Drinks & Carbonated Waters",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-19T01:19:08.030923+00:00",
+    "website": ""
   }
 }
