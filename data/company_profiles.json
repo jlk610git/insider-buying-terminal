@@ -5501,14 +5501,14 @@
   },
   "VRA": {
     "company_name": "Vera Bradley, Inc.",
-    "country": "",
-    "description": "Vera Bradley, Inc. operates in the Leather & Leather Products industry (SEC SIC 3100).",
-    "exchange": "Nasdaq",
-    "industry": "Leather & Leather Products",
-    "sector": "Leather & Leather Products",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-22T03:21:16.539742+00:00",
-    "website": ""
+    "country": "United States",
+    "description": "Vera Bradley, Inc., together with its subsidiaries, designs and manufactures women's handbags, luggage and travel items, fashion and home accessories, and gifts in the United States. It operates through two segments, Vera Bradley Direct and Vera Bradley Indirect. The company offers bag products, such as backpacks, totes, crossbodies, lunch bags, satchels, clutches, and baby bags; accessories, including ID holders, lanyards, wallets, wristlets, eyewear, various technology accessories, and bag charms. It also provides travel products comprising rolling luggage, cosmetics, travel and packing accessories, and travel bags, which include duffel and weekend bags; home products, such as textiles, throw blankets, beach towels, bedding, mugs, and tumblers; sleepwear, outerwear, slippers, and socks under the Vera Bradley brand; and stationery, licensing, freight, merchandising, and gift card breakage services. The company sells its Vera Bradley branded products through its full-line and outlet stores in the United States; e-commerce sites, such as verabradley.com, outlet.verabradley.com, and international.verabradley.com; direct to consumer marketplaces; and its annual outlet sale in Fort Wayne, Indiana, as well as through specialty retail locations, department stores, national accounts, third-party inventory liquidators, and through licensing agreements. Vera Bradley, Inc. was incorporated in 1982 and is headquartered in Roanoke, Indiana.",
+    "employees": 1360,
+    "industry": "Footwear & Accessories",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-23T02:22:39.771658+00:00",
+    "website": "https://verabradley.com"
   },
   "VRTS": {
     "company_name": "Virtus Investment Partners, Inc.",

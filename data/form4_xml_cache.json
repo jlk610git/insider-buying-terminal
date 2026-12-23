@@ -57359,5 +57359,113 @@
       }
     ],
     "fetched_at": "2026-12-22T03:20:47.032726+00:00"
+  },
+  "0002011929-26-000012": {
+    "accession": "0002011929-26-000012",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "SBLK",
+    "issuer_cik": "0001386716",
+    "issuer_name": "Star Bulk Carriers Corp.",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:43.529116+00:00"
+  },
+  "0001628280-26-080982": {
+    "accession": "0001628280-26-080982",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "CWBC",
+    "issuer_cik": "0001127371",
+    "issuer_name": "Community West Bancshares",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:43.556099+00:00"
+  },
+  "0002115578-26-000007": {
+    "accession": "0002115578-26-000007",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "VREX",
+    "issuer_cik": "0001681622",
+    "issuer_name": "Varex Imaging Corp",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:43.649309+00:00"
+  },
+  "0001628280-26-080979": {
+    "accession": "0001628280-26-080979",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "CWBC",
+    "issuer_cik": "0001127371",
+    "issuer_name": "Community West Bancshares",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:43.736892+00:00"
+  },
+  "0001628280-26-080977": {
+    "accession": "0001628280-26-080977",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "CWBC",
+    "issuer_cik": "0001127371",
+    "issuer_name": "Community West Bancshares",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:43.799007+00:00"
+  },
+  "0001628280-26-080975": {
+    "accession": "0001628280-26-080975",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "CWBC",
+    "issuer_cik": "0001127371",
+    "issuer_name": "Community West Bancshares",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:43.907230+00:00"
+  },
+  "0000731802-26-000174": {
+    "accession": "0000731802-26-000174",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "ATO",
+    "issuer_cik": "0000731802",
+    "issuer_name": "ATMOS ENERGY CORP",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:44.386788+00:00"
+  },
+  "0001628280-26-080973": {
+    "accession": "0001628280-26-080973",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "CWBC",
+    "issuer_cik": "0001127371",
+    "issuer_name": "Community West Bancshares",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:44.612708+00:00"
+  },
+  "0001370946-26-000255": {
+    "accession": "0001370946-26-000255",
+    "document_type": "4/A",
+    "is_amendment": true,
+    "filing_date": "2026-12-22",
+    "ticker": "OC",
+    "issuer_cik": "0001370946",
+    "issuer_name": "Owens Corning",
+    "aff_10b5_one": false,
+    "transactions": [],
+    "fetched_at": "2026-12-23T02:21:44.674338+00:00"
   }
 }
