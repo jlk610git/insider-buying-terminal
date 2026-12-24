@@ -5765,13 +5765,13 @@
   },
   "ZVIA": {
     "company_name": "Zevia PBC",
-    "country": "DE",
-    "description": "Zevia PBC operates in the Bottled & Canned Soft Drinks & Carbonated Waters industry (SEC SIC 2086).",
-    "exchange": "NYSE",
-    "industry": "Bottled & Canned Soft Drinks & Carbonated Waters",
-    "sector": "Bottled & Canned Soft Drinks & Carbonated Waters",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-19T01:19:08.030923+00:00",
-    "website": ""
+    "country": "United States",
+    "description": "Zevia PBC develops, markets, sells, and distributes zero sugar beverages in the United States and Canada. The company offers soda, energy drinks, and organic tea under the Zevia brand name. It serves grocery distributors; national, convenience, natural products, and warehouse club retailers; and retailers through a network of grocery, drug, warehouse club, mass, natural, convenience, and e-commerce channels, as well as natural product stores and specialty outlets. The company was founded in 2007 and is headquartered in Encino, California.",
+    "employees": 91,
+    "industry": "Beverages - Non-Alcoholic",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-24T02:39:55.511418+00:00",
+    "website": "https://www.zevia.com"
   }
 }
