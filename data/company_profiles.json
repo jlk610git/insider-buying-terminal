@@ -65,6 +65,17 @@
     "updated_at": "2026-12-09T00:51:13.825476+00:00",
     "website": "https://adeia.com"
   },
+  "ADI": {
+    "company_name": "Analog Devices, Inc.",
+    "country": "United States",
+    "description": "Analog Devices, Inc. design, manufacture, tests, and markets portfolio of solutions, including integrated circuits (ICs); software and subsystems; analog and mixed signal; and digital technologies products in the United States, rest of North and South America, Europe, Japan, China, and rest of Asia. The company provides data converter products, which translate real-world analog signals into digital data, as well as translates digital data into analog signals; power management and reference products for power conversion, driver monitoring, sequencing, and energy management applications in the automotive, communications, industrial, and consumer markets; and power ICs that include performance, integration, and software design simulation tools for accurate power supply designs. It offers amplifiers to condition analog signals; and radio frequency and microwave ICs to support cellular infrastructure; and micro-electro-mechanical systems technology solutions, including accelerometers used to sense acceleration, gyroscopes for sense rotation, inertial measurement units to sense multiple degrees of freedom, and broadband switches for radio and instrument systems, as well as isolators. In addition, the company provides digital signal processing and system products for numeric calculations. It serves clients in the industrial, automotive, consumer, instrumentation, aerospace, defense and healthcare, and communications markets through a direct sales force, third-party distributors, and independent sales representatives, as well as online. The company was incorporated in 1965 and is headquartered in Wilmington, Massachusetts.",
+    "employees": 24800,
+    "industry": "Semiconductors",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:11.633077+00:00",
+    "website": "https://www.analog.com"
+  },
   "ADIG": {
     "company_name": "ADI Global Distribution Inc",
     "country": "United States",
@@ -274,6 +285,17 @@
     "updated_at": "2026-12-11T02:05:28.645860+00:00",
     "website": "https://angeloakreit.com"
   },
+  "AOUT": {
+    "company_name": "American Outdoor Brands, Inc.",
+    "country": "United States",
+    "description": "American Outdoor Brands, Inc. provides outdoor products and accessories for rugged outdoor enthusiasts in the United States and internationally. It provides shooting sports accessories products, including rests, vaults, and other related accessories; outdoor lifestyle products, such as premium sportsman knives and tools for fishing and hunting; land management tools for hunting preparedness and for use in the backyard; and outdoor cooking products. The company also offers c-optical devices, including hunting optics, firearm aiming devices, flashlights, and laser grips; and reloading, gunsmithing, and firearm cleaning supplies. In addition, it offers gunsmithing tools, hunting accessories, meat processing equipment, shooting range and marksman products, cleaning and maintenance products, security and storage solutions, flashlights, cleaning kits, reloading products, hearing and eye protection products, training systems, and aiming solutions. The company sells its products through e-commerce and traditional distribution channels under the Adventurer, Harvester, Marksman, and Defender brand names, including Grilla, BUBBA, Schrade, Imperial, Hooyman, Old Timer, BOG, Uncle Henry, MEAT! Your Maker, Caldwell, Tipton, Wheeler, Frankford Arsenal, Crimson Trace, LaserLyte, Lockdown, M&P, Smith & Wesson, and Performance Center by Smith & Wesson. American Outdoor Brands, Inc. was incorporated in 2020 and is based in Columbia, Missouri.",
+    "employees": 267,
+    "industry": "Leisure",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:12.274261+00:00",
+    "website": "https://www.aob.com"
+  },
   "APA": {
     "company_name": "APA Corporation",
     "country": "United States",
@@ -306,6 +328,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-12T11:53:11.637671+00:00",
     "website": "https://www.apptechcorp.com"
+  },
+  "APEI": {
+    "company_name": "American Public Education, Inc.",
+    "country": "United States",
+    "description": "American Public Education, Inc., together with its subsidiaries, provides online and campus-based postsecondary education services in the United States. It operates through three segments: American Public University System, Rasmussen University, and Hondros College of Nursing. The company offers 181 degree programs, 110 certificate programs, and four diploma programs in various fields of study, including public service-focused fields, such as nursing, national security, military studies, intelligence, and homeland security, as well as traditional academic fields comprising business, health science, information technology, justice studies, education, and liberal arts; and career learning and leadership training in-person and online to the federal workforce. It also provides nursing-and health sciences-focused postsecondary education; and pre-licensure nursing education services focusing on a diploma in practical nursing and associate degree in nursing, as well as a bachelor of science in nursing. The company was incorporated in 1991 and is headquartered in Charles Town, West Virginia.",
+    "employees": 2360,
+    "industry": "Education & Training Services",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:12.335893+00:00",
+    "website": "https://www.apei.com"
   },
   "APLD": {
     "company_name": "Applied Digital Corporation",
@@ -670,6 +703,17 @@
     "updated_at": "2026-12-09T00:51:03.581160+00:00",
     "website": "https://www.biglariholdings.com"
   },
+  "BHM": {
+    "company_name": "Bluerock Homes Trust, Inc.",
+    "country": "United States",
+    "description": "Bluerock Homes Trust, Inc. is an externally managed REIT that owns and operates a portfolio of institutional residential properties including single-family homes, build-to-rent communities, and other residential communities located in attractive markets with a focus on the knowledge-economy and high quality of life regions of the Sunbelt and high growth areas of the Western United States. BHM principal objective is to generate attractive risk-adjusted investment returns by acquiring residential units, developing residential communities, and through Value-Add renovations. BHM properties are located across a diverse group of growth markets with healthy long-term demand fundamentals for residential rentals and will seek to target the high disposable income renter by choice. Bluerock Homes Trust, Inc. is headquartered in New York. Bluerock Homes Trust was established on December 16, 2021 and incorporated in Maryland.",
+    "employees": null,
+    "industry": "REIT - Residential",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:13.233930+00:00",
+    "website": "https://www.bluerock.com/bluerock-homes-trust/"
+  },
   "BHR": {
     "company_name": "Braemar Hotels & Resorts Inc.",
     "country": "United States",
@@ -780,6 +824,17 @@
     "updated_at": "2026-12-11T02:05:29.340599+00:00",
     "website": "https://www.bn.brookfield.com"
   },
+  "BNC": {
+    "company_name": "BNB Standard Corporation",
+    "country": "United States",
+    "description": "BNB Standard Corporation operates as the digital asset treasury company in the United States and Canada. It operates through two segments: BNB Treasury Management and Retail and Industry. The company builds and manages corporate treasury of BNB to provide institutional-grade exposure to blockchain infrastructure and decentralized finance. It is also involved in the designing, engineering, and selling of industrial climate control systems for the controlled environment agriculture industry; and provides engineering and technical services. In addition, the company offers a range of service solutions that include facility design and budgeting with the customers engineering, architectural, and construction teams, equipment selection and specification, equipment installation, and start up services. Further, the company retails and manufactures e-cigarettes, vape devices, and e-liquids. BNB Standard Corporation was formerly known as CEA Industries Inc. and changed its name to BNB Standard Corporation in September 2026. BNB Standard Corporation is headquartered in Louisville, Colorado.",
+    "employees": 48,
+    "industry": "Farm & Heavy Construction Machinery",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:13.495817+00:00",
+    "website": "https://www.bnbstandard.com"
+  },
   "BNGO": {
     "company_name": "Bionano Genomics, Inc.",
     "country": "United States",
@@ -856,6 +911,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:06.870421+00:00",
     "website": "https://www.blackstoneminerals.com"
+  },
+  "BTMD": {
+    "company_name": "biote Corp.",
+    "country": "United States",
+    "description": "biote Corp. operates in practice-building business within the hormone optimization space. It trains physicians and nurse practitioners in hormone optimization using bioidentical hormone replacement pellet therapy in men and women experiencing hormonal imbalance. The company offers Biote Method, a comprehensive end-to-end practice building platform that provides Biote-certified practitioners with the components developed for practitioners in the hormone optimization space comprising Biote Method education, training, and certification; practice management software that allows Biote-certified practitioners to order, track, and manage hormone optimization product inventory and meet other administrative requirements; inventory management software to facilitate ordering and inventory control; and information regarding available hormone replacement therapy products, as well as digital and point-of-care marketing support. It also sells dietary supplements under the Biote brand; and sterile pellet insertion kits that is used with hormone optimization therapies for male and female patients. The company was founded in 2012 and is headquartered in Irving, Texas.",
+    "employees": 223,
+    "industry": "Medical Care Facilities",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:13.749434+00:00",
+    "website": "https://www.biote.com"
   },
   "BUKS": {
     "company_name": "Butler National Corporation",
@@ -1264,6 +1330,17 @@
     "updated_at": "2026-12-11T02:05:29.948340+00:00",
     "website": "https://www.cummins.com"
   },
+  "CMTV": {
+    "company_name": "Community Bancorp",
+    "country": "United States",
+    "description": "Community Bancorp. operates as the bank holding company for Community National Bank that provides various financial services to individuals, businesses, nonprofit organizations, and municipalities in northern and central Vermont. The company offers financing for commercial business properties, equipment, inventories, and accounts receivable, as well as standby letters of credit; and business checking and other deposit accounts, cash management services, repurchase agreements, ACH and wire transfer services, card processing, and remote deposit capture. It also provides commercial real estate lending products comprising financing for commercial developers and investors, residential builders and developers, and community development entities, including credit products to facilitate the purchase of land and/or build structures for business; to develop residential or commercial properties; and for real estate secured financing of existing businesses, as well as financing to startups and other small businesses. In addition, the company offers residential real estate lending products, such as fixed-rate and adjustable rate residential mortgage and home equity loans; and retail credit services, which includes personal, automobile, and boat/recreational vehicle loans. Further, the company provides municipal and institutional banking services comprising deposit account services, term and tax-exempt loans, and lines of credit to state and local governments, schools, charities, membership, and not-for-profit associations. Additionally, it offers consumer banking services, including checking accounts, savings programs, ATMs, debit and credit cards, night deposit facilities, and online, mobile and telephone banking services. Community Bancorp. was founded in 1851 and is headquartered in Derby, Vermont.",
+    "employees": 125,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:14.806361+00:00",
+    "website": "https://www.communitybancorpvt.com"
+  },
   "CNOB": {
     "company_name": "ConnectOne Bancorp, Inc.",
     "country": "United States",
@@ -1285,6 +1362,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-16T09:51:27.828698+00:00",
     "website": "https://www.cantonstrategic.com"
+  },
+  "CODX": {
+    "company_name": "Co-Diagnostics, Inc.",
+    "country": "United States",
+    "description": "Co-Diagnostics, Inc. operates as a molecular diagnostics company that develops, manufactures, and sells reagents used for diagnostic tests that function through the detection and/or analysis of nucleic acid molecules in the United States and internationally. It offers Co-Dx PCR platform, a polymerase chain reaction testing to patients in point-of-care and at-home setting. The company also provides PCR diagnostic tests for COVID-19, influenza, tuberculosis, hepatitis B and C, malaria, dengue, human papillomavirus, chikungunya, and Zika virus. In addition, the company offers three multiplexed tests to test mosquitos for the identification of diseases carried by the mosquitos; molecular tools for detection of infectious diseases; tests that identify genetic traits in plant and animal genomes; and portable diagnostic device designed to bring PCR to patients in point-of-care and at-home settings. Co-Diagnostics, Inc. was incorporated in 2013 and is based in Salt Lake City, Utah.",
+    "employees": 115,
+    "industry": "Medical Devices",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:14.823791+00:00",
+    "website": "https://co-dx.com"
   },
   "COFS": {
     "company_name": "ChoiceOne Financial Services, Inc.",
@@ -1759,6 +1847,17 @@
     "updated_at": "2026-12-11T02:05:30.585414+00:00",
     "website": "https://www.deluxe.com"
   },
+  "DMRA": {
+    "company_name": "Damora Therapeutics, Inc.",
+    "country": "United States",
+    "description": "Damora Therapeutics, Inc., a biopharmaceutical company, develops therapies for the treatment of hematologic disorders in Denmark and North America. The company's lead product includes DMR-001, a investigational monoclonal antibody therapy that targets mutations in CALR, for the treatment of essential thrombocythemia; and DMR-002 and DMR-003, both anti-mutCALR-based therapies, with the intent to ultimately address the full spectrum of mutCALR MPN patients. It also develops GB3226, a small molecule inhibitor of ENL-YEATS and FLT3 for the treatment of acute myeloid leukemia. Damora Therapeutics, Inc. was founded in 2011 and is headquartered in Waltham, Massachusetts.",
+    "employees": 7,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:15.990219+00:00",
+    "website": "https://damoratx.com"
+  },
   "DOCN": {
     "company_name": "DigitalOcean Holdings, Inc.",
     "country": "United States",
@@ -1945,6 +2044,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:02.572905+00:00",
     "website": "https://www.escotechnologies.com"
+  },
+  "ESOA": {
+    "company_name": "Energy Services of America Corporation",
+    "country": "United States",
+    "description": "Energy Services of America Corporation operates as a contractor and service company for the natural gas, petroleum, water distribution, automotive, chemical, and power industries in the United States. The company constructs, replaces, and repairs interstate and intrastate natural gas pipelines and storage facilities for utility companies and private natural gas companies; and provides services relating to pipeline, storage facilities, and plant works. It also offers electrical and mechanical installation, and repair services, including substation and switchyard, site preparation, equipment setting, pipe fabrication and installation, packaged buildings, transformers, and other ancillary works. In addition, the company provides corrosion protection, horizontal drilling, liquid pipeline and pump station construction, production facility construction, water and sewer pipeline installation, and various maintenance and repair services, as well as other services related to pipeline construction. Further, it installs broadband and solar electric systems; and performs civil and general contracting services. The company serves customers primarily in West Virginia, Virginia, Ohio, Pennsylvania, and Kentucky. Energy Services of America Corporation was incorporated in 2006 and is based in Huntington, West Virginia.",
+    "employees": 1603,
+    "industry": "Engineering & Construction",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:16.490593+00:00",
+    "website": "https://www.energyservicesofamerica.com"
   },
   "ET": {
     "company_name": "Energy Transfer LP",
@@ -2452,6 +2562,17 @@
     "updated_at": "2026-12-16T09:51:28.989411+00:00",
     "website": "https://www.globusmaritime.gr"
   },
+  "GLNG": {
+    "company_name": "Golar LNG Limited",
+    "country": "Bermuda",
+    "description": "Golar LNG Limited designs, converts, owns, and operates marine infrastructure for the liquefaction of natural gas. The company operates in two segments, FLNG, and Corporate and Other. It engages in the regasification, storage, and liquefied natural gas (LNG) carrier transportation operations; operation of floating liquefaction natural gas (FLNG) vessels or projects; transportation of LNG carriers; and vessel management activities. The company was founded in 1946 and is headquartered in Hamilton, Bermuda.",
+    "employees": 500,
+    "industry": "Oil & Gas Midstream",
+    "sector": "Energy",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:17.762228+00:00",
+    "website": "https://www.golarlng.com"
+  },
   "GLP": {
     "company_name": "Global Partners LP",
     "country": "United States",
@@ -2474,6 +2595,17 @@
     "updated_at": "2026-12-11T02:05:31.383023+00:00",
     "website": "https://www.glpropinc.com"
   },
+  "GLSI": {
+    "company_name": "Greenwich LifeSciences, Inc.",
+    "country": "United States",
+    "description": "Greenwich LifeSciences, Inc., a clinical-stage biopharmaceutical company, develops novel cancer immunotherapies for breast cancer and other HER2/neu-expressing cancers in the United States. Its lead product candidate is GP2, a HER2/neu transmembrane peptide, which is in Phase III clinical trial to prevent breast cancer recurrences in patients. The company also develops FLAMINGO-01, which is in Phase IIb and 3 Phase I clinical trial designed to evaluate the safety and efficacy of GLSI-100 in HER2 positive breast cancer patients. Greenwich LifeSciences, Inc. was formerly known as Norwell, Inc. and changed its name to Greenwich LifeSciences, Inc. in March 2018. The company was incorporated in 2006 and is headquartered in Stafford, Texas.",
+    "employees": null,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:17.785869+00:00",
+    "website": "https://greenwichlifesciences.com"
+  },
   "GLXY": {
     "company_name": "Galaxy Digital",
     "country": "United States",
@@ -2495,6 +2627,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:57.058755+00:00",
     "website": "https://www.galaxygaming.com"
+  },
+  "GNL": {
+    "company_name": "Global Net Lease, Inc.",
+    "country": "United States",
+    "description": "Global Net Lease, Inc. is a publicly traded real estate investment trust that focuses on acquiring and managing a global portfolio of income producing net lease assets across the United States, and Western and Northern Europe. Global Net Lease, Inc. was established in 2011 and was incorporated Maryland.",
+    "employees": 56,
+    "industry": "REIT - Diversified",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:17.910635+00:00",
+    "website": "https://www.globalnetlease.com"
   },
   "GPRE": {
     "company_name": "Green Plains Inc.",
@@ -2627,6 +2770,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-19T01:19:02.082319+00:00",
     "website": "https://hffoodsgroup.com"
+  },
+  "HGTY": {
+    "company_name": "Hagerty, Inc.",
+    "country": "United States",
+    "description": "Hagerty, Inc. provides insurance services for collector cars and enthusiast vehicles in the United States, Canada, and the United Kingdom. It operates through Insurance and Marketplace segments. The company operates as a managing general agent that underwrites, sells, and services collector car and enthusiast vehicle insurance policies. It also provides Hagerty Drivers Club memberships, which are bundled with insurance policies and give subscribers access to an array of products and services, such as emergency roadside assistance, the Hagerty Drivers Club magazine, special access to automotive enthusiast events, a proprietary vehicle valuation tool, and special vehicle-related discounts; and reinsurance services. In addition, the company offers marketplace services comprising live auctions, online sale platforms, and brokered private sales services where automotive collectors and enthusiasts can buy, sell, and finance collector cars. The company was founded in 1984 and is headquartered in Traverse City, Michigan. Hagerty, Inc. is a subsidiary of Hagerty Holding Corp.",
+    "employees": 1891,
+    "industry": "Insurance - Property & Casualty",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:18.320172+00:00",
+    "website": "https://www.hagerty.com"
   },
   "HIND": {
     "company_name": "Vyome Holdings, Inc.",
@@ -2979,6 +3133,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-22T03:21:12.005013+00:00",
     "website": "https://www.knotoffshorepartners.com"
+  },
+  "KOD": {
+    "company_name": "Kodiak Sciences Inc.",
+    "country": "United States",
+    "description": "Kodiak Sciences Inc., a clinical stage biopharmaceutical company, engages in the research, development, and commercialization of therapeutics to treat retinal diseases. Its lead product candidate is tarcocimab tedromer (KSI-301), an anti-vascular endothelial growth factor (VEGF) antibody biopolymer that has complete Phase 3 clinical study to treat high prevalence retinal vascular diseases; and in Phase 3 clinical study for the treatment of diabetic retinopathy, wet age-related macular degeneration (AMD), retinal vein occlusion, and diabetic macular edema, as well as in Phase 2/3 clinical study to treat wet AMD. The company's preclinical stage product candidate includes KSI-501, an anti- interleukin-6 (IL-6) and VEGF-trap bispecific antibody biopolymer conjugate for high prevalence retinal vascular diseases; and KSI-101 (KSI-501P), a bispecific protein targeting IL-6 and VEGF developed for patients who have retinal fluid and inflammation. The company was formerly known as Oligasis, LLC and changed its name to Kodiak Sciences Inc. in September 2015. Kodiak Sciences Inc. was incorporated in 2009 and is based in Palo Alto, California.",
+    "employees": 144,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:19.083661+00:00",
+    "website": "https://kodiak.com"
   },
   "KRT": {
     "company_name": "Karat Packaging Inc.",
@@ -3464,6 +3629,17 @@
     "updated_at": "2026-12-09T00:52:44.362494+00:00",
     "website": "https://medalistdst.com"
   },
+  "MEDS": {
+    "company_name": "DataMEDS AI, Inc.",
+    "country": "United States",
+    "description": "DataMEDS AI, Inc. operates as a health IT company in the United States. The company focuses on the vertical integration of technology, pharmacy, pharmaceutical-adjacent, and telemedicine business units to deliver an enhanced healthcare experience for consumers. It offers tools, such as the EinsteinRx, a pharmacy dispensing AI platform; the PharmacyChain, a smart contracts platform; Patient Rx Adherence Tool; and HubRx AI. It also operates as a pharmacy distributor; and provides clinical concierge services. DataMEDS AI, Inc., through its subsidiary develops and delivers a portfolio of products to guide physicians and patients with difficult clinical decisions throughout the cancer care continuum. In addition, the company develops and provides functional precision medicine oncology platform. The company was formerly known as Wellgistics Health, Inc. and changed its name to DataMEDS AI, Inc. in July 2026. DataMEDS AI, Inc. was incorporated in 2022 and is based in Tampa, Florida.",
+    "employees": null,
+    "industry": "Medical Distribution",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:20.378936+00:00",
+    "website": "https://datamedsai.com"
+  },
   "MELI": {
     "company_name": "MercadoLibre, Inc.",
     "country": "Uruguay",
@@ -3629,6 +3805,17 @@
     "updated_at": "2026-12-09T00:52:44.972635+00:00",
     "website": "https://midpennbank.com"
   },
+  "MPTI": {
+    "company_name": "M-tron Industries, Inc.",
+    "country": "United States",
+    "description": "M-tron Industries, Inc. designs, manufactures, and markets frequency and spectrum control products to control the frequency and timing of signals in electronic circuits in the United States and internationally. The company provides radio frequency, microwave, and millimeter wave filters; cavity, crystal, ceramic, lumped element, and switched filters; high performance and high frequency oven-controlled crystal oscillators (OCXO), integrated phase-locked loops OCXOs, temperature-compensated crystal oscillators, voltage-controlled crystal oscillators, and low jitter and harsh environment oscillators; crystal resonators, integrated microwave assemblies, and solid-state power amplifier products. It serves commercial and military aerospace, defense, space, avionics, and industrial markets. The company was founded in 1965 and is headquartered in Orlando, Florida.",
+    "employees": 239,
+    "industry": "Electronic Components",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:20.748570+00:00",
+    "website": "https://www.mtron.com"
+  },
   "MSC": {
     "company_name": "Studio City International Holdings Limited",
     "country": "Hong Kong",
@@ -3738,6 +3925,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-18T01:30:35.468713+00:00",
     "website": "https://www.nephros.com"
+  },
+  "NGTF": {
+    "company_name": "Nightfood Holdings, Inc.",
+    "country": "United States",
+    "description": "Nightfood Holdings, Inc., through its subsidiaries, operates as a service robotics and hospitality technology company. It operates through Foodservice Packaging, Robotics-as-a-Service (RaaS), and Hospitality Asset Ownership segments. The Company focuses on providing robotics and owning hotel properties. It also offers paper cups, plastic cups, food containers, bags, and related consumables for restaurants, caf\u00e9s, and other foodservice establishments; robotics equipment, automation and monitoring software, installation, maintenance and support over the contract term. Nightfood Holdings, Inc. was founded in 2010 and is headquartered in Los Angeles, California.",
+    "employees": null,
+    "industry": "Specialty Industrial Machinery",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:21.012899+00:00",
+    "website": "https://nightfoodholdings.com"
   },
   "NKLR": {
     "company_name": "Terra Innovatum Global N.V.",
@@ -3991,6 +4189,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:32.853515+00:00",
     "website": "https://www.neighborhoodintelligence.com"
+  },
+  "NXRT": {
+    "company_name": "NexPoint Residential Trust, Inc.",
+    "country": "United States",
+    "description": "NexPoint Residential Trust, Inc. is a publicly traded real estate investment trust (REIT), primarily focused on acquiring, owning and operating well-located middle-income multifamily properties with value-add potential in large cities and suburban submarkets of large cities, primarily in the Southeastern and Southwestern United States. NXRT is externally advised by NexPoint Real Estate Advisors, L.P., an affiliate of NexPoint Advisors, L.P., an SEC-registered investment advisor, which has extensive real estate experience. NexPoint Residential Trust, Inc. is incorporated in Maryland.",
+    "employees": 1,
+    "industry": "REIT - Residential",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:21.657409+00:00",
+    "website": "https://www.nxrt.nexpoint.com"
   },
   "NYC": {
     "company_name": "American Strategic Investment Co.",
@@ -4377,6 +4586,17 @@
     "updated_at": "2026-12-09T00:52:47.593864+00:00",
     "website": "https://www.painreform.com"
   },
+  "PRLD": {
+    "company_name": "Prelude Therapeutics Incorporated",
+    "country": "United States",
+    "description": "Prelude Therapeutics Incorporated, a clinical-stage precision oncology company, focuses on the discovery and development of novel precision cancer medicines to underserved patients. It is developing JAK2V617F, a driver mutation product for the treatment of myeloproliferative neoplasms, myelofibrosis (MF), polycythemia vera, and essential thrombocythemia (ET); KAT6A for the treatment of advanced breast cancer and other solid tumors; and mutated calreticulin degrader antibody conjugates to treat MF and ET. The company has collaboration with AbCellera Biologics to discover, develop, and commercialize novel degrader antibody conjugates. Prelude Therapeutics Incorporated was incorporated in 2016 and is based in Wilmington, Delaware.",
+    "employees": 79,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:22.677966+00:00",
+    "website": "https://preludetx.com"
+  },
   "PROK": {
     "company_name": "ProKidney Corp.",
     "country": "United States",
@@ -4520,6 +4740,17 @@
     "updated_at": "2026-12-11T02:05:33.510012+00:00",
     "website": "https://rainmakerww.com"
   },
+  "RAVE": {
+    "company_name": "Rave Restaurant Group, Inc.",
+    "country": "United States",
+    "description": "Rave Restaurant Group, Inc., through its subsidiaries, engages in the operation and franchising of pizza buffet, delivery and carry-out, express restaurants, and ghost kitchens under the Pie Five Pizza Company or Pie Five trademarks in the United States and internationally. It operates through Pizza Inn Franchising and Pie Five Franchising segments. The company's buffet restaurants offer dine-in, carryout, and catering services, as well as delivery services; delivery/carry-out units provide delivery and carryout services; and express units serve customers through various non-traditional points of sale. It also operates Pizza Inn ghost kitchen units that serves customers through online third-party delivery companies; and licenses Pizza Inn Express under the Pizza Inn trademark. The company was formerly known as Pizza Inn Holdings, Inc. and changed its name to Rave Restaurant Group, Inc. in January 2015. Rave Restaurant Group, Inc. was founded in 1958 and is based in The Colony, Texas.",
+    "employees": 24,
+    "industry": "Restaurants",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:23.080989+00:00",
+    "website": "https://www.raverg.com"
+  },
   "RBCAA": {
     "company_name": "Republic Bancorp, Inc.",
     "country": "United States",
@@ -4530,6 +4761,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-17T02:26:56.602275+00:00",
     "website": "https://www.republicbank.com"
+  },
+  "RCT": {
+    "company_name": "RedCloud Holdings plc",
+    "country": "United Kingdom",
+    "description": "RedCloud Holdings plc operates a cloud-based business-to-business open commerce platform primarily in Argentina, the United Kingdom, Brazil, Nigeria, South Africa, and internationally. The company develops and operates the RedAI infrastructure and associated products that facilitates the trading of consumer supplies of fast-moving consumer goods across business supply chains. Its platform collects, cleanses, and aggregates transactional and behavioural data through facilitation of the trade and provides AI-driven recommendations that assist with inventory planning and procurement decisions across product catalogues. It also provides brands, distributors, and retailers with trading and product insights and data to help them make commercial decisions regarding their business operations. RedCloud Holdings plc was incorporated in 2024 and is based in London, the United Kingdom.",
+    "employees": 1269,
+    "industry": "Software - Application",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:23.132908+00:00",
+    "website": "https://redcloudtechnology.com"
   },
   "RDW": {
     "company_name": "Redwire Corporation",
@@ -4640,6 +4882,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:48.051681+00:00",
     "website": "https://www.reintx.com"
+  },
+  "ROLR": {
+    "company_name": "High Roller Technologies, Inc.",
+    "country": "United States",
+    "description": "High Roller Technologies, Inc. engages in the online gaming business worldwide. The company offers a suite of online casino games, such as blackjack, roulette, craps, baccarat, poker, and slot machines through HighRoller.com. It also operates Fruta.com, an online gaming operator known for its casino platform; and provides internet related advertising services. The company was incorporated in 2021 and is based in Las Vegas, Nevada.",
+    "employees": 57,
+    "industry": "Gambling",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-25T02:36:23.358782+00:00",
+    "website": "https://www.highroller.com"
   },
   "RRBI": {
     "company_name": "Red River Bancshares, Inc.",
@@ -5290,6 +5543,17 @@
     "updated_at": "2026-12-11T02:05:34.393482+00:00",
     "website": "https://www.tigoenergy.com"
   },
+  "UBCP": {
+    "company_name": "UNITED BANCORP INC /OH/",
+    "country": "OH",
+    "description": "UNITED BANCORP INC /OH/ operates in the State Commercial Banks industry (SEC SIC 6022).",
+    "exchange": "Nasdaq",
+    "industry": "State Commercial Banks",
+    "sector": "State Commercial Banks",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-25T02:36:24.561870+00:00",
+    "website": ""
+  },
   "UCB": {
     "company_name": "United Community Banks, Inc.",
     "country": "United States",
@@ -5344,6 +5608,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:14.615842+00:00",
     "website": "https://www.upstart.com"
+  },
+  "URG": {
+    "company_name": "UR-ENERGY INC",
+    "country": "Z4",
+    "description": "UR-ENERGY INC operates in the Gold and Silver Ores industry (SEC SIC 1040).",
+    "exchange": "NYSE",
+    "industry": "Gold and Silver Ores",
+    "sector": "Gold and Silver Ores",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-25T02:36:24.546261+00:00",
+    "website": ""
   },
   "URSB": {
     "company_name": "URSB Bancorp, Inc.",
@@ -5686,6 +5961,17 @@
     "updated_at": "2026-12-16T09:51:32.376544+00:00",
     "website": "https://www.tenholdingsinc.com"
   },
+  "XPL": {
+    "company_name": "SOLITARIO RESOURCES CORP.",
+    "country": "CO",
+    "description": "SOLITARIO RESOURCES CORP. operates in the Gold and Silver Ores industry (SEC SIC 1040).",
+    "exchange": "NYSE",
+    "industry": "Gold and Silver Ores",
+    "sector": "Gold and Silver Ores",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-25T02:36:24.828738+00:00",
+    "website": ""
+  },
   "XPRO": {
     "company_name": "Expro Ltd",
     "country": "United States",
@@ -5718,6 +6004,28 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:34.920674+00:00",
     "website": "https://www.xtiaerospace.com"
+  },
+  "XZO": {
+    "company_name": "Exzeo Group, Inc.",
+    "country": "FL",
+    "description": "Exzeo Group, Inc. operates in the Services-Prepackaged Software industry (SEC SIC 7372).",
+    "exchange": "NYSE",
+    "industry": "Services-Prepackaged Software",
+    "sector": "Services-Prepackaged Software",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-25T02:36:24.919889+00:00",
+    "website": ""
+  },
+  "YORW": {
+    "company_name": "YORK WATER CO",
+    "country": "PA",
+    "description": "YORK WATER CO operates in the Water Supply industry (SEC SIC 4941).",
+    "exchange": "Nasdaq",
+    "industry": "Water Supply",
+    "sector": "Water Supply",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-25T02:36:24.865894+00:00",
+    "website": ""
   },
   "YPF": {
     "company_name": "YPF Sociedad An\u00f3nima",
