@@ -1,4 +1,15 @@
 {
+  "ABEO": {
+    "company_name": "Abeona Therapeutics Inc.",
+    "country": "United States",
+    "description": "Abeona Therapeutics Inc., a commercial-stage biopharmaceutical company, develops gene and cell therapies for life-threatening diseases in the United States. It develops ZEVASKYN, an autologous, cell-based gene therapy for the treatment of patients with recessive dystrophic epidermolysis bullosa. The company also develops ABO-503 to treat X-linked retinoschisis; ABO-504 for the treatment of stargardt disease; and ABO-505 to treat autosomal dominant optic atrophy. In addition, it is developing AAV-based gene therapy through its AIM vector platform programs. The company was formerly known as PlasmaTech Biopharmaceuticals, Inc. and changed its name to Abeona Therapeutics Inc. in June 2015. Abeona Therapeutics Inc. was founded in 1974 and is headquartered in Cleveland, Ohio.",
+    "employees": 226,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:22.868660+00:00",
+    "website": "https://www.abeonatherapeutics.com"
+  },
   "ABSI": {
     "company_name": "Absci Corporation",
     "country": "United States",
@@ -1242,6 +1253,17 @@
     "updated_at": "2026-12-17T02:26:49.347384+00:00",
     "website": "https://www.columbiabankonline.com"
   },
+  "CLDI": {
+    "company_name": "Calidi Biotherapeutics, Inc.",
+    "country": "United States",
+    "description": "Calidi Biotherapeutics, Inc., a biotechnology company, develops targeted therapies to deliver genetic medicines to distal sites of disease. The company offers CLD-101, which is in Phase 1b/2 clinical trial for the treatment of newly diagnosed high grade glioma, as well as in Phase 1 dose-escalation clinical trial for recurrent high-grade glioma; CLD-201 product for solid tumors, such as breast cancer, head and neck cancer, and sarcoma; and CLD-401 for the treatment of metastatic solid tumors. It also offers oncolytic virus platforms, such as NeuroNova and SuperNova. Calidi Biotherapeutics, Inc. was founded in 2014 and is headquartered in San Diego, California.",
+    "employees": 29,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:25.237404+00:00",
+    "website": "https://www.calidibio.com"
+  },
   "CLF": {
     "company_name": "Cleveland-Cliffs Inc.",
     "country": "United States",
@@ -1847,6 +1869,17 @@
     "updated_at": "2026-12-11T02:05:30.585414+00:00",
     "website": "https://www.deluxe.com"
   },
+  "DMAC": {
+    "company_name": "DiaMedica Therapeutics Inc.",
+    "country": "United States",
+    "description": "DiaMedica Therapeutics Inc., a clinical stage biopharmaceutical company, focuses on improving the lives of people suffering from severe ischemic diseases. Its lead candidate is DM199, a pharmaceutically active recombinant form of the human tissue kallikrein-1 protein, which is in Phase 2/3 trials for the treatment of acute ischemic stroke, as well as in Phase 2 to treat preeclampsia, cardio renal disease, and fetal growth restriction. The company develops DM300, which is a recombinant human ulinastatin in the preclinical stage for the treatment of inflammatory diseases, such as acute pancreatitis. The company was formerly known as DiaMedica Inc. and changed its name to DiaMedica Therapeutics Inc. in December 2016. DiaMedica Therapeutics Inc. was incorporated in 2000 and is headquartered in Minneapolis, Minnesota.",
+    "employees": 35,
+    "industry": "Biotechnology",
+    "sector": "Healthcare",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:26.355873+00:00",
+    "website": "https://www.diamedica.com"
+  },
   "DMRA": {
     "company_name": "Damora Therapeutics, Inc.",
     "country": "United States",
@@ -1868,6 +1901,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:30.524325+00:00",
     "website": "https://www.digitalocean.com"
+  },
+  "DOLE": {
+    "company_name": "Dole plc",
+    "country": "Ireland",
+    "description": "Dole plc engages in sourcing, production, distribution, and marketing of fresh fruits and vegetables worldwide. It operates through three segments: Fresh Fruit; Diversified Fresh Produce - EMEA; and Diversified Fresh Produce - Americas and ROW. The company offers bananas, pineapples, and plantains; avocados, kiwis, apples, berries, and cherries; and imported and local fresh fruits and vegetables through retail, wholesale, e-commerce, and food service channels. It is also involved in the commercial cargo business. The company offers its products under the DOLE brand. It serves grocery stores, wholesalers, mass merchandisers, supercenters, foodservice operators, club stores, convenience stores, distributors, and smaller regional customers. Dole plc was incorporated in 2017 and is headquartered in Dublin, Ireland.",
+    "employees": 32027,
+    "industry": "Farm Products",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:26.469754+00:00",
+    "website": "https://www.doleplc.com"
   },
   "DRIO": {
     "company_name": "DarioHealth Corp.",
@@ -2165,6 +2209,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:08.630061+00:00",
     "website": "https://www.firstcommunitysc.com"
+  },
+  "FCHL": {
+    "company_name": "Fitness Champs Holdings Limited",
+    "country": "Singapore",
+    "description": "Fitness Champs Holdings Limited, through its subsidiaries, provides sports education for private sector and public schools in Singapore. It operates through Swim Fees, Sales of Merchandise, and Pickleball segments. The company offers school-based swimming lessons; private swimming lessons and aquatic sports; and merchandises swimming goggles, swim caps, swimsuits, and various flotation devices. It provides services under the Fitness Champs brand name. The company was founded in 2012 and is based in Singapore. Fitness Champs Holdings Limited operates as a subsidiary of Big Treasure Investments Limited.",
+    "employees": 252,
+    "industry": "Education & Training Services",
+    "sector": "Consumer Defensive",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:27.085286+00:00",
+    "website": "https://www.fitnesschamps.sg"
   },
   "FCPT": {
     "company_name": "Four Corners Property Trust, Inc.",
@@ -2528,6 +2583,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-17T02:26:51.837927+00:00",
     "website": "https://www.glacierbancorp.com"
+  },
+  "GEMI": {
+    "company_name": "Gemini Space Station, Inc.",
+    "country": "United States",
+    "description": "Gemini Space Station, Inc. operates a cryptocurrency platform in the United States and internationally. The company offers Gemini, a platform that enables users to trade, custody, and earn in a range of digital assets and offerings; Gemini ActiveTrader for advanced charting, multiple order types, and the ability to monitor and execute in multiple markets; and Gemini Derivatives to trade perpetual contracts with cross-collateralization for risk and capital management. It also provides Gemini Prediction for trading event contracts; custody solutions; and Gemini Credit Card for users to earn crypto rewards. The company serves institutional investors, including asset managers, hedge funds, proprietary trading firms, and corporations, as well as individual retail users. Gemini Space Station, Inc. was founded in 2014 and is based in New York, New York.",
+    "employees": 650,
+    "industry": "Capital Markets",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:27.744909+00:00",
+    "website": "https://www.gemini.com"
   },
   "GEV": {
     "company_name": "GE Vernova Inc.",
@@ -3728,6 +3794,17 @@
     "updated_at": "2026-12-12T11:53:17.715416+00:00",
     "website": "https://mirapharmaceuticals.com"
   },
+  "MITT": {
+    "company_name": "TPG Mortgage Investment Trust, Inc.",
+    "country": "United States",
+    "description": "TPG Mortgage Investment Trust, Inc. operates as a residential mortgage real estate investment trust in the United States. Its investment portfolio comprises residential investments, such as non-agency loans, agency-eligible loans, home equity loans, re-and non-performing loans, and non-agency residential mortgage-backed securities, as well as commercial loans and commercial mortgage-backed securities. The company qualifies as a real estate investment trust for federal income tax purposes. It generally would not be subject to federal income taxes if it distributes at least 90% of its taxable income to its stockholders. TPG Mortgage Investment Trust, Inc. was formerly known as AG Mortgage Investment Trust, Inc. and changed its name to TPG Mortgage Investment Trust, Inc. in December 2025. The company was incorporated in 2011 and is based in New York, New York. TPG Mortgage Investment Trust, Inc. operates as a subsidiary of TPG Inc.",
+    "employees": null,
+    "industry": "REIT - Mortgage",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:30.070229+00:00",
+    "website": "https://www.mitt.tpg.com"
+  },
   "MKZR": {
     "company_name": "MacKenzie Realty Capital, Inc.",
     "country": "United States",
@@ -3859,6 +3936,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-17T02:26:54.658844+00:00",
     "website": "https://www.myersindustries.com"
+  },
+  "NA": {
+    "company_name": "Nano Labs Ltd",
+    "country": "China",
+    "description": "Nano Labs Ltd engages in the design and sale of fabless integrated circuit and product solutions in the People's Republic of China, Hong Kong, Singapore, the United States, and internationally. The company develops HTC chips and HPC chips. It offers Cuckoo 1.0, Cuckoo 2.0, and Cuckoo 3.0 which target the ASIC-resistant mining algorithms of cryptocurrencies, such as Ethereum Classic and Grin; and Darkbird 1.0 HPC chips. The company serves enterprises and individual buyers. Nano Labs Ltd was founded in 2019 and is headquartered in Hangzhou, the People's Republic of China.",
+    "employees": 67,
+    "industry": "Semiconductors",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:30.414730+00:00",
+    "website": "https://www.nano.cn"
   },
   "NASDAQSVC": {
     "company_name": "Service Properties Trust",
@@ -4696,6 +4784,17 @@
     "updated_at": "2026-12-12T11:53:18.829693+00:00",
     "website": "https://www.qcrh.com"
   },
+  "QNBC": {
+    "company_name": "QNB Corp.",
+    "country": "United States",
+    "description": "QNB Corp. operates as the bank holding company for QNB Bank that engages in the provision of commercial and retail banking products, and retail brokerage services in the United States. The company offers demand and savings accounts, such as money market accounts, interest-bearing demand accounts, club accounts, traditional statement savings accounts, and online savings account, as well as time deposits, including certificates of deposit and individual retirement accounts. It also provides commercial real estate loans comprising construction and land development loans; industrial loans; commercial and industrial loans; residential real estate loans; residential mortgage loans; consumer loans; fixed-rate home equity loans and variable-rate home equity lines of credit; and purchases investment securities. In addition, the company offers retail brokerage and advisory services; insurance products; merchant services; ATM, and debit and credit card services; and internet and mobile-banking, electronic bill pay, and remote deposit capture services. QNB Corp. was founded in 1877 and is based in Quakertown, Pennsylvania.",
+    "employees": 191,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-29T04:14:32.143240+00:00",
+    "website": "https://www.qnbbank.com"
+  },
   "QSI": {
     "company_name": "Quantum-Si incorporated",
     "country": "United States",
@@ -5136,6 +5235,17 @@
     "updated_at": "2026-12-11T02:05:33.892431+00:00",
     "website": "https://www.similarweb.com"
   },
+  "SNES": {
+    "company_name": "SenesTech, Inc.",
+    "country": "DE",
+    "description": "SenesTech, Inc. operates in the Agricultural Chemicals industry (SEC SIC 2870).",
+    "exchange": "Nasdaq",
+    "industry": "Agricultural Chemicals",
+    "sector": "Agricultural Chemicals",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-29T04:14:32.742747+00:00",
+    "website": ""
+  },
   "SNNF": {
     "company_name": "Seneca Bancorp, Inc.",
     "country": "United States",
@@ -5146,6 +5256,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:33.898298+00:00",
     "website": "https://www.senecasavings.com"
+  },
+  "SPKLU": {
+    "company_name": "Spark I Acquisition Corp",
+    "country": "DE",
+    "description": "Spark I Acquisition Corp operates in the Miscellaneous Electrical Machinery, Equipment & Supplies industry (SEC SIC 3690).",
+    "exchange": "OTC",
+    "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+    "sector": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-29T04:14:32.624667+00:00",
+    "website": ""
   },
   "SPTX": {
     "company_name": "Seaport Therapeutics, Inc.",
@@ -5542,6 +5663,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-11T02:05:34.393482+00:00",
     "website": "https://www.tigoenergy.com"
+  },
+  "UA": {
+    "company_name": "Under Armour, Inc.",
+    "country": "MD",
+    "description": "Under Armour, Inc. operates in the Apparel & Other Finishd Prods of  Fabrics & Similar Matl industry (SEC SIC 2300).",
+    "exchange": "NYSE",
+    "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
+    "sector": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-29T04:14:32.769038+00:00",
+    "website": ""
   },
   "UBCP": {
     "company_name": "UNITED BANCORP INC /OH/",
