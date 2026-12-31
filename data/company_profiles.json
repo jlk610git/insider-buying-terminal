@@ -2001,6 +2001,17 @@
     "updated_at": "2026-12-17T02:26:50.679229+00:00",
     "website": "https://www.eurodry.gr"
   },
+  "EFC": {
+    "company_name": "Ellington Financial Inc.",
+    "country": "United States",
+    "description": "Ellington Financial Inc., through its subsidiary, Ellington Financial Operating Partnership LLC, acquires and manages mortgage-related, consumer-related, corporate-related, and other financial assets in the United States. It operates in two segments, Investment Portfolio and Longbridge. The company acquires and manages residential mortgage-backed securities (RMBS) backed by prime jumbo, Alt-A, non-QM, manufactured housing, subprime residential, and single-family-rental mortgage loans; RMBS for which the principal and interest payments are guaranteed by the U.S. government agency or the U.S. government-sponsored entity; residential and commercial mortgage loans; residential mortgage-backed securities; commercial mortgage-backed securities; consumer loans and asset-backed securities backed by consumer loans; investments referencing mortgage servicing rights on traditional forward mortgage loans; collateralized loan obligations; non-mortgage- and mortgage-related derivatives; debt and equity investments in loan origination companies; and other strategic investments. It also offers reverse mortgage loans, including associated financial assets, financing, hedging, and allocated expenses. The company qualifies as a real estate investment trust (REIT) for federal income tax purposes that intends to distribute at least 90% of its taxable income as dividends to shareholders. Ellington Financial Inc. was incorporated in 2007 and is headquartered in Old Greenwich, Connecticut.",
+    "employees": 500,
+    "industry": "REIT - Mortgage",
+    "sector": "Real Estate",
+    "source": "yfinance",
+    "updated_at": "2026-12-31T02:43:15.943264+00:00",
+    "website": "https://www.ellingtonfinancial.com"
+  },
   "ELUT": {
     "company_name": "Elutia Inc.",
     "country": "United States",
@@ -3035,6 +3046,17 @@
     "updated_at": "2026-12-17T02:26:52.753194+00:00",
     "website": "https://www.infusystem.com"
   },
+  "INLX": {
+    "company_name": "Intellinetics, Inc.",
+    "country": "United States",
+    "description": "Intellinetics, Inc. designs, develops, tests, markets, and licenses document services and software solutions in the United States. The company operates through two segments, Software and Document Conversion. The company's software platform allows its customers to capture and manage documents across operations, such as scanned hard-copy documents and digital documents, including Microsoft Office 365, digital images, audio, videos, and emails. Its flagship software suite includes IntelliCloud platform that comprises image processing modules, accounts payable lifecycle automation, records management, workflow, and extended components; and YellowFolder, a specialized content management software solution for the K-12 education market. The company also provides installation, integration, training, and consulting services; ongoing software maintenance and customer support services; and digital scanning, microfilm and microfiche conversion, box storage, and repair and maintenance services, as well as long-term paper and microfilm storage, and retrieval option services. In addition, it offers business process outsourcing services. The company sells its products to resellers and directly to customers; and provides access to its software solutions as a service through the Internet. The company serves businesses; state, county, and municipal governments; and healthcare, K-12 education, public safety, other public sector, risk management, financial services, and others. The company was formerly known as GlobalWise Investments, Inc. and changed its name to Intellinetics, Inc. in September 2014. Intellinetics, Inc. was founded in 1996 and is headquartered in Columbus, Ohio.",
+    "employees": 122,
+    "industry": "Software - Application",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-31T02:43:18.030468+00:00",
+    "website": "https://www.intellinetics.com"
+  },
   "INR": {
     "company_name": "Infinity Natural Resources, Inc.",
     "country": "United States",
@@ -3408,6 +3430,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:43.179456+00:00",
     "website": "https://lumentfinancetrust.com"
+  },
+  "LGPS": {
+    "company_name": "LogProstyle Inc.",
+    "country": "Japan",
+    "description": "LogProstyle Inc., through its subsidiaries, operates as a real estate developer and management company in Japan. It operates in three segments: Real Estate, Hotel, and Other. The company engages in real estate design, rental, renovation, and resale; sale of renovated condominium units under the Log Mansion brand; development of residential condominiums and ryokans; management of ryokan-style hotels in Tokyo, Yokohama, and Okinawa; sale of housing equipment and materials; operation of restaurants; and provision of information technology consulting and accommodation services. It sells its products through online platforms, including LogRenove, as well as through real estate brokers. The company serves individual and institutional customers, as well as individual travelers. Logprostyle Inc. was founded in 2006 and is headquartered in Minato, Japan.",
+    "employees": 160,
+    "industry": "Conglomerates",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2026-12-31T02:43:18.866180+00:00",
+    "website": "https://www.logprostyle.co.jp"
   },
   "LIF": {
     "company_name": "Life360, Inc.",
@@ -4355,6 +4388,17 @@
     "updated_at": "2026-12-09T00:52:46.253476+00:00",
     "website": "https://www.origin.bank"
   },
+  "OFG": {
+    "company_name": "OFG Bancorp",
+    "country": "United States",
+    "description": "OFG Bancorp, a financial holding company, provides a range of banking and financial services in the United States. It operates through three segments: Banking, Wealth Management, and Treasury. The company offers savings accounts, certificates of deposit, individual retirement accounts personal, and commercial non-interest and interest-bearing checking accounts; time deposit products; and corporate trust services. It also provides commercial loans, auto loans, mortgage loans, as well as consumer loans, such as personal loans, residential solar panel loans, credit cards, lines of credit, and other loans; mortgage banking services; sale of loans and securitization activities; wealth management activities comprising securities brokerage, insurance agency, captive reinsurance, trust services, and other financial services; and various investment alternatives, such as tax-advantaged fixed income securities, mutual funds, stocks, and bonds to retail and institutional clients. In addition, the company's portfolio consists of mortgage-backed securities, obligations of U.S. government-sponsored agencies, U.S. Treasury securities, and money market instruments; and engages in the asset/liability management activities, such as purchases and sales of investment securities, interest rate risk management, derivatives, and borrowings. The company was founded in 1964 and is headquartered in San Juan, Puerto Rico.",
+    "employees": 2156,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2026-12-31T02:43:20.722125+00:00",
+    "website": "https://www.ofgbancorp.com"
+  },
   "OFIX": {
     "company_name": "Orthofix Medical Inc.",
     "country": "United States",
@@ -5005,15 +5049,15 @@
     "website": "https://regionalhealthproperties.com"
   },
   "RICK": {
-    "company_name": "RCI HOSPITALITY HOLDINGS, INC.",
-    "country": "TX",
-    "description": "RCI HOSPITALITY HOLDINGS, INC. operates in the Retail-Eating  Places industry (SEC SIC 5812).",
-    "exchange": "Nasdaq",
-    "industry": "Retail-Eating  Places",
-    "sector": "Retail-Eating  Places",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-30T02:42:51.145375+00:00",
-    "website": ""
+    "company_name": "RCI Hospitality Holdings, Inc.",
+    "country": "United States",
+    "description": "RCI Hospitality Holdings, Inc., through its subsidiaries, engages in the hospitality and related businesses in the United States. The company operates through Nightclubs, Bombshells, and Other segments. It owns and/or operates upscale adult nightclubs under the Rick's Cabaret, Jaguars Club, Tootsie's Cabaret, XTC Cabaret, Club Onyx, Hoops Cabaret and Sports Bar, Scarlett's Cabaret, Diamond Cabaret, Cheetah Gentlemen's Club, PT's Showclub, Playmates Club, Country Rock Cabaret, Temptations Adult Cabaret, Foxy's Cabaret, Vivid Cabaret, Downtown Cabaret, Cabaret East, The Seville, Silver City Cabaret, Heartbreakers Gentlemen's Club, Kappa Men's Club, Baby Dolls, and Chicas Locas brands; and a dance club under the Studio 80 brand. The company also owns and operates restaurants and sports bars under the Bombshells Restaurant & Bar brand. In addition, it owns national industry conventions and trade shows; national industry trade publications; and national industry award shows, as well as industry and social media websites, which serves adult nightclubs industry and the adult retail products industry. Further, it holds license to sell Robust Energy Drink in the United States. The company was formerly known as Rick's Cabaret International, Inc. and changed its name to RCI Hospitality Holdings, Inc. in August 2014. RCI Hospitality Holdings, Inc. was founded in 1983 and is headquartered in Houston, Texas.",
+    "employees": 3283,
+    "industry": "Restaurants",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2026-12-31T02:43:22.109817+00:00",
+    "website": "https://www.rcihospitality.com"
   },
   "RIG": {
     "company_name": "Transocean Ltd.",
@@ -5093,15 +5137,15 @@
     "website": "https://www.rezolutebio.com"
   },
   "SAGT": {
-    "company_name": "SAGTEC GLOBAL Ltd",
-    "country": "N8",
-    "description": "SAGTEC GLOBAL Ltd operates in the Services-Prepackaged Software industry (SEC SIC 7372).",
-    "exchange": "Nasdaq",
-    "industry": "Services-Prepackaged Software",
-    "sector": "Services-Prepackaged Software",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-30T02:42:51.190160+00:00",
-    "website": ""
+    "company_name": "Sagtec Global Limited",
+    "country": "Malaysia",
+    "description": "Sagtec Global Limited, together with its subsidiaries, engages in the provision of customizable software solutions in Malaysia. It operates through SAAS Business, Software Customization, Data Analysis and Hosting Services, Outright Purchase, and Other segments. The company offers Speed+, an intelligent platform for digital ordering and transaction management; and develops bespoke software solutions for table ordering, QR ordering, and self-service kiosk systems. It also provides subscription services, software consultation and development services, social media management, data management, and analysis services and sales of food ordering kiosks with screens; power-bank charging stations; and food and beverage software and server hosting services. Sagtec Global Limited was founded in 2018 and is based in Kuala Lumpur, Malaysia.",
+    "employees": 20,
+    "industry": "Software - Application",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2026-12-31T02:43:22.279225+00:00",
+    "website": "https://www.sagtec-global.com"
   },
   "SAMG": {
     "company_name": "Silvercrest Asset Management Group Inc.",
@@ -5465,6 +5509,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-15T16:03:14.059708+00:00",
     "website": "https://togrp.com"
+  },
+  "STRL": {
+    "company_name": "STERLING INFRASTRUCTURE, INC.",
+    "country": "DE",
+    "description": "STERLING INFRASTRUCTURE, INC. operates in the Heavy Construction Other Than Bldg Const - Contractors industry (SEC SIC 1600).",
+    "exchange": "Nasdaq",
+    "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+    "sector": "Heavy Construction Other Than Bldg Const - Contractors",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-31T02:43:22.508362+00:00",
+    "website": ""
   },
   "STXS": {
     "company_name": "Stereotaxis, Inc.",
@@ -6016,6 +6071,28 @@
     "updated_at": "2026-12-23T02:22:39.771658+00:00",
     "website": "https://verabradley.com"
   },
+  "VRNO": {
+    "company_name": "Verano Holdings Corp.",
+    "country": "NV",
+    "description": "Verano Holdings Corp. operates in the Agricultural Production-Crops industry (SEC SIC 0100).",
+    "exchange": "OTC",
+    "industry": "Agricultural Production-Crops",
+    "sector": "Agricultural Production-Crops",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-31T02:43:22.785556+00:00",
+    "website": ""
+  },
+  "VRSA": {
+    "company_name": "Versa Bancorp",
+    "country": "DE",
+    "description": "Versa Bancorp operates in the Commercial Banks, NEC industry (SEC SIC 6029).",
+    "exchange": "Nasdaq",
+    "industry": "Commercial Banks, NEC",
+    "sector": "Commercial Banks, NEC",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-31T02:43:22.737259+00:00",
+    "website": ""
+  },
   "VRTS": {
     "company_name": "Virtus Investment Partners, Inc.",
     "country": "United States",
@@ -6048,6 +6125,17 @@
     "source": "yfinance",
     "updated_at": "2026-12-09T00:52:49.555048+00:00",
     "website": "https://virtuix.com"
+  },
+  "VTS": {
+    "company_name": "Vitesse Energy, Inc.",
+    "country": "DE",
+    "description": "Vitesse Energy, Inc. operates in the Crude Petroleum & Natural Gas industry (SEC SIC 1311).",
+    "exchange": "NYSE",
+    "industry": "Crude Petroleum & Natural Gas",
+    "sector": "Crude Petroleum & Natural Gas",
+    "source": "sec_edgar",
+    "updated_at": "2026-12-31T02:43:22.734587+00:00",
+    "website": ""
   },
   "VTSI": {
     "company_name": "VirTra, Inc.",
