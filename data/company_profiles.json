@@ -5369,14 +5369,14 @@
   },
   "SNES": {
     "company_name": "SenesTech, Inc.",
-    "country": "DE",
-    "description": "SenesTech, Inc. operates in the Agricultural Chemicals industry (SEC SIC 2870).",
-    "exchange": "Nasdaq",
-    "industry": "Agricultural Chemicals",
-    "sector": "Agricultural Chemicals",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-29T04:14:32.742747+00:00",
-    "website": ""
+    "country": "United States",
+    "description": "SenesTech, Inc. engages in the development and commercialization of a technology for managing animal pest populations through fertility control. The company offers ContraPest, a liquid bait containing the active ingredients 4-vinylcyclohexene diepoxide and triptolide; and Evolve, a soft bait containing the active ingredient, cottonseed oil that limits the reproduction of male and female rats beginning with the first breeding cycles following consumption. It also develops Evolve Mouse, a modified version of its bait technology containing the active ingredient cottonseed oil that limits reproduction of male and female mice. The company was incorporated in 2004 and is headquartered in Surprise, Arizona.",
+    "employees": 23,
+    "industry": "Specialty Chemicals",
+    "sector": "Basic Materials",
+    "source": "yfinance",
+    "updated_at": "2027-01-01T02:45:47.604687+00:00",
+    "website": "https://www.senestech.com"
   },
   "SNNF": {
     "company_name": "Seneca Bancorp, Inc.",
@@ -5511,15 +5511,15 @@
     "website": "https://togrp.com"
   },
   "STRL": {
-    "company_name": "STERLING INFRASTRUCTURE, INC.",
-    "country": "DE",
-    "description": "STERLING INFRASTRUCTURE, INC. operates in the Heavy Construction Other Than Bldg Const - Contractors industry (SEC SIC 1600).",
-    "exchange": "Nasdaq",
-    "industry": "Heavy Construction Other Than Bldg Const - Contractors",
-    "sector": "Heavy Construction Other Than Bldg Const - Contractors",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-31T02:43:22.508362+00:00",
-    "website": ""
+    "company_name": "Sterling Infrastructure, Inc.",
+    "country": "United States",
+    "description": "Sterling Infrastructure, Inc. engages in the provision of e-infrastructure, transportation, and building solutions in the United States. It operates through three segments: E-Infrastructure, Transportation, and Building Solutions. The E-Infrastructure Solutions segment provides site development services for the blue-chip end users in the e-commerce distribution center, data center, manufacturing, warehousing, and power generation sectors. Its Transportation Solutions segment is involved in the development of infrastructure and rehabilitation projects for highways, roads, bridges, airports, ports, rail, and storm drainage systems for the departments of transportation, regional transit, airport, port, water, and railroads authorities. The Building Solutions segment offers residential and commercial concrete foundations for single-family and multi-family homes, parking structures, elevated slabs, and other concrete work for developers and general contractors, as well as plumbing and surveys services for residential builds. It operates in the United States, primarily across the Southern, Northeastern, Mid-Atlantic and Rocky Mountain regions, and the Pacific Islands. The company was formerly known as Sterling Construction Company, Inc. and changed its name to Sterling Infrastructure, Inc. in June 2022. Sterling Infrastructure, Inc. was founded in 1955 and is headquartered in The Woodlands, Texas.",
+    "employees": 7000,
+    "industry": "Engineering & Construction",
+    "sector": "Industrials",
+    "source": "yfinance",
+    "updated_at": "2027-01-01T02:45:48.011197+00:00",
+    "website": "https://www.strlco.com"
   },
   "STXS": {
     "company_name": "Stereotaxis, Inc.",
