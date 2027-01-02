@@ -5743,14 +5743,14 @@
   },
   "TRCK": {
     "company_name": "Track Group, Inc.",
-    "country": "DE",
-    "description": "Track Group, Inc. operates in the Communications Equipment, NEC industry (SEC SIC 3669).",
-    "exchange": "OTC",
-    "industry": "Communications Equipment, NEC",
-    "sector": "Communications Equipment, NEC",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-30T02:42:51.710730+00:00",
-    "website": ""
+    "country": "United States",
+    "description": "Track Group, Inc., together with its subsidiaries, designs, manufactures, and markets location tracking devices in the United States, Latin America, and internationally. The company offers ReliAlert XC5, a GPS monitoring device for security, performance, and reliability in electronic monitoring; ReliAlert XC4, a GPS monitoring device; and ReliAlert XC 3, which enables agencies to track offender movements and communicate directly with offenders in real-time through on-board two/three-way voice communication technology. It also provides IntelliTrack, a secure state of the art device-agnostic platform; IntelliTrack Mobile, a mobile application of the Intellitrack software is available for Android and iOS devices; TrackerPAL, a cloud-based monitoring system; TrackerPAL Mobile, a mobile application of the TrackerPAL software for Android and iOS devices; data analytics services; and BACtrack, a smartphone-based remote alcohol monitoring system. In addition, the company offers Empower smartphone application that provides victim and survivor support by creating a mobile geo-zone around a survivor of domestic abuse and communicates with the offender's tracking device; Socrates 360, a platform that offers various content and service; SecureCuff steel bands that provide extreme cut-resistance and includes the same fiber-optic technology as the standard strap for tampering notification; and RF Beacon, a transmitting station that provides a radio frequency signal communicating with assigned offender GPS devices, as well as product support services. Further, the company develops and sells various related software, services, accessories, networking solutions, and monitoring applications. The company was formerly known as SecureAlert, Inc. and changed its name to Track Group, Inc. in May 2015. Track Group, Inc. was incorporated in 1995 and is headquartered in Naperville, Illinois.",
+    "employees": null,
+    "industry": "Scientific & Technical Instruments",
+    "sector": "Technology",
+    "source": "yfinance",
+    "updated_at": "2027-01-02T02:42:50.701051+00:00",
+    "website": "https://www.trackgrp.com"
   },
   "TRMD": {
     "company_name": "TORM plc",
@@ -5820,25 +5820,25 @@
   },
   "UA": {
     "company_name": "Under Armour, Inc.",
-    "country": "MD",
-    "description": "Under Armour, Inc. operates in the Apparel & Other Finishd Prods of  Fabrics & Similar Matl industry (SEC SIC 2300).",
-    "exchange": "NYSE",
-    "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
-    "sector": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-29T04:14:32.769038+00:00",
-    "website": ""
+    "country": "United States",
+    "description": "Under Armour, Inc., together with its subsidiaries, engages in designing, developing, marketing, and distributing performance apparel, footwear, and accessories for men, women, and youth. The company provides its apparel in compression, fitted, and loose fit types. It also offers footwear products for running, training, basketball, cleated sports, recovery, and outdoor applications, as well as for casual use. In addition, the company provides accessories, which include gloves, bags, headwear, and socks. It primarily offers its products under the UNDER ARMOUR, ARMOUR, HEATGEAR, COLDGEAR, HOVR, UA, PROTECT THIS HOUSE, I WILL, ARMOUR FLEECE, and ARMOUR BRA brands. The company sells its products through wholesale channels, including national and regional sporting goods chains, independent and specialty retailers, department store chains, mono-branded Under Armour retail stores, institutional athletic departments, and leagues and teams, as well as independent distributors; and directly to consumers through its own brand and factory house retail stores and e-commerce websites. It operates in the United States, Canada, Europe, the Middle East, Africa, the Asia-Pacific, and Latin America. The company was incorporated in 1996 and is headquartered in Baltimore, Maryland.",
+    "employees": 6200,
+    "industry": "Apparel Manufacturing",
+    "sector": "Consumer Cyclical",
+    "source": "yfinance",
+    "updated_at": "2027-01-02T02:42:50.838157+00:00",
+    "website": "https://www.underarmour.com"
   },
   "UBCP": {
-    "company_name": "UNITED BANCORP INC /OH/",
-    "country": "OH",
-    "description": "UNITED BANCORP INC /OH/ operates in the State Commercial Banks industry (SEC SIC 6022).",
-    "exchange": "Nasdaq",
-    "industry": "State Commercial Banks",
-    "sector": "State Commercial Banks",
-    "source": "sec_edgar",
-    "updated_at": "2026-12-25T02:36:24.561870+00:00",
-    "website": ""
+    "company_name": "United Bancorp, Inc.",
+    "country": "United States",
+    "description": "United Bancorp, Inc. operates as the bank holding company for Unified Bank that provides commercial and retail banking services in Ohio. The company offers banking and financial services, including accepting demand, savings, and time deposits, as well as granting commercial, real estate, and consumer loans. United Bancorp, Inc. was founded in 1902 and is headquartered in Martins Ferry, Ohio.",
+    "employees": 125,
+    "industry": "Banks - Regional",
+    "sector": "Financial Services",
+    "source": "yfinance",
+    "updated_at": "2027-01-02T02:42:50.850215+00:00",
+    "website": "https://www.unitedbancorp.com"
   },
   "UCB": {
     "company_name": "United Community Banks, Inc.",
